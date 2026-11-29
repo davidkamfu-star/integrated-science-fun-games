@@ -76,9 +76,14 @@ function controls() {
     '<div class="options">'+r.order.map((v,i)=>'<button class="choice '+(r.correct && !seq && v===t.items[0]?'chosen':r.wrong===v?'miss':'')+'" data-choice="'+i+'"'+(r.correct || (seq && r.sequence.includes(v))?' disabled':'')+'>'+esc(v)+'</button>').join('')+'</div>'+
     (seq && !r.correct?'<div class="actions"><button class="quiet" data-undo '+(!r.sequence.length?'disabled':'')+'>Undo last</button><button class="primary" data-check-order '+(r.sequence.length!==t.items.length?'disabled':'')+'>Check sequence</button></div>':'');
 }
+function meltingLabLink() {
+  let earned=false;
+  try { earned=JSON.parse(localStorage.getItem('integrated-science-lab-2.1-badge-v1'))?.version===1; } catch { /* The link also works without local storage. */ }
+  return '<div class="actions"><a class="btn" href="./lab/melting/">Play 3D lab</a>'+(earned?'<span class="tag">✓ Evidence Detective</span>':'')+'</div>';
+}
 function displayRound() {
   const {m,task,correct,wrong,stage}=round,u=units[Number(m.id.split('.')[0])-1],next=u.missions[u.missions.indexOf(m)+1];
-  app.innerHTML='<div class="course">'+unitLink(u,'← Unit '+u.id+' · '+u.title,'back')+'<article class="sheet"><div class="between"><span class="kicker">Section '+m.id+' · '+esc(m.section)+'</span><span class="tag">'+(m.follow?'Step '+(stage+1)+' of 2 · ':'')+kindNames[task.kind]+'</span></div><h1>'+esc(m.title)+'</h1>'+
+  app.innerHTML='<div class="course">'+unitLink(u,'← Unit '+u.id+' · '+u.title,'back')+'<article class="sheet"><div class="between"><span class="kicker">Section '+m.id+' · '+esc(m.section)+'</span><span class="tag">'+(m.follow?'Step '+(stage+1)+' of 2 · ':'')+kindNames[task.kind]+'</span></div><h1>'+esc(m.title)+'</h1>'+(m.id==='2.1'?meltingLabLink():'')+
     (!stage?'<div class="evidence"><span class="kicker">'+(m.evidence.includes(';;')?'Field data':'Field note')+'</span>'+(m.evidence.includes(';;')?table(m.evidence.split(';;').map(r=>r.split('~'))):'<p>'+esc(m.evidence)+'</p>')+'</div>':'')+
     '<h2 class="prompt">'+esc(task.prompt)+'</h2>'+controls()+
     (wrong!==null || correct?'<div class="status '+(correct?'':'try')+'" role="status" tabindex="-1"><strong>'+(correct?(m.follow&&!stage?'Correct · evidence identified':'Mission completed'):'Try again')+'</strong><p>'+esc(correct?task.reason:task.hint)+'</p></div>':'')+
