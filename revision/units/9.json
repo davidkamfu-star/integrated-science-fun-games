@@ -1,0 +1,296 @@
+{
+  "9.1": {
+    "goal": "Classify a solution from a recorded indicator result.",
+    "terms": "acidic 酸性 · alkaline 鹼性",
+    "concept": "Indicator behaviour provides evidence about a solution. An acidic solution turns blue litmus red; an alkaline solution turns red litmus blue.",
+    "skills": [
+      "Classify the solution",
+      "Cite the colour change"
+    ],
+    "guide": {
+      "stem": "A recorded test shows blue litmus turns red in lemon juice.",
+      "parts": [
+        [
+          "Classify the juice.",
+          "Acidic."
+        ],
+        [
+          "Which observation supports this?",
+          "Blue litmus turned red."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Sample K turns red litmus blue. Blue litmus remains blue.",
+      "parts": [
+        [
+          "Classify K.",
+          "Alkaline."
+        ],
+        [
+          "State the positive colour change that supports the classification.",
+          "Red litmus turned blue."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Sample M turns blue litmus red. Red litmus stays red.",
+      "parts": [
+        [
+          "Classify M.",
+          "Acidic."
+        ],
+        [
+          "Which change provides evidence beyond an unchanged strip?",
+          "Blue litmus turned red."
+        ]
+      ]
+    },
+    "coach": "Write the starting and final indicator colours in order."
+  },
+  "9.2": {
+    "goal": "Choose a second indicator test when one result is inconclusive.",
+    "terms": "litmus 石蕊 · neutral 中性",
+    "concept": "An unchanged strip can fit more than one classification. Choose the opposite litmus colour to distinguish the remaining possibilities.",
+    "skills": [
+      "List possible classes",
+      "Choose a discriminating test"
+    ],
+    "guide": {
+      "stem": "Red litmus stays red in X.",
+      "parts": [
+        [
+          "Which two classes remain possible?",
+          "Acidic or neutral."
+        ],
+        [
+          "What result on blue litmus would support an acid?",
+          "Blue litmus turns red."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Blue litmus stays blue in sample Y.",
+      "parts": [
+        [
+          "Give the two possible classes for Y.",
+          "Neutral or alkaline."
+        ],
+        [
+          "Which second test and result would support alkalinity?",
+          "Red litmus turns blue in Y."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Red litmus stays red in sample Z.",
+      "parts": [
+        [
+          "Give both possible classes.",
+          "Neutral or acidic."
+        ],
+        [
+          "Which result with a different strip supports acidity?",
+          "Blue litmus turns red in Z."
+        ]
+      ]
+    },
+    "coach": "An unchanged strip leaves two possibilities. Choose a strip whose colour could change."
+  },
+  "9.3": {
+    "goal": "Interpret a neutralisation pH record at room temperature.",
+    "terms": "neutralisation 中和 · excess 過量",
+    "concept": "At room temperature a neutral aqueous solution has pH about 7. Excess alkali gives pH above 7; excess acid gives pH below 7.",
+    "skills": [
+      "Locate neutrality",
+      "Interpret the later reading"
+    ],
+    "guide": {
+      "stem": "Alkali is added to acid. Readings are pH 3, 7 and 10.",
+      "parts": [
+        [
+          "At which reading is the solution neutral?",
+          "pH 7."
+        ],
+        [
+          "What does pH 10 show?",
+          "The solution is alkaline after excess alkali is added."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A pupil adds alkali to an acid at room temperature: 0 mL gives pH 2; 8 mL gives pH 7; 12 mL gives pH 11.",
+      "parts": [
+        [
+          "At what added volume is the recorded mixture neutral?",
+          "8 mL."
+        ],
+        [
+          "Explain the pH at 12 mL.",
+          "More alkali than needed for neutralisation has been added, so the mixture is alkaline."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Acid is added to an alkali: after 3 mL the pH is 10, after 6 mL it is 7, and after 9 mL it is 3.",
+      "parts": [
+        [
+          "Which recorded volume gives neutrality?",
+          "6 mL."
+        ],
+        [
+          "Why is the last mixture acidic?",
+          "Acid is in excess after the alkali has been neutralised."
+        ]
+      ]
+    },
+    "coach": "Check whether acid or alkali is being added before describing the final excess."
+  },
+  "9.4": {
+    "goal": "Separate a reaction observation from a gas identification.",
+    "terms": "corrosion 侵蝕 · carbonate 碳酸鹽 · limewater 石灰水",
+    "concept": "Bubbles show gas is produced. In the standard carbonate context, a positive limewater test supports identifying carbon dioxide.",
+    "skills": [
+      "Describe the observation",
+      "Identify the gas from a test"
+    ],
+    "guide": {
+      "stem": "A report shows bubbles on limestone in acid. The gas turns limewater milky.",
+      "parts": [
+        [
+          "Which observation shows a gas formed?",
+          "Bubbles appeared on the limestone."
+        ],
+        [
+          "Which gas does the limewater test support?",
+          "Carbon dioxide."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A marble chip fizzes in dilute acid. Gas from the chip makes clear limewater turn cloudy.",
+      "parts": [
+        [
+          "Describe one visible change at the chip without naming a gas.",
+          "Bubbles formed on the marble surface."
+        ],
+        [
+          "Identify the gas and give the supporting test result.",
+          "Carbon dioxide; it turned limewater cloudy or milky."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "An old limestone tile produces bubbles in a recorded acid test. Its collected gas turns limewater milky.",
+      "parts": [
+        [
+          "State the observation at the stone.",
+          "Bubbles appear at its surface."
+        ],
+        [
+          "What gas is supported by the separate result, and why?",
+          "Carbon dioxide because the limewater turned milky."
+        ]
+      ]
+    },
+    "coach": "Bubbles show gas formation. Use the separate gas test to identify the gas."
+  },
+  "9.5": {
+    "goal": "Use a pH criterion and explain an effect of acid rain.",
+    "terms": "acid rain 酸雨 · pH value 酸鹼值",
+    "concept": "Compare the recorded pH with the stated threshold. Acidic deposition can react with carbonate stone and affect aquatic habitats.",
+    "skills": [
+      "Apply the boundary",
+      "Explain an effect"
+    ],
+    "guide": {
+      "stem": "For this exercise acid rain has pH below 5.6. Samples are pH 5.2 and 5.8.",
+      "parts": [
+        [
+          "Which sample qualifies?",
+          "The pH 5.2 sample."
+        ],
+        [
+          "How might repeated acid rain affect limestone?",
+          "It reacts with the stone and gradually erodes it."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Rain samples A, B and C have pH 6.1, 5.6 and 4.8. Use pH below 5.6 as the criterion.",
+      "parts": [
+        [
+          "Which sample meets the criterion?",
+          "C only, pH 4.8."
+        ],
+        [
+          "Explain one likely effect of repeated exposure on a marble statue.",
+          "Acid reacts with carbonate in marble, so the surface gradually wears away."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Samples X, Y and Z have pH 5.3, 5.6 and 6.0. The criterion is strictly below 5.6.",
+      "parts": [
+        [
+          "Which sample qualifies?",
+          "X only, pH 5.3."
+        ],
+        [
+          "Explain one effect if repeated acidic inputs lower a lake's pH.",
+          "Organisms unable to tolerate the lower pH may decline or die."
+        ]
+      ]
+    },
+    "coach": "“Below” excludes a sample exactly at the stated boundary."
+  },
+  "9.6": {
+    "goal": "Link a hazard label to a precaution and its purpose.",
+    "terms": "corrosive 腐蝕性 · eye protection 護眼裝備",
+    "concept": "The corrosive symbol warns of damage to tissue. A precaution needs to protect the part exposed to the stated hazard.",
+    "skills": [
+      "Interpret the hazard",
+      "Match the protection"
+    ],
+    "guide": {
+      "stem": "A lesson diagram shows a corrosive-liquid label and a risk of splashing.",
+      "parts": [
+        [
+          "What does corrosive warn about?",
+          "The liquid can damage skin or eyes."
+        ],
+        [
+          "What protects the eyes from a splash?",
+          "Correctly worn safety goggles."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A teacher's demonstration card identifies a solution as corrosive. An observer's eyes could be exposed to droplets.",
+      "parts": [
+        [
+          "State the danger from a droplet reaching an eye.",
+          "It can damage eye tissue."
+        ],
+        [
+          "Name suitable eye protection and explain its purpose.",
+          "Safety goggles shield the eyes from droplets."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A risk card states a corrosive liquid may contact the hands. Suitable chemical-resistant gloves are specified for the task.",
+      "parts": [
+        [
+          "Explain the label's skin hazard.",
+          "Contact may cause chemical burns or tissue damage."
+        ],
+        [
+          "Explain the purpose of the specified gloves.",
+          "They form a suitable barrier to keep the liquid off the hands."
+        ]
+      ]
+    },
+    "coach": "Choose protection for the part exposed to the corrosive liquid, and explain how it prevents contact."
+  }
+}

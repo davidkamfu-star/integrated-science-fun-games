@@ -1,0 +1,296 @@
+{
+  "2.1": {
+    "goal": "Use readings to explain a melting plateau.",
+    "terms": "plateau 平台段 · melting 熔化 · thermal energy 熱能",
+    "concept": "While a pure solid melts at constant pressure, solid and liquid coexist. Energy supplied changes the state while the temperature stays at the melting point.",
+    "skills": [
+      "Read the evidence",
+      "Explain the change of state"
+    ],
+    "guide": {
+      "stem": "Pure ice is heated throughout. At 20 s and 40 s the temperature is 0 °C. The ice mass falls from 18 g to 12 g.",
+      "parts": [
+        [
+          "Use both times and temperatures to describe the change.",
+          "At 20 s and 40 s the reading is the same, 0 °C."
+        ],
+        [
+          "The heater is on. Where does the supplied energy go?",
+          "It melts some of the ice into liquid water while the temperature stays constant."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A pure solid X is heated at constant pressure throughout. Study its heating curve.",
+      "parts": [
+        [
+          "Quote two readings that identify the melting interval.",
+          "From 2 to 5 min, both readings are 48 °C."
+        ],
+        [
+          "A pupil says the heater switched off. Explain how the temperature can stay steady while X absorbs energy.",
+          "Energy is used to change X from solid to liquid at its melting point."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A different pure solid is heated continuously. Its heating data are shown below.",
+      "parts": [
+        [
+          "Identify its melting interval using times and temperatures.",
+          "At 1 and 4 min the temperature is 32 °C, so the plateau lasts from 1 to 4 min."
+        ],
+        [
+          "Solid remains at minute 3. Explain why the reading has not risen since minute 1.",
+          "Energy supplied is melting the remaining solid at constant temperature."
+        ]
+      ]
+    },
+    "coach": "“It stayed the same” needs two times and a temperature. In the explanation, say what happened to the ice while the heater supplied energy."
+  },
+  "2.2": {
+    "goal": "Locate a change of state and name both states.",
+    "terms": "evaporation 蒸發 · condensation 凝結",
+    "concept": "Liquid water can evaporate from a surface. Water vapour can condense on a cooler surface to form liquid droplets.",
+    "skills": [
+      "Locate the change",
+      "Name both states"
+    ],
+    "guide": {
+      "stem": "Drops form on the cool lid above warm water in a covered jar.",
+      "parts": [
+        [
+          "Where did evaporation occur?",
+          "At the surface of the warm water."
+        ],
+        [
+          "What happened to the water vapour at the lid?",
+          "It condensed from a gas to liquid droplets."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A puddle dries in sunlight. Later, droplets form on a cool sheet held above another puddle.",
+      "parts": [
+        [
+          "From where did water escape as vapour in the first example?",
+          "From the exposed liquid surface of the puddle."
+        ],
+        [
+          "Name the change and both states at the cool sheet.",
+          "Condensation changes gaseous water vapour into liquid water."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Warm seawater in a model basin produces vapour. Drops collect on a cold cover overhead.",
+      "parts": [
+        [
+          "Locate the evaporation in this model.",
+          "At the surface of the seawater in the basin."
+        ],
+        [
+          "State the change occurring at the cover using both states.",
+          "Gaseous water vapour condenses into liquid droplets."
+        ]
+      ]
+    },
+    "coach": "Water vapour is a gas. The tiny drops you can see on a cool surface are liquid water."
+  },
+  "2.3": {
+    "goal": "Distinguish dissolving rate from the amount that dissolves.",
+    "terms": "rate 速率 · solubility 溶解度",
+    "concept": "Time taken for an equal mass to dissolve measures rate. The largest mass dissolving in a fixed amount of solvent at a given temperature measures solubility.",
+    "skills": [
+      "Interpret a rate test",
+      "Read a solubility limit"
+    ],
+    "guide": {
+      "stem": "In 100 g water, 5 g powder dissolves in 20 s and 5 g crystals in 50 s at the same temperature. Up to 24 g of either form dissolves.",
+      "parts": [
+        [
+          "Which form dissolves faster? Use the times.",
+          "Powder, because 20 s is shorter than 50 s for the same mass."
+        ],
+        [
+          "Does the faster rate mean a higher solubility here?",
+          "No. Both have the same limit of 24 g per 100 g water."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Equal 4 g portions dissolve in 12 s when stirred and 36 s when still. A separate saturated solution in 100 g water holds 40 g at 50 °C and 25 g at 20 °C.",
+      "parts": [
+        [
+          "What do the times tell you about stirring?",
+          "Stirring increases dissolving rate because the same mass takes less time."
+        ],
+        [
+          "How much crystallises on cooling from 50 to 20 °C with no water lost?",
+          "40 − 25 = 15 g."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A crushed tablet dissolves in 18 s and an equal whole tablet in 60 s. A different solute has limits of 32 g and 20 g per 100 g water when hot and cool.",
+      "parts": [
+        [
+          "Use the times to compare the rates.",
+          "The crushed tablet dissolves faster because an equal mass takes 18 s rather than 60 s."
+        ],
+        [
+          "For 100 g water saturated when hot, calculate the mass separating on cooling.",
+          "32 − 20 = 12 g."
+        ]
+      ]
+    },
+    "coach": "Underline the unit. Seconds measure time; grams per 100 g of water describe how much can dissolve."
+  },
+  "2.4": {
+    "goal": "Choose a separation method using the state of an impurity.",
+    "terms": "filtrate 濾液 · distillation 蒸餾",
+    "concept": "Filter paper retains insoluble solids. Dissolved salt passes through; collecting fresh water requires evaporation followed by condensation.",
+    "skills": [
+      "Remove an insoluble solid",
+      "Recover the water"
+    ],
+    "guide": {
+      "stem": "Sand and dissolved salt are mixed with water.",
+      "parts": [
+        [
+          "Name the method to remove the sand.",
+          "Filtration."
+        ],
+        [
+          "What must happen to the water vapour to collect liquid water?",
+          "Cool it so it condenses."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A sample contains clay particles and dissolved sugar. A student wants clear water free of both.",
+      "parts": [
+        [
+          "Which first step removes suspended clay?",
+          "Filter the mixture and collect the filtrate."
+        ],
+        [
+          "Describe a second process to collect water without dissolved sugar.",
+          "Distil the filtrate: evaporate the water and condense its vapour."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Muddy seawater contains fine sand and dissolved salts.",
+      "parts": [
+        [
+          "Which method separates the fine sand from the liquid?",
+          "Filtration retains the insoluble sand."
+        ],
+        [
+          "How can you recover liquid fresh water from the salty filtrate?",
+          "Distil it and collect the condensed water vapour."
+        ]
+      ]
+    },
+    "coach": "Clear filtrate can contain dissolved solutes. Explain what happens to water vapour if the aim is to collect liquid water."
+  },
+  "2.5": {
+    "goal": "Match treatment stages to the problem each solves.",
+    "terms": "sedimentation 沉澱 · disinfection 消毒",
+    "concept": "Suspended particles can settle or be filtered out. Disinfection addresses harmful microorganisms that may remain in clear water.",
+    "skills": [
+      "Remove suspended material",
+      "Explain disinfection"
+    ],
+    "guide": {
+      "stem": "Cloudy raw water stands in a tank, then passes through a filter.",
+      "parts": [
+        [
+          "What happens to larger suspended particles while the water stands?",
+          "They settle to the bottom."
+        ],
+        [
+          "Why may clear filtered water need disinfection?",
+          "It may still contain harmful microorganisms."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Water leaving a settling tank still carries fine insoluble particles. Later the water looks clear, but a microbial test fails.",
+      "parts": [
+        [
+          "Which stage should remove the remaining suspended particles?",
+          "Filtration."
+        ],
+        [
+          "Which further treatment targets the failed microbial test, and why?",
+          "Disinfection, for example chlorination, inactivates harmful microorganisms."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A treatment works finds fine specks after settling and microorganisms after the water becomes clear.",
+      "parts": [
+        [
+          "Name the stage intended to trap the specks.",
+          "Filtration."
+        ],
+        [
+          "Explain why letting clear water stand for longer cannot replace disinfection.",
+          "Clear water can still contain microorganisms; a disinfection stage targets them."
+        ]
+      ]
+    },
+    "coach": "Ask whether the problem is visible particles or microorganisms; clarity alone cannot answer a microbial test."
+  },
+  "2.6": {
+    "goal": "Use water-use records and trace a source of pollution.",
+    "terms": "flow rate 流量 · pollution source 污染源",
+    "concept": "Find water used by subtracting meter readings. Match a pollution measure to the material entering the water.",
+    "skills": [
+      "Calculate the loss",
+      "Control the source"
+    ],
+    "guide": {
+      "stem": "A dripping tap fills 2 L in 10 min. Detergent separately enters a stream from a wash area.",
+      "parts": [
+        [
+          "Estimate the leak per hour.",
+          "2 × 6 = 12 L per hour."
+        ],
+        [
+          "Which source needs collecting and treating?",
+          "Wastewater from the wash area."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A closed school uses 18 L at a leaking tap in 30 min. Paint-washing water from a studio also reaches a drain leading to a stream.",
+      "parts": [
+        [
+          "Estimate the leak in one hour.",
+          "36 L in one hour."
+        ],
+        [
+          "Suggest one measure addressing the paint pollution.",
+          "Collect the paint washings for appropriate treatment or disposal before they reach the drain."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A leaking pipe loses 9 L in 15 min. Food waste from a canteen is washed into a stream.",
+      "parts": [
+        [
+          "Estimate the hourly loss.",
+          "9 × 4 = 36 L per hour."
+        ],
+        [
+          "Suggest one measure aimed at the stated pollutant.",
+          "Collect the food waste separately before washing so it cannot enter the stream."
+        ]
+      ]
+    },
+    "coach": "Convert the observation period to one hour before reporting a loss per hour."
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "10.1": {
+    "goal": "Distinguish a stimulus from a sense organ and response.",
+    "terms": "stimulus 刺激 · sense organ 感覺器官 · response 反應",
+    "concept": "A stimulus is a detectable change. A sense organ detects it, and a response is what the organism does.",
+    "skills": [
+      "Identify the stimulus",
+      "Link the organ to the response"
+    ],
+    "guide": {
+      "stem": "A cyclist hears a bell and turns her head.",
+      "parts": [
+        [
+          "What is the stimulus?",
+          "The sound of the bell."
+        ],
+        [
+          "Name the sense organ and the response.",
+          "The ears detect the sound; turning the head is the response."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A pedestrian sees a green crossing light and starts to walk.",
+      "parts": [
+        [
+          "Identify the stimulus.",
+          "The light from the green crossing signal."
+        ],
+        [
+          "Identify the sense organ and the response.",
+          "Eyes detect the light; starting to walk is the response."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A pupil smells citrus peel and turns towards it.",
+      "parts": [
+        [
+          "Identify the stimulus.",
+          "Odour chemicals from the peel."
+        ],
+        [
+          "Name the sense organ and the response.",
+          "The nose detects the odour; turning towards it is the response."
+        ]
+      ]
+    },
+    "coach": "Use three nouns or phrases: change in the surroundings, detector, and action taken."
+  },
+  "10.2": {
+    "goal": "Trace light to the retina and a nerve signal to the brain.",
+    "terms": "retina 視網膜 · optic nerve 視神經",
+    "concept": "Light reaches light-sensitive cells in the retina. Nerve signals travel along the optic nerve to the brain, where they are interpreted.",
+    "skills": [
+      "Locate light detection",
+      "Trace the signal"
+    ],
+    "guide": {
+      "stem": "A pupil looks at a torch reflected in a mirror.",
+      "parts": [
+        [
+          "Where are light-sensitive cells in the eye?",
+          "In the retina."
+        ],
+        [
+          "How does information reach the brain?",
+          "Nerve signals travel along the optic nerve."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "When a runner sees a flag, light from it enters the eye.",
+      "parts": [
+        [
+          "Name the part at the back of the eye that detects the light.",
+          "Retina."
+        ],
+        [
+          "Describe the next stage that enables the runner to perceive the flag.",
+          "Signals from the retina travel along the optic nerve to the brain for interpretation."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A student says light travels all the way from a page into the brain.",
+      "parts": [
+        [
+          "Which light-sensitive layer actually receives the light?",
+          "Retina."
+        ],
+        [
+          "Correct the student's account of the rest of the path.",
+          "Nerve signals, not light, travel along the optic nerve to the brain."
+        ]
+      ]
+    },
+    "coach": "End the light path at the retina. Start a new path for the nerve signal."
+  },
+  "10.3": {
+    "goal": "Separate pitch from loudness when comparing waves.",
+    "terms": "frequency 頻率 · pitch 音調 · amplitude 振幅",
+    "concept": "Greater frequency means higher pitch. Greater amplitude generally gives a louder sound when conditions are alike.",
+    "skills": [
+      "Compare pitch",
+      "Compare loudness"
+    ],
+    "guide": {
+      "stem": "A wave changes from 200 to 400 Hz while amplitude stays the same.",
+      "parts": [
+        [
+          "What happens to pitch?",
+          "It rises."
+        ],
+        [
+          "What happens to loudness under the same conditions?",
+          "It stays roughly the same because amplitude is unchanged."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Tones A and B have frequencies 300 and 600 Hz and equal amplitudes. Tone C matches B's frequency but has a larger amplitude.",
+      "parts": [
+        [
+          "Which of A and B is higher pitched? Explain.",
+          "B because its frequency is higher."
+        ],
+        [
+          "Compare C's loudness with B's.",
+          "C is louder because its amplitude is larger."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Tones P and Q have equal amplitudes and frequencies 500 and 250 Hz. R matches Q's frequency but has a smaller amplitude.",
+      "parts": [
+        [
+          "Which of P and Q is lower pitched? Explain.",
+          "Q because its frequency is lower."
+        ],
+        [
+          "Compare R's loudness with Q's.",
+          "R is quieter because its amplitude is smaller."
+        ]
+      ]
+    },
+    "coach": "Compare frequency for pitch and amplitude for loudness."
+  },
+  "10.4": {
+    "goal": "Explain how smell and taste contribute to flavour.",
+    "terms": "flavour 風味 · smell 嗅覺 · taste 味覺",
+    "concept": "The tongue detects basic tastes. Odour signals from the nose also contribute to the perception of flavour.",
+    "skills": [
+      "Identify the affected sense",
+      "Explain the remaining sense"
+    ],
+    "guide": {
+      "stem": "With a blocked nose, a pupil can tell a drink is sweet but struggles to recognise the fruit.",
+      "parts": [
+        [
+          "Which sense has reduced input?",
+          "Smell."
+        ],
+        [
+          "Why can sweetness still be detected?",
+          "Taste receptors on the tongue still detect it."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Two equally sweet fruit drinks are harder to distinguish when the nose is blocked.",
+      "parts": [
+        [
+          "Which contribution to flavour is reduced?",
+          "The smell or aroma contribution."
+        ],
+        [
+          "Why can the pupil still report that both are sweet?",
+          "Taste receptors on the tongue can still detect sweetness."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A pupil with a cold finds a herb's aroma faint but recognises a soup as salty.",
+      "parts": [
+        [
+          "Which sensory input accounts for the weaker aroma?",
+          "Reduced smell input from the nose."
+        ],
+        [
+          "Explain the retained salty sensation.",
+          "Taste receptors on the tongue detect saltiness."
+        ]
+      ]
+    },
+    "coach": "Distinguish an aroma from a basic taste such as sweetness or saltiness."
+  },
+  "10.5": {
+    "goal": "Use two-point thresholds to compare sensitivity.",
+    "terms": "threshold 閾值 · sensitivity 靈敏度",
+    "concept": "A smaller separation needed to detect two touches means greater two-point sensitivity.",
+    "skills": [
+      "Choose the more sensitive site",
+      "Cite the threshold comparison"
+    ],
+    "guide": {
+      "stem": "The smallest separations felt as two points are 3 mm on a fingertip and 25 mm on an arm.",
+      "parts": [
+        [
+          "Which site is more sensitive?",
+          "The fingertip."
+        ],
+        [
+          "Use the thresholds to explain.",
+          "It distinguishes two points only 3 mm apart compared with 25 mm on the arm."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Site X has a two-point threshold of 6 mm; site Y needs 18 mm.",
+      "parts": [
+        [
+          "Which is more sensitive in this test?",
+          "X."
+        ],
+        [
+          "Explain using both numbers and their meaning.",
+          "X resolves two touches 6 mm apart, whereas Y needs 18 mm."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "The palm resolves two points at 10 mm and the back at 35 mm.",
+      "parts": [
+        [
+          "Which is less sensitive in this test?",
+          "The back."
+        ],
+        [
+          "Justify by comparing the minimum separations.",
+          "The back needs a larger separation, 35 mm versus 10 mm on the palm."
+        ]
+      ]
+    },
+    "coach": "A smaller threshold means two closer points can be distinguished."
+  },
+  "10.6": {
+    "goal": "Compare reactions using ruler-drop results and repeats.",
+    "terms": "reaction time 反應時間 · repeat trial 重複試驗",
+    "concept": "A ruler dropped from rest travels farther before a slower catch. Repeated trials reveal variation and allow a more representative comparison.",
+    "skills": [
+      "Interpret catch distance",
+      "Use repeated measurements"
+    ],
+    "guide": {
+      "stem": "Two catches made from the same start are 8 cm and 16 cm.",
+      "parts": [
+        [
+          "Which catch indicates the shorter reaction time?",
+          "8 cm because the ruler fell less far."
+        ],
+        [
+          "Why collect several trials for each pupil?",
+          "To reveal variation and obtain a more representative result."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "At the same starting position, Jo's mean drop is 12 cm and Lin's is 19 cm over five trials.",
+      "parts": [
+        [
+          "Who reacted faster? Use both readings.",
+          "Jo: 12 cm is a shorter drop than 19 cm."
+        ],
+        [
+          "Why compare means from several trials?",
+          "A mean reduces the influence of random trial-to-trial variation."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A pupil's two sessions have mean drops of 21 cm then 15 cm with the same release method.",
+      "parts": [
+        [
+          "In which session was the mean response quicker? Cite data.",
+          "The second: 15 cm compared with 21 cm."
+        ],
+        [
+          "Why avoid drawing the same conclusion from one catch per session?",
+          "One catch may be unusually fast or slow and may not represent the session."
+        ]
+      ]
+    },
+    "coach": "A shorter drop means less time only when release conditions match. Repeats reveal variation."
+  }
+}

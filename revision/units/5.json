@@ -1,0 +1,149 @@
+{
+  "5.1": {
+    "goal": "Trace energy to a useful output and a second output.",
+    "terms": "energy conversion 能量轉換 · thermal energy 熱能",
+    "concept": "Energy can have more than one output. Decide which output serves the device's purpose and account for some of the rest.",
+    "skills": [
+      "Name the useful output",
+      "Account for another output"
+    ],
+    "guide": {
+      "stem": "A motor lifts a load and warms slightly.",
+      "parts": [
+        [
+          "What useful energy increases as the load rises?",
+          "Gravitational potential energy of the load."
+        ],
+        [
+          "Where does some of the other energy go?",
+          "Into thermal energy of the motor and surroundings."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "An electric fan moves air. Its motor also becomes warm.",
+      "parts": [
+        [
+          "Identify the useful output in the moving air.",
+          "Kinetic energy."
+        ],
+        [
+          "Explain why the useful output is smaller than the electrical input.",
+          "Some energy is transferred as thermal energy to the fan or surroundings, or as sound."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A battery lamp lights a path and the casing warms up.",
+      "parts": [
+        [
+          "Which output is useful for lighting the path?",
+          "Light energy."
+        ],
+        [
+          "Account for some input energy that does not light the path.",
+          "Some becomes thermal energy that warms the lamp and surroundings."
+        ]
+      ]
+    },
+    "coach": "Name the energy in the useful output. Account for the rest by stating another form or destination."
+  },
+  "5.2": {
+    "goal": "Identify how thermal energy travels and cite a clue.",
+    "terms": "conduction 傳導 · convection 對流 · radiation 輻射",
+    "concept": "Conduction transfers thermal energy along material. Convection involves moving fluid. Radiation can travel across empty space.",
+    "skills": [
+      "Name the process",
+      "Use the physical clue"
+    ],
+    "guide": {
+      "stem": "One end of a metal rod is heated. The far end warms without the rod moving.",
+      "parts": [
+        [
+          "Name the main transfer along the rod.",
+          "Conduction."
+        ],
+        [
+          "Which clue supports this choice?",
+          "Energy travels along continuous solid metal."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Warm water rises from the bottom of a container as cooler water sinks.",
+      "parts": [
+        [
+          "Name the process carrying thermal energy with the water.",
+          "Convection."
+        ],
+        [
+          "Give the evidence for that process.",
+          "The fluid itself moves and carries thermal energy."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Sunlight warms a rock on a spacecraft through empty space.",
+      "parts": [
+        [
+          "Name the transfer process across empty space.",
+          "Radiation."
+        ],
+        [
+          "Explain why convection cannot account for that transfer.",
+          "There is no fluid crossing the empty space to carry energy."
+        ]
+      ]
+    },
+    "coach": "Look for moving fluid, contact through a solid, or transfer across empty space."
+  },
+  "5.3": {
+    "goal": "Choose storage using the timing of energy supply and demand.",
+    "terms": "renewable energy 可再生能源 · storage 儲能",
+    "concept": "Compare when energy is available with when it is needed. Surplus generation can be stored for later use.",
+    "skills": [
+      "Find a supply gap",
+      "Explain the storage role"
+    ],
+    "guide": {
+      "stem": "Solar panels power a path light after dark using a battery.",
+      "parts": [
+        [
+          "When do the panels collect energy?",
+          "In daylight."
+        ],
+        [
+          "What is the battery's role?",
+          "It stores energy for use when the panels have no sunlight."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A cabin's panels generate 600 Wh during the day and 0 Wh after sunset. Its lights need 200 Wh at night.",
+      "parts": [
+        [
+          "Identify the period with unmet demand if there is no storage.",
+          "After sunset or at night."
+        ],
+        [
+          "Explain how a battery can supply the lamps then.",
+          "Charge it with some daytime output and discharge it at night."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A turbine produces more electricity than needed overnight but very little on a calm morning. Demand peaks that morning.",
+      "parts": [
+        [
+          "Identify the period of insufficient supply.",
+          "The calm morning."
+        ],
+        [
+          "How could stored energy help?",
+          "Store surplus overnight and release it during morning demand."
+        ]
+      ]
+    },
+    "coach": "Compare the time of production with the time of demand before explaining storage."
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "6.1": {
+    "goal": "Distinguish visible movement from a particle explanation.",
+    "terms": "random motion 無規運動 · diffusion 擴散",
+    "concept": "Particles are in constant random motion. Visible specks can be struck unevenly by smaller invisible particles; diffusion describes spreading through random motion.",
+    "skills": [
+      "State an observation",
+      "Explain using particles"
+    ],
+    "guide": {
+      "stem": "Under a microscope smoke specks move in a zigzag path in still air.",
+      "parts": [
+        [
+          "Describe what the observer sees.",
+          "The visible smoke specks move irregularly."
+        ],
+        [
+          "What makes them change direction?",
+          "Uneven collisions with invisible moving air particles."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A tiny pollen grain seen through a microscope changes direction repeatedly in still water.",
+      "parts": [
+        [
+          "Describe the movement you actually see.",
+          "The pollen grain moves irregularly and repeatedly changes direction."
+        ],
+        [
+          "Use the particle model to explain its movement.",
+          "Randomly moving water particles strike the grain unevenly."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Dye spreads gradually through still water after a drop is added.",
+      "parts": [
+        [
+          "State an observation without using a particle explanation.",
+          "The coloured region spreads through the water."
+        ],
+        [
+          "Explain the spreading using particles.",
+          "Dye particles move randomly and disperse among the water particles."
+        ]
+      ]
+    },
+    "source": "2024/25 A11, A20; 2025/26 A9",
+    "coach": "The speck you see and the invisible particles hitting it are different objects."
+  },
+  "6.2": {
+    "goal": "Link particle spacing and movement to properties.",
+    "terms": "closely packed 排列緊密 · fixed volume 固定體積",
+    "concept": "Closely packed particles allow little compression. Liquid particles can slide past one another; solid particles vibrate about fixed positions.",
+    "skills": [
+      "Use particle spacing",
+      "Use particle movement"
+    ],
+    "guide": {
+      "stem": "Water in a syringe hardly compresses but changes shape when poured.",
+      "parts": [
+        [
+          "Explain the small compression.",
+          "Its particles are close together with little empty space."
+        ],
+        [
+          "Why can water change shape?",
+          "The particles can slide past one another."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A liquid keeps almost the same volume when pressed and takes the shape of a new cup.",
+      "parts": [
+        [
+          "Explain its nearly fixed volume in particle terms.",
+          "Its particles are close together, leaving little room to compress."
+        ],
+        [
+          "Explain why its shape changes.",
+          "Its particles move past each other rather than remaining in fixed positions."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A solid metal block is hard to compress and keeps its own shape.",
+      "parts": [
+        [
+          "Use particle spacing to explain the first property.",
+          "The particles are close together, with little space to reduce."
+        ],
+        [
+          "Use particle movement to explain the second property.",
+          "They vibrate about fixed positions instead of sliding past one another."
+        ]
+      ]
+    },
+    "source": "2024/25 C2(a–c); 2025/26 A11, D1(a)(ii)",
+    "coach": "Use spacing for compression or volume. Use freedom of movement for shape."
+  },
+  "6.3": {
+    "goal": "Decide whether to calculate mass or explain volume using particles.",
+    "terms": "mass 質量 · volume 體積 · spaces between particles 粒子間的空隙",
+    "concept": "In a closed system, dissolving conserves total mass. Volumes need not add: in a simple particle model, particles of one substance can occupy spaces among others.",
+    "skills": [
+      "Conserve mass",
+      "Explain a volume observation"
+    ],
+    "guide": {
+      "stem": "In a closed container, 4 g salt dissolves in 50 g water. The final volume is smaller than the sum of the separate volumes.",
+      "parts": [
+        [
+          "Which operation gives the final mass?",
+          "4 + 50 = 54 g."
+        ],
+        [
+          "Use the particle model to explain why volumes need not add.",
+          "There are spaces between particles, and particles of one substance can fit among those of the other."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "In a covered vessel, 12 g sugar dissolves completely in 80 g water. Nothing escapes. The final volume is smaller than the sum of the two starting volumes.",
+      "parts": [
+        [
+          "Calculate the final mass with unit.",
+          "12 + 80 = 92 g."
+        ],
+        [
+          "Explain the observed volume using spaces in the particle model.",
+          "Particles of one substance occupy some spaces between particles of the other when mixed."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A closed sample contains 150 g water and 8 g salt. After dissolving, the volumes measured separately do not add to the final volume.",
+      "parts": [
+        [
+          "Find the mass of the solution.",
+          "158 g."
+        ],
+        [
+          "A pupil says some particles disappeared. Explain the smaller combined volume without losing particles.",
+          "Particles can occupy spaces between other particles, so a smaller combined volume is possible with all particles present."
+        ]
+      ]
+    },
+    "source": "2024/25 B(d), C2(d); 2025/26 B(e), D1(a)(i, iii), D1(b)",
+    "coach": "Circle mass or volume first. Check whether your explanation accounts for all the particles."
+  },
+  "6.4": {
+    "goal": "Explain expansion without changing the size of a particle.",
+    "terms": "thermal expansion 熱脹 · average spacing 平均間距",
+    "concept": "Heating usually increases the average spacing of particles. The particles themselves retain their size.",
+    "skills": [
+      "Describe particle spacing",
+      "Connect spacing to size"
+    ],
+    "guide": {
+      "stem": "A metal rail gets longer on a hot day.",
+      "parts": [
+        [
+          "What happens to the average distance between particles?",
+          "It increases."
+        ],
+        [
+          "Does each particle get larger?",
+          "No; larger spacing makes the whole rail longer."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A metal ring expands when gently warmed. A pupil draws larger particles after heating.",
+      "parts": [
+        [
+          "Correct the drawing in words.",
+          "Draw particles the same size but with greater average spacing."
+        ],
+        [
+          "Explain the increase in ring size.",
+          "The same particles are farther apart on average, so the metal occupies more space."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A warm metal bar contracts as it cools. A sketch shows smaller particles at the end.",
+      "parts": [
+        [
+          "Correct the particle sizes and spacing in the final sketch.",
+          "Keep particles the same size and draw smaller average spaces."
+        ],
+        [
+          "Explain why the bar is shorter.",
+          "The reduced spacing means the same particles occupy less space."
+        ]
+      ]
+    },
+    "source": "2024/25 B(e–f), D2(a)(iii); 2025/26 B(f), D2(b)(ii)",
+    "coach": "Keep the particle size fixed in both drawings; change the gaps."
+  },
+  "6.5": {
+    "goal": "Explain pressure changes using collisions with a wall.",
+    "terms": "gas pressure 氣壓 · collision 碰撞",
+    "concept": "Gas particles exert forces when they hit a surface. At the same temperature, changing their number in a fixed volume changes the collision rate on the walls.",
+    "skills": [
+      "Predict the pressure change",
+      "Explain with wall collisions"
+    ],
+    "guide": {
+      "stem": "Air is removed from a rigid tank. Volume and temperature stay fixed.",
+      "parts": [
+        [
+          "Predict the pressure change.",
+          "Pressure falls."
+        ],
+        [
+          "What happens at the wall?",
+          "Fewer particles hit each unit area of wall per second."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Extra air enters a rigid vessel at constant temperature and the valve closes.",
+      "parts": [
+        [
+          "How does pressure change?",
+          "Pressure increases."
+        ],
+        [
+          "Use collisions to explain why.",
+          "More particles in the same volume give more frequent impacts on each unit area of wall."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Half the gas particles are removed from a rigid vessel. The gas returns to its original temperature.",
+      "parts": [
+        [
+          "How does the final pressure compare with the start?",
+          "It is lower."
+        ],
+        [
+          "Explain the change using particles and a surface.",
+          "Fewer particles remain, so collisions with each unit area of wall are less frequent."
+        ]
+      ]
+    },
+    "source": "2024/25 A17–19, D1; 2025/26 A8, E1(b) (optional)",
+    "coach": "State what hits what and how often. “They move around” alone does not explain pressure."
+  },
+  "6.6": {
+    "goal": "Calculate density and locate an object in layered liquids.",
+    "terms": "density 密度 · displaced volume 排開體積",
+    "concept": "Density equals mass divided by volume. An object sinks through a less dense liquid but floats on a denser one.",
+    "skills": [
+      "Calculate density with a unit",
+      "Compare densities"
+    ],
+    "guide": {
+      "stem": "A 12 g object displaces 10 cm³. Oil is 0.8 and syrup is 1.4 g/cm³.",
+      "parts": [
+        [
+          "Calculate the object's density.",
+          "12 ÷ 10 = 1.2 g/cm³."
+        ],
+        [
+          "Where does it settle in the two layers?",
+          "At their boundary: it sinks through oil but floats on syrup."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A 30 g block raises a cylinder reading from 40 to 65 cm³. Oil, water and syrup have densities 0.8, 1.0 and 1.4 g/cm³ respectively. Assume the liquids form layers.",
+      "parts": [
+        [
+          "Calculate the block's density, showing its volume.",
+          "Volume = 25 cm³; density = 30 ÷ 25 = 1.2 g/cm³."
+        ],
+        [
+          "Locate the block after it settles and justify the position.",
+          "At the water–syrup boundary because it is denser than water but less dense than syrup."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "An 18 g bead raises the reading from 20 to 40 cm³. Oil above water has density 0.80 g/cm³; water has density 1.00 g/cm³.",
+      "parts": [
+        [
+          "Calculate the density of the bead.",
+          "Volume = 20 cm³; density = 18 ÷ 20 = 0.90 g/cm³."
+        ],
+        [
+          "Locate the bead and compare densities.",
+          "At the oil–water boundary: denser than oil but less dense than water."
+        ]
+      ]
+    },
+    "source": "2024/25 A21–22, D2; 2025/26 A12, D2(a–b)",
+    "coach": "Subtract the two cylinder readings first. For position, compare the object's density with the liquid above and below."
+  }
+}
