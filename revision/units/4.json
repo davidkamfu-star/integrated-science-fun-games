@@ -1,0 +1,296 @@
+{
+  "4.1": {
+    "goal": "Calculate total magnification and link a structure to its function.",
+    "terms": "magnification 放大率 · nucleus 細胞核",
+    "concept": "Multiply eyepiece power by objective power. Identify a cell structure by the job it performs.",
+    "skills": [
+      "Calculate magnification",
+      "Link structure to function"
+    ],
+    "guide": {
+      "stem": "Use a 10× eyepiece and a 4× objective to view a green leaf cell.",
+      "parts": [
+        [
+          "What is the total magnification?",
+          "10 × 4 = 40×."
+        ],
+        [
+          "Which structure absorbs light for photosynthesis?",
+          "The chloroplast."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A pupil views a plant cell with a 10× eyepiece and 20× objective. A thick outer cell wall is visible.",
+      "parts": [
+        [
+          "Calculate the total magnification.",
+          "10 × 20 = 200×."
+        ],
+        [
+          "State one function of the cell wall.",
+          "It supports the cell or helps it keep its shape."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A microscope has a 5× eyepiece and a 40× objective. The observed cell has a labelled nucleus.",
+      "parts": [
+        [
+          "Calculate the total magnification.",
+          "5 × 40 = 200×."
+        ],
+        [
+          "What does the nucleus do?",
+          "It controls cell activities or contains genetic material."
+        ]
+      ]
+    },
+    "coach": "Multiply the two lens powers. For a function mark, write what the structure does."
+  },
+  "4.2": {
+    "goal": "Distinguish a tissue from an organ and a system.",
+    "terms": "tissue 組織 · organ 器官 · system 系統",
+    "concept": "Similar cells working together form tissue. Different tissues work together in an organ, and several organs form a system.",
+    "skills": [
+      "Identify the level",
+      "Explain the next level"
+    ],
+    "guide": {
+      "stem": "Many muscle cells form muscle tissue in a stomach. The stomach works with the intestine.",
+      "parts": [
+        [
+          "What level is the stomach?",
+          "An organ."
+        ],
+        [
+          "Why do the stomach and intestine belong to one system?",
+          "They are organs working together in digestion."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Heart muscle tissue forms part of the heart. The heart works with blood vessels to transport blood.",
+      "parts": [
+        [
+          "What level of organisation is the heart?",
+          "An organ."
+        ],
+        [
+          "Explain why the heart and blood vessels together can be described as a system.",
+          "Different organs work together to transport blood."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "The small intestine contains several tissues. It works with the stomach and other organs to digest food.",
+      "parts": [
+        [
+          "What level of organisation is the small intestine?",
+          "An organ."
+        ],
+        [
+          "Explain what makes the digestive system a higher level.",
+          "Several organs work together in digestion."
+        ]
+      ]
+    },
+    "coach": "Ask whether the units working together are cells, tissues or organs."
+  },
+  "4.3": {
+    "goal": "Track chromosome numbers from sex cells to the fertilised egg.",
+    "terms": "gamete 生殖細胞 · chromosome 染色體",
+    "concept": "A typical human sperm and egg each have 23 chromosomes. At fertilisation their sets combine in the zygote.",
+    "skills": [
+      "Identify the sex cell",
+      "Combine chromosome sets"
+    ],
+    "guide": {
+      "stem": "A human egg is formed in an ovary and carries 23 chromosomes.",
+      "parts": [
+        [
+          "Where is a sperm formed?",
+          "In a testis."
+        ],
+        [
+          "How many chromosomes usually enter the zygote from both cells together?",
+          "23 + 23 = 46."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A diagram labels P as a human ovary and Q as a testis.",
+      "parts": [
+        [
+          "Which produces eggs, and how many chromosomes does one typical egg contain?",
+          "P produces eggs, each normally carrying 23 chromosomes."
+        ],
+        [
+          "Explain how fertilisation restores 46 chromosomes.",
+          "A set of 23 from the sperm combines with 23 from the egg."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "In an animal species a sperm and an egg each carry 8 chromosomes.",
+      "parts": [
+        [
+          "If structure X produces eggs, name the organ.",
+          "Ovary."
+        ],
+        [
+          "Predict the chromosome number of the zygote and give the calculation.",
+          "8 + 8 = 16."
+        ]
+      ]
+    },
+    "coach": "Check whether the question shows one sex cell or the cell after the two sets combine."
+  },
+  "4.4": {
+    "goal": "Separate the site of fertilisation from the site of implantation.",
+    "terms": "oviduct 輸卵管 · implantation 着床",
+    "concept": "Fertilisation usually occurs in an oviduct. The developing embryo divides and later embeds in the lining of the uterus.",
+    "skills": [
+      "Locate fertilisation",
+      "Locate implantation"
+    ],
+    "guide": {
+      "stem": "A sperm reaches an egg. Several days later the developing embryo attaches to a lining.",
+      "parts": [
+        [
+          "Where do the sperm and egg normally meet?",
+          "In an oviduct."
+        ],
+        [
+          "Which lining receives the embryo?",
+          "The uterine lining."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A route map labels A ovary, B oviduct, C uterus and D vagina.",
+      "parts": [
+        [
+          "Name the labelled site where fertilisation usually occurs.",
+          "B, the oviduct."
+        ],
+        [
+          "Name the site and tissue where implantation normally occurs.",
+          "C, the lining of the uterus."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A student writes that a sperm normally fertilises an egg in the uterus and the embryo implants in the ovary.",
+      "parts": [
+        [
+          "Correct the first location.",
+          "Fertilisation usually occurs in an oviduct."
+        ],
+        [
+          "Correct the second location.",
+          "The embryo normally implants in the uterine lining."
+        ]
+      ]
+    },
+    "coach": "Mark two places on the route: where the cells meet and where the embryo attaches."
+  },
+  "4.5": {
+    "goal": "Match a care measure to its stage and purpose.",
+    "terms": "prenatal 產前 · newborn 新生嬰兒",
+    "concept": "Prenatal care occurs during pregnancy. Newborn care starts after birth. Explain what the chosen measure helps a caregiver check or provide.",
+    "skills": [
+      "Identify the stage",
+      "Explain its purpose"
+    ],
+    "guide": {
+      "stem": "A clinic monitors a fetus by ultrasound. Later a parent arranges feeding for the newborn.",
+      "parts": [
+        [
+          "Which action is prenatal?",
+          "Ultrasound during pregnancy."
+        ],
+        [
+          "What can the scan help monitor?",
+          "The development of the fetus."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A nurse checks a pregnant person's blood pressure at an antenatal appointment. The family later records feeds after birth.",
+      "parts": [
+        [
+          "Which check belongs to prenatal care?",
+          "The blood-pressure check at the antenatal appointment."
+        ],
+        [
+          "Why is this check useful?",
+          "It can identify changes in the pregnant person's health that need follow-up."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A newborn is regularly weighed at a clinic. A pregnancy scan was completed months earlier.",
+      "parts": [
+        [
+          "Which action is care after birth?",
+          "Weighing the newborn."
+        ],
+        [
+          "What can repeated measurements help the clinic monitor?",
+          "Growth of the baby over time."
+        ]
+      ]
+    },
+    "coach": "Use the time of the action to choose the stage, then explain why the measurement or care is useful."
+  },
+  "4.6": {
+    "goal": "Recognise a pattern of variation and avoid an unsupported cause.",
+    "terms": "continuous variation 連續變異 · heredity 遺傳",
+    "concept": "Measurements can vary across a range; some traits form distinct categories. A pattern alone cannot separate genetic and environmental effects.",
+    "skills": [
+      "Classify the pattern",
+      "Assess the evidence"
+    ],
+    "guide": {
+      "stem": "Heights form a range. Two siblings with similar genes have different diets.",
+      "parts": [
+        [
+          "What type of variation is height?",
+          "Continuous variation."
+        ],
+        [
+          "Does a height difference alone prove a genetic cause?",
+          "No. Diet or other conditions may contribute."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Heights of seedlings range from 12.1 to 19.8 cm. The plants received different amounts of light and came from different parents.",
+      "parts": [
+        [
+          "Classify the height variation.",
+          "Continuous because it spans a range."
+        ],
+        [
+          "Can height differences be assigned to genes alone? Give a reason.",
+          "No; light conditions also differed."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Leaf lengths range from 4.0 to 7.6 cm on plants grown in different soils. Their ancestry was not controlled.",
+      "parts": [
+        [
+          "Classify the length data.",
+          "Continuous variation."
+        ],
+        [
+          "Why cannot this result establish that soil alone caused the differences?",
+          "Genetic differences among plants were not controlled."
+        ]
+      ]
+    },
+    "coach": "A range is a pattern. Before claiming a cause, check what else varied between the organisms."
+  }
+}

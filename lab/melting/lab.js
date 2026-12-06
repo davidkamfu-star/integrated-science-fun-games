@@ -61,7 +61,7 @@ function updatePanel(){
     (run.heater&&!run.paused?'<p>Watch the amber trace. The run stops when the liquid reaches 8 °C.</p>':actions(btn(run.heater?'pause':'heat',run.heater?'Resume retest':'Run the retest','primary')))+
     '<p class="meta">First run · '+fmtTime(plateauSeconds(first))+' of heating during melting</p>';
   if(phase==='compare')html=compareView(plateauSeconds(first),plateauSeconds(run))+'<p>You predicted “'+retestOptions.find(o=>o[0]===retestPrediction)[1]+'”. Which conclusion do the two runs support?</p>'+choices(retestOptions);
-  if(phase==='complete')html='<div class="award" aria-hidden="true">✦</div><p><b>The thermometer was working.</b> While both states were present, the heater melted ice at 0 °C. Doubling the mass doubled the heating time needed for melting.</p>'+compareView(award.first,award.second)+actions(btn('restart','Play again','primary'),'<a class="quiet" href="../../#mission-2.1">Back to Unit 2.1</a>');
+  if(phase==='complete')html='<div class="award" aria-hidden="true">✦</div><p><b>The thermometer was working.</b> While both states were present, the heater melted ice at 0 °C. Doubling the mass doubled the heating time needed for melting.</p>'+compareView(award.first,award.second)+actions('<a class="primary" href="../../revision/#2.1/guide">Write an answer with my readings</a>',btn('restart','Play again','quiet'),'<a class="quiet" href="../../#mission-2.1">Back to Unit 2.1</a>');
   $('#task').innerHTML=html;
   mobileLink();paint();
 }

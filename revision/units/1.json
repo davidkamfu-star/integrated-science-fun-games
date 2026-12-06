@@ -1,0 +1,202 @@
+{
+  "1.1": {
+    "goal": "Separate an observation from an explanation and judge new evidence.",
+    "terms": "observation 觀察 · inference 推論",
+    "concept": "An observation is something you detect or measure. An explanation can change when repeated observations contradict it.",
+    "skills": [
+      "Identify evidence",
+      "Evaluate a claim"
+    ],
+    "guide": {
+      "stem": "Two pupils see drops on the outside of a cold sealed bottle. One says water passed through the plastic.",
+      "parts": [
+        [
+          "Which statement describes something they observed?",
+          "Drops appeared on the outside of the bottle."
+        ],
+        [
+          "What else should be tested before accepting their explanation?",
+          "Repeat with another sealed container or compare a cold and a warm bottle under the same conditions."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A class claims every metal sinks in water. Three groups record a piece of the same metal floating each time under the same conditions.",
+      "parts": [
+        [
+          "State one observation without giving a reason.",
+          "The metal floated in each of the three trials."
+        ],
+        [
+          "What should the class do with its original claim if the observations are confirmed?",
+          "Revise the claim because repeated evidence contradicts the word every."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A class says every seed sprouts in three days. Several healthy seeds in repeated trials sprout on day five.",
+      "parts": [
+        [
+          "Give one observation rather than an inference.",
+          "Several seeds sprouted on day five."
+        ],
+        [
+          "How should the confirmed results affect the claim?",
+          "Revise the three-day claim to allow the later observations."
+        ]
+      ]
+    },
+    "source": "2024/25 A4, B(a); 2025/26 A4, B(a)",
+    "coach": "Write what someone could see or measure. Save your explanation for the second sentence."
+  },
+  "1.2": {
+    "goal": "Name a measured outcome and a fair control precisely.",
+    "terms": "dependent variable 因變量 · controlled variable 控制變量",
+    "concept": "The outcome names the quantity and the object measured. A control names what must start or stay the same across the comparison.",
+    "skills": [
+      "Name the measurement",
+      "Name a control"
+    ],
+    "guide": {
+      "stem": "Compare two heaters using identical beakers of water. Record the temperature after exactly four minutes.",
+      "parts": [
+        [
+          "What outcome will you record?",
+          "The temperature of the water after four minutes."
+        ],
+        [
+          "Name one starting condition that must be equal.",
+          "The initial temperature of the water, or the volume of water."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Two brands of paper towel are tested for absorption. Equal-sized pieces are dipped in water and weighed before and after dipping.",
+      "parts": [
+        [
+          "Name an outcome that measures how much water each piece absorbs.",
+          "The increase in mass of each towel after dipping."
+        ],
+        [
+          "Besides piece size, state one quantity to keep the same.",
+          "Keep the dipping time the same, or keep the draining time before weighing the same."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A pupil compares two insulation materials around identical cups. Water temperature is recorded after ten minutes.",
+      "parts": [
+        [
+          "Name an outcome for comparing the insulation.",
+          "The drop in water temperature over ten minutes, or the final water temperature given equal starting temperatures."
+        ],
+        [
+          "Name a starting condition that must match.",
+          "Use the same starting water temperature or the same volume of water."
+        ]
+      ]
+    },
+    "source": "2024/25 C1(c–d); 2025/26 C2(a–d)",
+    "coach": "After a word such as “temperature”, add whose temperature and when it is read."
+  },
+  "1.3": {
+    "goal": "Link a specific laboratory risk to a suitable precaution.",
+    "terms": "hazard 危害 · precaution 預防措施",
+    "concept": "Identify what could harm someone, then choose an action that reduces that particular risk.",
+    "skills": [
+      "Identify the risk",
+      "Match a precaution"
+    ],
+    "guide": {
+      "stem": "A schoolbag is in the aisle between benches during a practical.",
+      "parts": [
+        [
+          "What accident could happen?",
+          "Someone could trip over the bag."
+        ],
+        [
+          "How can the class remove that risk?",
+          "Store the bag away from the walkway."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A student wearing loose goggles on top of her head is about to watch a liquid being stirred. The liquid could splash.",
+      "parts": [
+        [
+          "Which part of her body is exposed to the splash?",
+          "Her eyes are exposed."
+        ],
+        [
+          "Describe one change that protects that part.",
+          "Wear the goggles properly over her eyes."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A broken beaker lies on a bench. Another pupil reaches for a notebook beside it.",
+      "parts": [
+        [
+          "Identify the immediate risk.",
+          "A hand could be cut by a sharp edge."
+        ],
+        [
+          "What should the pupil do before retrieving the notebook?",
+          "Keep clear and alert the teacher so the broken glass can be removed safely."
+        ]
+      ]
+    },
+    "source": "2024/25 A6, C1; 2025/26 B(c), C1(b)(iii)",
+    "coach": "Name the body part or person at risk. Choose a precaution that blocks that exact risk."
+  },
+  "1.4": {
+    "goal": "Represent apparatus in a labelled sectional diagram.",
+    "terms": "measuring cylinder 量筒 · sectional diagram 縱切面圖",
+    "concept": "A sectional diagram shows an apparatus in outline from the side. Label lines should point to the part named. A thermometer measuring a liquid has its bulb immersed clear of the glass.",
+    "skills": [
+      "Represent the arrangement",
+      "Identify the parts"
+    ],
+    "guide": {
+      "stem": "A student measures the temperature of water in a beaker using a thermometer.",
+      "parts": [
+        [
+          "Describe where the thermometer bulb belongs.",
+          "In the water, clear of the base and sides of the beaker."
+        ],
+        [
+          "Which two apparatus names should appear as labels?",
+          "Beaker and thermometer."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Sketch a side sectional view of a beaker containing water and a thermometer positioned to measure the water temperature.",
+      "parts": [
+        [
+          "Show the arrangement, or describe each position if using text.",
+          "Show the beaker outline with water and a thermometer bulb below the surface, clear of the base and sides."
+        ],
+        [
+          "Add two labels. In a text answer, say where each label line ends.",
+          "Beaker points to the vessel and thermometer points to the measuring instrument."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A small stone hangs by a thread fully under water in a measuring cylinder. Sketch a side sectional view or describe the positions.",
+      "parts": [
+        [
+          "Show the cylinder, water surface and submerged stone.",
+          "The stone is fully below the surface and hangs inside the upright cylinder."
+        ],
+        [
+          "Label the measuring vessel and the object whose volume is being found.",
+          "Measuring cylinder points to the vessel and stone points to the submerged object."
+        ]
+      ]
+    },
+    "source": "2024/25 A2, A5, A8; 2025/26 A3, A5, C1(a)(ii)",
+    "coach": "Draw one clean side outline per item. Make each label line end on the part it names."
+  }
+}

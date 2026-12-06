@@ -1,0 +1,345 @@
+{
+  "7.1": {
+    "goal": "Find a gas volume from a percentage of air.",
+    "terms": "mixture 混合物 · percentage by volume 體積百分比",
+    "concept": "For a gas mixture under the same conditions, multiply total volume by the gas percentage divided by 100.",
+    "skills": [
+      "Read the percentage",
+      "Calculate the gas volume"
+    ],
+    "guide": {
+      "stem": "A 100 cm³ air sample contains about 21% oxygen by volume.",
+      "parts": [
+        [
+          "Write 21% as a decimal.",
+          "0.21."
+        ],
+        [
+          "How much oxygen is in the sample?",
+          "100 × 0.21 = 21 cm³."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A 500 cm³ sample of air contains 21% oxygen by volume.",
+      "parts": [
+        [
+          "Write the fraction of the sample that is oxygen.",
+          "21/100 or 0.21."
+        ],
+        [
+          "Calculate the oxygen volume with a unit.",
+          "500 × 0.21 = 105 cm³."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A 200 cm³ sample of dry air contains 78% nitrogen by volume.",
+      "parts": [
+        [
+          "Express the nitrogen fraction as a decimal.",
+          "0.78."
+        ],
+        [
+          "Calculate the nitrogen volume.",
+          "200 × 0.78 = 156 cm³."
+        ]
+      ]
+    },
+    "coach": "Convert the percentage to a fraction of one before multiplying; carry the original volume unit to your answer."
+  },
+  "7.2": {
+    "goal": "Use a leaf comparison to support a photosynthesis conclusion.",
+    "terms": "starch 澱粉 · control 對照 · photosynthesis 光合作用",
+    "concept": "A blue-black iodine result indicates starch. Comparing otherwise similar areas helps isolate the factor being investigated.",
+    "skills": [
+      "Interpret the test",
+      "Link the comparison to the factor"
+    ],
+    "guide": {
+      "stem": "Part of a previously destarched green leaf is covered. In sunlight only the uncovered part tests blue-black.",
+      "parts": [
+        [
+          "Where was starch detected?",
+          "In the uncovered area."
+        ],
+        [
+          "What difference between the areas explains this result?",
+          "Only the uncovered area received light."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A destarched variegated leaf receives light. Green regions turn blue-black with iodine; white regions stay brown.",
+      "parts": [
+        [
+          "Which regions contain detectable starch?",
+          "The green regions."
+        ],
+        [
+          "Use the comparison to infer the role of chlorophyll.",
+          "Only regions containing chlorophyll formed detectable starch under these conditions, supporting its role in photosynthesis."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Two similar destarched plants receive equal light. One has carbon dioxide available; one does not. Only the first gives a blue-black leaf test.",
+      "parts": [
+        [
+          "Where was starch detected?",
+          "In the leaf with carbon dioxide available."
+        ],
+        [
+          "What conclusion does the controlled comparison support?",
+          "Carbon dioxide is needed for photosynthesis to produce the carbohydrate stored as starch."
+        ]
+      ]
+    },
+    "coach": "A colour change is evidence of starch. Use the difference between the setups to infer the factor being tested."
+  },
+  "7.3": {
+    "goal": "Explain how living cells release energy in darkness.",
+    "terms": "respiration 呼吸作用 · glucose 葡萄糖",
+    "concept": "Living cells respire day and night. Aerobic respiration releases energy from glucose using oxygen.",
+    "skills": [
+      "Name the process",
+      "State its inputs or purpose"
+    ],
+    "guide": {
+      "stem": "A seedling root needs energy underground in the dark.",
+      "parts": [
+        [
+          "Which process releases usable energy?",
+          "Respiration."
+        ],
+        [
+          "Which food molecule can supply that energy?",
+          "Glucose."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A plant in a dark room continues to grow slowly using stored food and oxygen.",
+      "parts": [
+        [
+          "Name the process that supplies energy to its living cells.",
+          "Aerobic respiration."
+        ],
+        [
+          "Explain why growth can continue for a time without light.",
+          "Cells can use oxygen to release energy from stored food such as glucose."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A runner's muscle cells use oxygen while working in a dark gym.",
+      "parts": [
+        [
+          "Name the energy-releasing process.",
+          "Aerobic respiration."
+        ],
+        [
+          "Which food molecule can be broken down and what does this supply?",
+          "Glucose is broken down to release energy for muscle activity."
+        ]
+      ]
+    },
+    "coach": "Plants respire in darkness too. Name the process and where its energy comes from."
+  },
+  "7.4": {
+    "goal": "Explain net gas changes in light and darkness.",
+    "terms": "net change 淨變化 · gas exchange 氣體交換",
+    "concept": "Plants respire in light and dark. In strong light, photosynthesis may use carbon dioxide faster than respiration releases it.",
+    "skills": [
+      "Read the direction",
+      "Explain the net change"
+    ],
+    "guide": {
+      "stem": "A sealed dark chamber with leaves shows oxygen falling from 21% to 20%.",
+      "parts": [
+        [
+          "Describe the oxygen change.",
+          "Oxygen decreases."
+        ],
+        [
+          "Which process accounts for it?",
+          "Respiration consumes oxygen while photosynthesis stops in darkness."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A lit chamber with a healthy green plant shows carbon dioxide falling from 600 to 440 ppm.",
+      "parts": [
+        [
+          "Describe the change with evidence.",
+          "Carbon dioxide falls from 600 to 440 ppm."
+        ],
+        [
+          "Explain the net change even though cells still respire.",
+          "Photosynthesis removes carbon dioxide faster than respiration releases it."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "In a dark chamber with living leaves, carbon dioxide rises from 420 to 530 ppm.",
+      "parts": [
+        [
+          "State the change using both readings.",
+          "It rises from 420 to 530 ppm."
+        ],
+        [
+          "Explain the rise in terms of both processes.",
+          "Respiration releases carbon dioxide while photosynthesis does not remove it in darkness."
+        ]
+      ]
+    },
+    "coach": "Say which process removes the gas and which supplies it before describing the net change."
+  },
+  "7.5": {
+    "goal": "Identify exhaled air from paired gas readings.",
+    "terms": "inhaled air 吸入空氣 · exhaled air 呼出空氣",
+    "concept": "Exhaled air generally contains less oxygen and more carbon dioxide than inhaled air because gases are exchanged in the lungs.",
+    "skills": [
+      "Choose the sample",
+      "Support it with a comparison"
+    ],
+    "guide": {
+      "stem": "Sample A has 21% oxygen and sample B has 16%. One was exhaled.",
+      "parts": [
+        [
+          "Which sample fits exhaled air?",
+          "B."
+        ],
+        [
+          "Give the comparison supporting your choice.",
+          "B has less oxygen, 16% compared with 21%."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Air samples P and Q contain 0.04% and 4% carbon dioxide respectively. One came from an ordinary exhaled breath.",
+      "parts": [
+        [
+          "Identify the exhaled sample.",
+          "Q."
+        ],
+        [
+          "Support your choice with a directional comparison.",
+          "Q has more carbon dioxide, 4% compared with P's 0.04%."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Sample X contains 16% oxygen and Y contains 21%. One is room air and one is exhaled air.",
+      "parts": [
+        [
+          "Choose the exhaled sample.",
+          "X."
+        ],
+        [
+          "Use both readings to support your choice.",
+          "X contains less oxygen, 16% rather than 21%."
+        ]
+      ]
+    },
+    "coach": "Write both values and say which is greater. A number on its own does not identify the sample."
+  },
+  "7.6": {
+    "goal": "Trace carbon dioxide through a named process.",
+    "terms": "carbon dioxide 二氧化碳 · carbon cycle 碳循環",
+    "concept": "Photosynthesis removes carbon dioxide from air. Respiration and combustion can add carbon dioxide.",
+    "skills": [
+      "Name a process",
+      "Predict the direction of change"
+    ],
+    "guide": {
+      "stem": "A growing forest takes carbon dioxide from the air.",
+      "parts": [
+        [
+          "Name the process that takes it up.",
+          "Photosynthesis."
+        ],
+        [
+          "If leaf area decreases, how does this uptake change under similar conditions?",
+          "It decreases."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "An area of forest is cleared. Other local carbon dioxide sources initially stay the same.",
+      "parts": [
+        [
+          "Which carbon dioxide removal process is reduced?",
+          "Photosynthesis."
+        ],
+        [
+          "Predict the effect on carbon dioxide compared with keeping the forest, and explain.",
+          "Carbon dioxide tends to be higher because fewer leaves remove it."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A station burns more fuel while plant cover stays unchanged.",
+      "parts": [
+        [
+          "Name the process adding extra carbon dioxide.",
+          "Combustion of fuel."
+        ],
+        [
+          "Predict its effect if removal stays unchanged.",
+          "Carbon dioxide tends to rise because more is released without an increase in removal."
+        ]
+      ]
+    },
+    "coach": "Follow the carbon dioxide into or out of the air, not just into or out of an organism."
+  },
+  "7.7": {
+    "goal": "Compare air-quality data without claiming an untested cause.",
+    "terms": "pollutant 污染物 · evidence 證據",
+    "concept": "Compare like measurements in the same units and period. Two readings alone cannot isolate the polluting source.",
+    "skills": [
+      "Compare readings",
+      "Limit the conclusion"
+    ],
+    "guide": {
+      "stem": "At noon, particulate readings are 38 and 17 µg/m³ at a roadside and a park.",
+      "parts": [
+        [
+          "Which reading is higher and by how much?",
+          "Roadside by 21 µg/m³."
+        ],
+        [
+          "Do the readings identify which vehicle caused the difference?",
+          "No; they do not isolate a source."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "For the same hour, particulate levels are 54 µg/m³ at site A and 30 µg/m³ at site B.",
+      "parts": [
+        [
+          "Compare the levels numerically.",
+          "A is 24 µg/m³ higher than B."
+        ],
+        [
+          "Can the figures alone prove all the extra particles came from buses? Explain.",
+          "No; other sources or conditions were not separately tested."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "At the same station nitrogen dioxide is 35 µg/m³ on Monday and 20 µg/m³ on Tuesday at noon.",
+      "parts": [
+        [
+          "Give the numerical change.",
+          "It fell by 15 µg/m³."
+        ],
+        [
+          "Can these readings alone prove a road closure caused the fall? Explain.",
+          "No; other differences such as weather or traffic were not controlled."
+        ]
+      ]
+    },
+    "coach": "A comparison can establish a difference. Ask whether the suggested source was isolated."
+  }
+}

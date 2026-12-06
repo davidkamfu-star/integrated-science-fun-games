@@ -1,0 +1,345 @@
+{
+  "11.1": {
+    "goal": "Read a distance–time graph and calculate speed on one segment.",
+    "terms": "distance travelled 路程 · speed 速率 · gradient 斜率",
+    "concept": "A horizontal distance–time segment shows rest. Use change in distance divided by elapsed time for the chosen segment.",
+    "skills": [
+      "Identify rest",
+      "Calculate segment speed"
+    ],
+    "guide": {
+      "stem": "A trolley is at 2 m at both 1 s and 3 s, then reaches 8 m at 5 s. Straight lines join successive readings.",
+      "parts": [
+        [
+          "When is it at rest?",
+          "From 1 to 3 s."
+        ],
+        [
+          "Find its speed from 3 to 5 s.",
+          "(8 − 2) ÷ (5 − 3) = 3 m/s."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A cart's distance–time graph has straight segments joining the readings shown.",
+      "parts": [
+        [
+          "State the interval when the cart was at rest.",
+          "From 2 to 4 s; the distance stays at 6 m."
+        ],
+        [
+          "Calculate speed between 4 s and 7 s.",
+          "(18 − 6) ÷ (7 − 4) = 4 m/s."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A walker follows the distance–time graph shown.",
+      "parts": [
+        [
+          "During which interval is the walker stationary?",
+          "From 3 to 5 s; the distance stays at 9 m."
+        ],
+        [
+          "Find the speed between 5 s and 9 s.",
+          "(17 − 9) ÷ (9 − 5) = 2 m/s."
+        ]
+      ]
+    },
+    "coach": "For a single segment use differences on both axes; do not divide the final readings directly."
+  },
+  "11.2": {
+    "goal": "Represent force size and direction using a scale arrow.",
+    "terms": "force 力 · magnitude 大小 · point of application 作用點",
+    "concept": "The arrow starts where the force acts, points in its direction, and has a length proportional to the force.",
+    "skills": [
+      "Use the scale",
+      "Place the arrow"
+    ],
+    "guide": {
+      "stem": "A hand pushes the left face of a box to the right with 6 N. Scale: 1 cm represents 2 N.",
+      "parts": [
+        [
+          "What arrow length represents the force?",
+          "3 cm."
+        ],
+        [
+          "Where should the arrow start and point?",
+          "Start on the left face at the contact point and point right."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A rope pulls a trolley left with 12 N. Scale: 1 cm represents 4 N.",
+      "parts": [
+        [
+          "What arrow length is required?",
+          "12 ÷ 4 = 3 cm."
+        ],
+        [
+          "Describe the starting point and direction of the force arrow on the trolley.",
+          "Start at the rope attachment on the trolley and point left."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A hand pushes down on a lid with 15 N. Scale: 1 cm represents 5 N.",
+      "parts": [
+        [
+          "Find the arrow length.",
+          "15 ÷ 5 = 3 cm."
+        ],
+        [
+          "State where to start the arrow and where it points.",
+          "At the hand's contact point on the lid, pointing down."
+        ]
+      ]
+    },
+    "coach": "Use the given scale for length, and start the arrow on the object receiving the force."
+  },
+  "11.3": {
+    "goal": "Use constant velocity to identify balanced forces.",
+    "terms": "resultant force 合力 · constant velocity 勻速直線運動",
+    "concept": "Constant velocity means zero resultant force. Opposite forces on the same object must balance in the direction considered.",
+    "skills": [
+      "Find the opposing force",
+      "Explain the balance"
+    ],
+    "guide": {
+      "stem": "A trolley moves straight at constant speed with a 4 N pull right. Only friction acts horizontally against it.",
+      "parts": [
+        [
+          "Give the friction force with direction.",
+          "4 N left."
+        ],
+        [
+          "Why must the two horizontal forces balance?",
+          "Constant velocity means zero resultant force."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A box slides right at constant velocity. A rope pulls it right with 9 N and friction is the only other horizontal force.",
+      "parts": [
+        [
+          "Give friction's magnitude and direction.",
+          "9 N left."
+        ],
+        [
+          "Explain why a moving box can have this pair of forces.",
+          "Its velocity is constant so its resultant horizontal force is zero."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A lift rises at constant speed. Weight is 600 N down and cable tension is the only other force.",
+      "parts": [
+        [
+          "Give the tension with direction.",
+          "600 N upwards."
+        ],
+        [
+          "Why does rising not require a larger upward force here?",
+          "There is no acceleration; constant velocity requires zero resultant force."
+        ]
+      ]
+    },
+    "coach": "Zero resultant force is compatible with steady motion. Include the direction as well as the magnitude."
+  },
+  "11.4": {
+    "goal": "Distinguish mass from weight when gravity changes.",
+    "terms": "mass 質量 · weight 重量 · gravitational field strength 重力場強度",
+    "concept": "Mass is measured in kg and stays the same on moving between locations. Weight = mass × local gravitational field strength and is measured in N.",
+    "skills": [
+      "Keep the mass",
+      "Calculate the weight"
+    ],
+    "guide": {
+      "stem": "A 3 kg object moves to a place where g = 2 N/kg.",
+      "parts": [
+        [
+          "Give its mass there.",
+          "3 kg."
+        ],
+        [
+          "Find its weight there.",
+          "3 × 2 = 6 N."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "An 8 kg instrument lands on a world where g = 1.5 N/kg.",
+      "parts": [
+        [
+          "Give its mass after landing.",
+          "8 kg."
+        ],
+        [
+          "Calculate its weight there with unit.",
+          "8 × 1.5 = 12 N."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A 6 kg case is moved to a laboratory where g = 4 N/kg.",
+      "parts": [
+        [
+          "What is its mass at the laboratory?",
+          "6 kg."
+        ],
+        [
+          "What is its local weight?",
+          "6 × 4 = 24 N."
+        ]
+      ]
+    },
+    "coach": "Use kg for mass and N for weight. Only the weight changes with the local gravitational field."
+  },
+  "11.5": {
+    "goal": "Design a fair comparison of air resistance.",
+    "terms": "air resistance 空氣阻力 · control variable 控制變量",
+    "concept": "Change one canopy property at a time. Ensure other factors affecting the fall are held constant and specify what is measured.",
+    "skills": [
+      "Isolate the factor",
+      "Specify a measurement"
+    ],
+    "guide": {
+      "stem": "Test how canopy area affects a model parachute. Use one drop height.",
+      "parts": [
+        [
+          "What should change and what load should stay the same?",
+          "Change canopy area and keep the load mass the same."
+        ],
+        [
+          "Which outcome can you measure?",
+          "Time taken to fall the fixed distance."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A pupil compares a small canopy with a 10 g load and a large canopy with a 30 g load. The drop heights match.",
+      "parts": [
+        [
+          "Correct the design to test canopy area only.",
+          "Use the same load mass with both canopy areas."
+        ],
+        [
+          "Give a measurable fall outcome for both trials.",
+          "Measure time from release until landing from the same height."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Two equal-area canopies of different shapes are released from different heights. The load is the same.",
+      "parts": [
+        [
+          "Correct the design to test canopy shape fairly.",
+          "Release both from the same height while keeping the area and load matched."
+        ],
+        [
+          "What result could be compared quantitatively?",
+          "Compare the time taken to reach the ground over the fixed drop distance."
+        ]
+      ]
+    },
+    "coach": "Name the factor deliberately changed, then look for a second difference that could affect fall time."
+  },
+  "11.6": {
+    "goal": "Identify the two objects in an action–reaction pair.",
+    "terms": "action and reaction 作用力與反作用力 · interaction 相互作用",
+    "concept": "The pair consists of equal and opposite forces of the same interaction on different objects. Name the force giver and receiver in each sentence.",
+    "skills": [
+      "Swap the objects",
+      "Compare directions and sizes"
+    ],
+    "guide": {
+      "stem": "A swimmer pushes water backward.",
+      "parts": [
+        [
+          "Which object pushes the swimmer in return?",
+          "The water."
+        ],
+        [
+          "How does its force compare with the force on the water?",
+          "Equal in size and forwards, in the opposite direction."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A boot pushes the ground backwards with 50 N.",
+      "parts": [
+        [
+          "Name the reaction force, including its giver and receiver.",
+          "The ground exerts a force on the boot."
+        ],
+        [
+          "State its magnitude and direction.",
+          "50 N forwards."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A hand pushes a wall to the right with 12 N.",
+      "parts": [
+        [
+          "Name the reaction force, including both objects.",
+          "The wall pushes on the hand."
+        ],
+        [
+          "State its size and direction.",
+          "12 N to the left."
+        ]
+      ]
+    },
+    "coach": "Reverse the giver and receiver before writing the opposite direction."
+  },
+  "11.7": {
+    "goal": "Explain apparent weightlessness during an orbit.",
+    "terms": "orbit 軌道 · free fall 自由落下 · apparent weightlessness 失重現象",
+    "concept": "Gravity still acts in orbit. An astronaut and a nearby freely floating object fall together around Earth, so no supporting surface is needed.",
+    "skills": [
+      "Identify the force",
+      "Explain relative motion"
+    ],
+    "guide": {
+      "stem": "A loose pen floats beside an astronaut in an orbiting cabin.",
+      "parts": [
+        [
+          "Which force keeps the cabin in orbit?",
+          "Earth's gravitational force."
+        ],
+        [
+          "Why does the pen appear to float next to the astronaut?",
+          "Both are falling together around Earth."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A camera released gently in an orbiting station stays beside its operator. A pupil says gravity is absent.",
+      "parts": [
+        [
+          "Correct the claim about gravity.",
+          "Earth's gravity still acts on the station, camera and operator."
+        ],
+        [
+          "Explain why the camera appears weightless relative to the operator.",
+          "The camera and operator are in free fall together around Earth."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A ball released without a push floats alongside a spacecraft crew member in orbit.",
+      "parts": [
+        [
+          "Name the force that still acts towards Earth.",
+          "Gravity."
+        ],
+        [
+          "Explain why the crew member does not see the ball fall to the cabin floor as on Earth.",
+          "The ball, crew member and cabin are falling around Earth together."
+        ]
+      ]
+    },
+    "coach": "Think about what happens to the floor of the cabin as well as to the floating object."
+  }
+}

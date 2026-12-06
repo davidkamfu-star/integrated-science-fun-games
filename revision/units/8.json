@@ -1,0 +1,345 @@
+{
+  "8.1": {
+    "goal": "Trace a complete conducting path through a lamp.",
+    "terms": "closed circuit 閉合電路 · open circuit 開路",
+    "concept": "A lamp needs a complete conducting path from one battery terminal through the lamp back to the other terminal.",
+    "skills": [
+      "Identify the break",
+      "Trace the path"
+    ],
+    "guide": {
+      "stem": "A cell and lamp are joined by wires, but the switch is open.",
+      "parts": [
+        [
+          "Which part interrupts the path?",
+          "The open switch."
+        ],
+        [
+          "What must change to allow current?",
+          "Close the switch to complete the loop through the lamp."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A battery torch has a working cell, lamp and closed switch. One wire from the lamp is disconnected from the cell.",
+      "parts": [
+        [
+          "Why is the lamp off?",
+          "The disconnected wire leaves an open circuit."
+        ],
+        [
+          "Describe the connection that restores the path.",
+          "Reconnect the free wire to the remaining cell terminal to complete the loop through the lamp."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A low-voltage model has a strip of plastic between two contacts in its lamp circuit.",
+      "parts": [
+        [
+          "Identify the break in the conducting path.",
+          "The plastic between the contacts is an insulator."
+        ],
+        [
+          "How can the model provide a complete path through the lamp?",
+          "Replace the plastic gap with a conducting connection joining the contacts."
+        ]
+      ]
+    },
+    "coach": "Trace the loop from one battery terminal all the way back to the other."
+  },
+  "8.2": {
+    "goal": "Choose how to measure current and convert its unit.",
+    "terms": "current 電流 · ammeter 電流表",
+    "concept": "An ammeter measures current through a component when placed in series with it. One ampere equals 1000 milliamperes.",
+    "skills": [
+      "Connect the meter",
+      "Convert the unit"
+    ],
+    "guide": {
+      "stem": "A model lamp carries 0.12 A.",
+      "parts": [
+        [
+          "How should an ammeter be connected to measure this current?",
+          "In series with the lamp."
+        ],
+        [
+          "Express the current in mA.",
+          "0.12 × 1000 = 120 mA."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A pupil wants the current through a buzzer in a battery circuit. The meter reads 0.035 A.",
+      "parts": [
+        [
+          "Where should the ammeter go relative to the buzzer?",
+          "In series with the buzzer in its branch."
+        ],
+        [
+          "Convert the reading to mA.",
+          "35 mA."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A battery circuit uses an ammeter to check current through a lamp. The reading is 240 mA.",
+      "parts": [
+        [
+          "Describe the required meter connection.",
+          "The ammeter is in series with the lamp."
+        ],
+        [
+          "Convert the reading to amperes.",
+          "240 ÷ 1000 = 0.24 A."
+        ]
+      ]
+    },
+    "coach": "Check the unit you are converting to. A reading has a larger numerical value in mA than in A."
+  },
+  "8.3": {
+    "goal": "Measure a potential difference across the intended component.",
+    "terms": "voltage 電壓 · voltmeter 電壓表",
+    "concept": "A voltmeter compares the electrical potential at two points. Connect its leads across the two ends of the component and report volts.",
+    "skills": [
+      "Choose both connection points",
+      "Read a scale in volts"
+    ],
+    "guide": {
+      "stem": "A lamp lies between points P and Q. A voltmeter scale has 0.5 V per division.",
+      "parts": [
+        [
+          "Where do its two leads go?",
+          "One at P and one at Q, across the lamp."
+        ],
+        [
+          "What is a reading four divisions above zero?",
+          "2.0 V."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A resistor has terminals L and M. A scale runs from 0 to 3 V in 15 equal divisions.",
+      "parts": [
+        [
+          "Where should the voltmeter leads connect?",
+          "One to L and one to M, in parallel with the resistor."
+        ],
+        [
+          "The pointer is nine divisions above zero. Give the voltage.",
+          "9 × (3 ÷ 15) = 1.8 V."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A cell has ends X and Y. The scale shows 0 to 5 V over 10 equal divisions.",
+      "parts": [
+        [
+          "Which points should the voltmeter compare?",
+          "X and Y, across the cell."
+        ],
+        [
+          "Give the reading three divisions above zero.",
+          "3 × 0.5 = 1.5 V."
+        ]
+      ]
+    },
+    "coach": "One lead belongs at each end of the component. Count intervals rather than scale marks."
+  },
+  "8.4": {
+    "goal": "Use voltage and current together to compare resistance.",
+    "terms": "resistance 電阻 · ohm 歐姆",
+    "concept": "For each resistor use R = V ÷ I with current in amperes. A current value alone does not give the resistance.",
+    "skills": [
+      "Calculate a resistance",
+      "Compare using both values"
+    ],
+    "guide": {
+      "stem": "A resistor takes 0.2 A at 4 V. Another has resistance 30 Ω.",
+      "parts": [
+        [
+          "Find the first resistance.",
+          "4 ÷ 0.2 = 20 Ω."
+        ],
+        [
+          "Which has greater resistance?",
+          "The second: 30 Ω exceeds 20 Ω."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "P has 3 V across it and carries 0.10 A. Q has 6 V across it and carries 0.15 A.",
+      "parts": [
+        [
+          "Calculate the resistance of P.",
+          "3 ÷ 0.10 = 30 Ω."
+        ],
+        [
+          "Which resistor has greater resistance? Show how you know.",
+          "Q: 6 ÷ 0.15 = 40 Ω, greater than 30 Ω."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "X has 2 V and carries 0.20 A. Y has 6 V and carries 0.40 A.",
+      "parts": [
+        [
+          "Calculate X's resistance.",
+          "2 ÷ 0.20 = 10 Ω."
+        ],
+        [
+          "Use Y's readings to compare its resistance with X's.",
+          "Y is 6 ÷ 0.40 = 15 Ω, which is greater."
+        ]
+      ]
+    },
+    "coach": "Calculate V divided by I for each resistor even when the larger current looks like an obvious clue."
+  },
+  "8.5": {
+    "goal": "Predict what opening a switch does to a circuit.",
+    "terms": "series 串聯 · parallel 並聯 · branch 支路",
+    "concept": "Series components share a single path. Parallel branches can each have a complete path through the supply.",
+    "skills": [
+      "Predict the lamp state",
+      "Trace the available path"
+    ],
+    "guide": {
+      "stem": "Two lamps are on separate parallel branches. Only the first branch is opened.",
+      "parts": [
+        [
+          "What happens to the second lamp?",
+          "It stays lit."
+        ],
+        [
+          "Explain using the path.",
+          "Its own branch still completes a loop through the cell."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Two working lamps P and Q are in series with a cell. A switch between them is opened.",
+      "parts": [
+        [
+          "Predict what happens to Q.",
+          "Q goes out."
+        ],
+        [
+          "Explain by tracing the path.",
+          "Opening the switch breaks the only complete path through both lamps and the cell."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Lamps L and M are in separate parallel branches across a cell. The switch in L's branch opens.",
+      "parts": [
+        [
+          "Predict the state of M.",
+          "M stays lit."
+        ],
+        [
+          "Explain why the switch has this effect on M.",
+          "M still has its own closed path through the cell."
+        ]
+      ]
+    },
+    "coach": "Trace a separate complete path for the lamp in question before predicting its state."
+  },
+  "8.6": {
+    "goal": "Explain how a protective device interrupts excessive current.",
+    "terms": "fuse 保險絲 · circuit breaker 斷路器",
+    "concept": "A fuse melts or a breaker opens when current is excessive. Opening the circuit stops current in the protected path.",
+    "skills": [
+      "Describe the device action",
+      "State the protective effect"
+    ],
+    "guide": {
+      "stem": "A fault causes excessive current through a fuse.",
+      "parts": [
+        [
+          "What happens to the fuse wire?",
+          "It heats and melts."
+        ],
+        [
+          "What happens to the current afterwards?",
+          "The path opens and current stops in that path."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A circuit breaker trips when the current in a circuit becomes too large.",
+      "parts": [
+        [
+          "Describe the change to the circuit.",
+          "The breaker opens the conducting path."
+        ],
+        [
+          "How does this protect the wiring?",
+          "Current stops in that path, preventing continued excessive heating."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A diagram shows a fuse before a faulty appliance. Its wire has melted.",
+      "parts": [
+        [
+          "What has happened to the path through the appliance?",
+          "The melted fuse has opened the circuit."
+        ],
+        [
+          "Explain the effect on further heating by excessive current.",
+          "Current in that path stops, so it cannot continue overheating the wiring."
+        ]
+      ]
+    },
+    "coach": "Connect the device action to the current in the protected path, then to heating."
+  },
+  "8.7": {
+    "goal": "Calculate efficiency and interpret the remaining input.",
+    "terms": "efficiency 效率 · useful output 有用輸出",
+    "concept": "Efficiency is useful output divided by total input, multiplied by 100%. Use like units for both quantities.",
+    "skills": [
+      "Calculate efficiency",
+      "Account for the remainder"
+    ],
+    "guide": {
+      "stem": "A model uses 100 J and delivers 70 J of useful kinetic energy.",
+      "parts": [
+        [
+          "Find the efficiency.",
+          "70 ÷ 100 × 100% = 70%."
+        ],
+        [
+          "How much energy went to other outputs?",
+          "30 J."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A motor takes 80 W and supplies 60 W of useful mechanical power.",
+      "parts": [
+        [
+          "Calculate its efficiency.",
+          "60 ÷ 80 × 100% = 75%."
+        ],
+        [
+          "Find the power transferred in other forms.",
+          "80 − 60 = 20 W."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A lamp receives 240 J and gives 48 J of useful light.",
+      "parts": [
+        [
+          "Calculate its efficiency.",
+          "48 ÷ 240 × 100% = 20%."
+        ],
+        [
+          "Calculate the energy transferred in other forms.",
+          "240 − 48 = 192 J."
+        ]
+      ]
+    },
+    "coach": "Place useful output on top of the fraction. Check that the two quantities have matching units."
+  }
+}

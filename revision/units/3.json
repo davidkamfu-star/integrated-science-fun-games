@@ -1,0 +1,198 @@
+{
+  "3.1": {
+    "goal": "Use a recorded life process as evidence.",
+    "terms": "growth 生長 · reproduction 繁殖",
+    "concept": "A moving object may simply be pushed. Growth or reproduction provides a different line of evidence.",
+    "skills": [
+      "Identify the observation",
+      "Interpret the evidence"
+    ],
+    "guide": {
+      "stem": "A toy rolls when pushed. A seedling produces two new leaves over a week.",
+      "parts": [
+        [
+          "Which change provides evidence of growth?",
+          "The seedling produced two new leaves."
+        ],
+        [
+          "Why is the toy rolling weak evidence of life?",
+          "An external push caused its movement."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "A wind-up chick walks across a desk. A bean in moist cotton grows a new root.",
+      "parts": [
+        [
+          "Quote evidence of a life process in the bean.",
+          "It grows a new root."
+        ],
+        [
+          "Why does walking alone fail to establish that the toy is alive?",
+          "A mechanism can move a non-living object."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "A ribbon flutters in moving air. A plant beside it produces seeds that germinate.",
+      "parts": [
+        [
+          "Give one observation supporting life in the plant.",
+          "It produced seeds that grew into new plants."
+        ],
+        [
+          "Why is the ribbon's movement insufficient evidence?",
+          "Moving air caused its movement."
+        ]
+      ]
+    },
+    "coach": "Look for a process the organism carries out. A push or moving air can move a non-living object."
+  },
+  "3.2": {
+    "goal": "Classify a vertebrate using distinguishing features.",
+    "terms": "mammal 哺乳類 · gills 鰓",
+    "concept": "Habitat can be shared by different groups. Use diagnostic body features such as hair and milk production or gills and fins.",
+    "skills": [
+      "Choose the group",
+      "Justify from a feature"
+    ],
+    "guide": {
+      "stem": "Animal P lives in the sea, breathes air and feeds milk to its young.",
+      "parts": [
+        [
+          "Which vertebrate group fits P?",
+          "Mammals."
+        ],
+        [
+          "Which observation best distinguishes it from a fish?",
+          "It feeds its young with milk."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Animal K flies at night. It has fur and feeds milk to its young.",
+      "parts": [
+        [
+          "Classify K as a vertebrate.",
+          "Mammal."
+        ],
+        [
+          "Use one distinguishing feature to justify your answer.",
+          "Fur or feeding the young with milk is characteristic of mammals."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Animal J swims in a lake. It has feathers and a beak.",
+      "parts": [
+        [
+          "Which vertebrate group includes J?",
+          "Birds."
+        ],
+        [
+          "Give one diagnostic feature, even though J swims.",
+          "Feathers distinguish J as a bird."
+        ]
+      ]
+    },
+    "coach": "Pick a feature that separates the groups. Living in water or flying can describe members of different groups."
+  },
+  "3.3": {
+    "goal": "Follow two branches of an identification key.",
+    "terms": "identification key 檢索表 · paired choices 成對選項",
+    "concept": "At each branch use the named observable feature. Follow its instruction before choosing the next label.",
+    "skills": [
+      "Select the first branch",
+      "Use the second feature"
+    ],
+    "guide": {
+      "stem": "Key: smooth edge → A; toothed edge → inspect shape. Long toothed leaf → B; round toothed leaf → C. A leaf is round and toothed.",
+      "parts": [
+        [
+          "Which first branch applies?",
+          "Toothed edge."
+        ],
+        [
+          "Which label follows from the shape?",
+          "C because the toothed leaf is round."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Key: no legs → P; legs present → count pairs. Three pairs → Q; four pairs → R. Specimen X has eight legs.",
+      "parts": [
+        [
+          "State the first choice for X.",
+          "Legs present."
+        ],
+        [
+          "Give the final label and the count used.",
+          "R, because eight legs make four pairs."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Key: no spots → S; spots present → inspect tail. Forked tail → T; rounded tail → U. A specimen has spots and a forked tail.",
+      "parts": [
+        [
+          "State its first branch.",
+          "Spots present."
+        ],
+        [
+          "Give the label and the second feature used.",
+          "T because its tail is forked."
+        ]
+      ]
+    },
+    "coach": "Write down both decisions. Count pairs when the key uses pairs."
+  },
+  "3.4": {
+    "goal": "Predict a food-web change and state the feeding link.",
+    "terms": "predator 捕食者 · prey 獵物",
+    "concept": "Trace who eats whom. A change in prey availability can affect a predator when other conditions stay similar.",
+    "skills": [
+      "Predict the direction",
+      "Explain the feeding link"
+    ],
+    "guide": {
+      "stem": "Pond fish feed mainly on insect larvae. The number of larvae falls.",
+      "parts": [
+        [
+          "Predict one likely change in the fish population over time.",
+          "It may decrease."
+        ],
+        [
+          "Explain using the food relationship.",
+          "Less prey is available to the fish."
+        ]
+      ]
+    },
+    "exam": {
+      "stem": "Owls in a field feed mainly on mice. The mouse population falls sharply. Other conditions stay similar.",
+      "parts": [
+        [
+          "Predict a likely change in owl numbers over time.",
+          "Owl numbers may fall."
+        ],
+        [
+          "Give the feeding link that supports the prediction.",
+          "Fewer mice means less prey for the owls."
+        ]
+      ]
+    },
+    "retest": {
+      "stem": "Caterpillars eat tree leaves. Many caterpillars disappear but other leaf-eaters stay at the same numbers.",
+      "parts": [
+        [
+          "Predict a change in leaf damage.",
+          "Leaf damage is likely to decrease."
+        ],
+        [
+          "Explain using the stated feeding link.",
+          "Fewer caterpillars are eating the leaves."
+        ]
+      ]
+    },
+    "coach": "Name the eater and the food in your explanation; then connect the change in food supply to your prediction."
+  }
+}
