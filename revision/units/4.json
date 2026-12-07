@@ -46,7 +46,39 @@
         ]
       ]
     },
-    "coach": "Multiply the two lens powers. For a function mark, write what the structure does."
+    "coach": "Multiply the two lens powers. For a function mark, write what the structure does.",
+    "notes": {
+      "explain": [
+        "Cells are the basic units of living things. The cell membrane controls movement of substances in and out, the cytoplasm is where many reactions occur, and the nucleus contains genetic information.",
+        "Plant cells typically have a cell wall and a large permanent vacuole. Photosynthetic cells contain chloroplasts. Under a microscope, total magnification is eyepiece magnification multiplied by objective magnification."
+      ],
+      "table": [
+        [
+          "Structure",
+          "Clue or job"
+        ],
+        [
+          "Cell wall",
+          "Rigid outer support"
+        ],
+        [
+          "Chloroplast",
+          "Contains chlorophyll for photosynthesis"
+        ],
+        [
+          "Nucleus",
+          "Contains genetic information"
+        ]
+      ],
+      "example": {
+        "question": "A 10× eyepiece and a 20× objective are used to view a leaf. What is the magnification and which structures contain chlorophyll?",
+        "answer": "10 × 20 = 200, so total magnification is 200×. The chloroplasts contain chlorophyll."
+      },
+      "recall": {
+        "question": "Would a cell from a plant root necessarily have chloroplasts?",
+        "answer": "No. Many root cells grow underground and do not photosynthesise."
+      }
+    }
   },
   "4.2": {
     "goal": "Distinguish a tissue from an organ and a system.",
@@ -95,7 +127,43 @@
         ]
       ]
     },
-    "coach": "Ask whether the units working together are cells, tissues or organs."
+    "coach": "Ask whether the units working together are cells, tissues or organs.",
+    "notes": {
+      "explain": [
+        "A unicellular organism carries out its life processes in one cell. In multicellular organisms, cells specialise, so different cells perform different jobs.",
+        "Similar cells working together form a tissue. Different tissues form an organ. Organs cooperate in a system. Relate each level to a concrete example before moving to the next."
+      ],
+      "table": [
+        [
+          "Level",
+          "Example"
+        ],
+        [
+          "Cell",
+          "Cardiac muscle cell"
+        ],
+        [
+          "Tissue",
+          "Cardiac muscle tissue"
+        ],
+        [
+          "Organ",
+          "Heart"
+        ],
+        [
+          "System",
+          "Circulatory system"
+        ]
+      ],
+      "example": {
+        "question": "Why is a leaf an organ?",
+        "answer": "A leaf contains different tissues, including tissues that transport water and tissues that photosynthesise. They work together in one structure."
+      },
+      "recall": {
+        "question": "Which level lies between an organ and an organism?",
+        "answer": "An organ system, such as the digestive system."
+      }
+    }
   },
   "4.3": {
     "goal": "Track chromosome numbers from sex cells to the fertilised egg.",
@@ -144,7 +212,39 @@
         ]
       ]
     },
-    "coach": "Check whether the question shows one sex cell or the cell after the two sets combine."
+    "coach": "Check whether the question shows one sex cell or the cell after the two sets combine.",
+    "notes": {
+      "explain": [
+        "The testes produce sperm, and the ovaries produce eggs. A sperm has a tail for movement. An egg has a relatively large cytoplasm. Both carry genetic information in a nucleus.",
+        "A typical human body cell has 46 chromosomes. A typical egg and sperm each contribute one set of 23. The two nuclei combine at fertilisation to form a zygote."
+      ],
+      "table": [
+        [
+          "Cell",
+          "Typical chromosome count"
+        ],
+        [
+          "Sperm",
+          "23"
+        ],
+        [
+          "Egg",
+          "23"
+        ],
+        [
+          "Zygote",
+          "46"
+        ]
+      ],
+      "example": {
+        "question": "A pupil says a zygote receives all its chromosomes from the egg because the egg is larger. How would you correct this?",
+        "answer": "Cell size does not determine chromosome contribution. The sperm contributes 23 and the egg contributes 23, giving 46 in the zygote."
+      },
+      "recall": {
+        "question": "Which structure produces eggs, and where does fertilisation usually occur?",
+        "answer": "Eggs develop in the ovaries. Fertilisation usually occurs in an oviduct."
+      }
+    }
   },
   "4.4": {
     "goal": "Separate the site of fertilisation from the site of implantation.",
@@ -193,7 +293,39 @@
         ]
       ]
     },
-    "coach": "Mark two places on the route: where the cells meet and where the embryo attaches."
+    "coach": "Mark two places on the route: where the cells meet and where the embryo attaches.",
+    "notes": {
+      "explain": [
+        "At puberty, reproductive organs mature and secondary sexual characteristics develop. In the menstrual cycle, the uterine lining builds up. If pregnancy does not occur, part of it is shed during menstruation.",
+        "After ovulation an egg enters an oviduct. If fertilisation occurs, the zygote divides as it travels towards the uterus. The embryo implants in the uterine lining and continues to develop there."
+      ],
+      "table": [
+        [
+          "Event",
+          "Usual site"
+        ],
+        [
+          "Egg release",
+          "Ovary"
+        ],
+        [
+          "Fertilisation",
+          "Oviduct"
+        ],
+        [
+          "Implantation and development",
+          "Uterus"
+        ]
+      ],
+      "example": {
+        "question": "A diagram shows a ball of dividing cells approaching the uterus. Which events have already happened?",
+        "answer": "An egg was released and fertilised. The resulting zygote has divided. Implantation takes place when the developing embryo embeds in the uterine lining."
+      },
+      "recall": {
+        "question": "What is the difference between fertilisation and implantation?",
+        "answer": "Fertilisation brings the sperm and egg nuclei together. Implantation is the embryo embedding in the lining of the uterus."
+      }
+    }
   },
   "4.5": {
     "goal": "Match a care measure to its stage and purpose.",
@@ -242,7 +374,38 @@
         ]
       ]
     },
-    "coach": "Use the time of the action to choose the stage, then explain why the measurement or care is useful."
+    "coach": "Use the time of the action to choose the stage, then explain why the measurement or care is useful.",
+    "notes": {
+      "explain": [
+        "Becoming a parent involves caring for a developing baby during pregnancy and meeting the newborn’s needs after birth. The timing of a care measure helps explain its purpose.",
+        "In a science answer, name the action and the need it meets. Separate monitoring development from providing daily care such as feeding, warmth and a safe environment."
+      ],
+      "table": [
+        [
+          "Stage",
+          "Example",
+          "Purpose"
+        ],
+        [
+          "Before birth",
+          "Antenatal check",
+          "Monitor pregnancy and development"
+        ],
+        [
+          "After birth",
+          "Feeding the newborn",
+          "Provide nutrients for growth"
+        ]
+      ],
+      "example": {
+        "question": "Which is prenatal care: an ultrasound during pregnancy or feeding a newborn? Explain your choice.",
+        "answer": "The ultrasound is before birth and can provide information about development. Feeding the newborn is care after birth."
+      },
+      "recall": {
+        "question": "Why does “look after the baby” need more detail in an exam answer?",
+        "answer": "It gives no specific action or purpose. For example, feeding provides nutrients needed for growth."
+      }
+    }
   },
   "4.6": {
     "goal": "Recognise a pattern of variation and avoid an unsupported cause.",
@@ -291,6 +454,37 @@
         ]
       ]
     },
-    "coach": "A range is a pattern. Before claiming a cause, check what else varied between the organisms."
+    "coach": "A range is a pattern. Before claiming a cause, check what else varied between the organisms.",
+    "notes": {
+      "explain": [
+        "Offspring inherit genetic information from their parents. Differences among individuals of the same species are variation. Both inherited differences and environmental conditions can contribute.",
+        "Continuous variation spans a range of values, such as height. Discontinuous variation has distinct categories, such as ABO blood group. A resemblance alone does not establish the cause of a trait."
+      ],
+      "table": [
+        [
+          "Trait",
+          "How it is recorded",
+          "Type"
+        ],
+        [
+          "Height",
+          "Measured in cm",
+          "Continuous"
+        ],
+        [
+          "ABO blood group",
+          "A, B, AB or O",
+          "Discontinuous"
+        ]
+      ],
+      "example": {
+        "question": "Two plants from the same parent grow to different heights under different light levels. What can you conclude?",
+        "answer": "Their heights differ and their environments differ. The observation is consistent with an environmental effect. A controlled comparison is needed to test the cause."
+      },
+      "recall": {
+        "question": "What kind of variation is hand span measured in centimetres?",
+        "answer": "Continuous variation because the measurements can take values across a range."
+      }
+    }
   }
 }

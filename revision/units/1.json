@@ -47,7 +47,39 @@
       ]
     },
     "source": "2024/25 A4, B(a); 2025/26 A4, B(a)",
-    "coach": "Write what someone could see or measure. Save your explanation for the second sentence."
+    "coach": "Write what someone could see or measure. Save your explanation for the second sentence.",
+    "notes": {
+      "explain": [
+        "Scientists describe patterns in the natural world and test explanations against evidence. Record an observation precisely enough for another pupil to compare it with theirs.",
+        "An inference gives a possible reason for an observation. A prediction says what you expect to observe if that explanation is correct. Repeat the test and revise the explanation when the evidence changes."
+      ],
+      "table": [
+        [
+          "What the pupil writes",
+          "Type of statement"
+        ],
+        [
+          "The metal lid has droplets on it.",
+          "Observation"
+        ],
+        [
+          "The droplets came from water vapour in the air.",
+          "Inference"
+        ],
+        [
+          "A colder lid should collect more droplets under the same conditions.",
+          "Prediction"
+        ]
+      ],
+      "example": {
+        "question": "Two pupils see a pencil appear bent in water. Has the pencil changed shape?",
+        "answer": "Start with what they saw: the pencil appeared bent at the surface. Remove it and inspect it. A straight pencil afterwards supports a change in appearance when viewed through water."
+      },
+      "recall": {
+        "question": "A pupil writes “the leaf is yellow because it lacks light”. Which part is an observation?",
+        "answer": "“The leaf is yellow.” The reason about light is an explanation to test."
+      }
+    }
   },
   "1.2": {
     "goal": "Name a measured outcome and a fair control precisely.",
@@ -97,7 +129,39 @@
       ]
     },
     "source": "2024/25 C1(c–d); 2025/26 C2(a–d)",
-    "coach": "After a word such as “temperature”, add whose temperature and when it is read."
+    "coach": "After a word such as “temperature”, add whose temperature and when it is read.",
+    "notes": {
+      "explain": [
+        "Start an investigation with a question that links two things you can compare. Decide what to change, what to measure, and which conditions could otherwise affect the result.",
+        "Plan how and when to take the reading. Repeat each condition and compare the results. Label a results table with the quantity and its unit before entering numbers."
+      ],
+      "table": [
+        [
+          "Testing the effect of a cup lid",
+          "Decision"
+        ],
+        [
+          "Change",
+          "Lid on or off"
+        ],
+        [
+          "Measure",
+          "Temperature after five minutes (°C)"
+        ],
+        [
+          "Keep the same",
+          "Cup type, water volume and starting temperature"
+        ]
+      ],
+      "example": {
+        "question": "How could a pupil test whether stirring changes the time taken for sugar to dissolve?",
+        "answer": "Use equal masses of the same sugar in equal volumes of water at the same temperature. Stir one sample at a set rate and leave the other still. Time each until no crystals remain."
+      },
+      "recall": {
+        "question": "Why is “keep everything the same” an incomplete answer?",
+        "answer": "The test needs one deliberate change. Name a specific condition to keep constant and say what you will measure."
+      }
+    }
   },
   "1.3": {
     "goal": "Link a specific laboratory risk to a suitable precaution.",
@@ -147,7 +211,39 @@
       ]
     },
     "source": "2024/25 A6, C1; 2025/26 B(c), C1(b)(iii)",
-    "coach": "Name the body part or person at risk. Choose a precaution that blocks that exact risk."
+    "coach": "Name the body part or person at risk. Choose a precaution that blocks that exact risk.",
+    "notes": {
+      "explain": [
+        "Before a practical, identify the hazard and the way someone could be harmed. A hazard is a source of harm. Risk depends on what someone is doing and how they might be exposed.",
+        "Choose a precaution that breaks that chain. Keep aisles clear and use the protective equipment your teacher specifies. If you notice a spill or damaged apparatus, stop and alert the teacher."
+      ],
+      "table": [
+        [
+          "Observation",
+          "Why it matters"
+        ],
+        [
+          "Bag in an aisle",
+          "Someone could trip"
+        ],
+        [
+          "Crack in glassware",
+          "It could break during use"
+        ],
+        [
+          "Unlabelled container",
+          "Its contents are unknown"
+        ]
+      ],
+      "example": {
+        "question": "A pupil finds a chipped beaker before the practical. What should the pupil do, and why?",
+        "answer": "Leave it out of use and tell the teacher so it can be replaced. The damaged edge could cut someone."
+      },
+      "recall": {
+        "question": "Why would “wear goggles” earn little credit for a bag across an aisle?",
+        "answer": "The stated risk is tripping. Move the bag to its designated storage place and clear the walking route."
+      }
+    }
   },
   "1.4": {
     "goal": "Represent apparatus in a labelled sectional diagram.",
@@ -197,6 +293,38 @@
       ]
     },
     "source": "2024/25 A2, A5, A8; 2025/26 A3, A5, C1(a)(ii)",
-    "coach": "Draw one clean side outline per item. Make each label line end on the part it names."
+    "coach": "Draw one clean side outline per item. Make each label line end on the part it names.",
+    "notes": {
+      "explain": [
+        "Choose the instrument to match the measurement. A balance measures mass, a measuring cylinder measures liquid volume and a thermometer measures temperature. Include the unit in your reading.",
+        "First find the value of one scale interval. Read a clear water meniscus at its lowest point at eye level. In a sectional drawing, use a simple side outline and a straight label line to the part named."
+      ],
+      "table": [
+        [
+          "What to measure",
+          "Instrument and unit"
+        ],
+        [
+          "Water volume",
+          "Measuring cylinder, mL"
+        ],
+        [
+          "Mass of a stone",
+          "Balance, g"
+        ],
+        [
+          "Water temperature",
+          "Thermometer, °C"
+        ]
+      ],
+      "example": {
+        "question": "A cylinder has ten equal intervals between 20 and 30 mL. The bottom of the meniscus is three intervals above 20. What is the volume?",
+        "answer": "Each interval is (30 − 20) ÷ 10 = 1 mL. Read upwards from 20, so the volume is 23 mL."
+      },
+      "recall": {
+        "question": "Where should the bulb be when measuring the temperature of water in a beaker?",
+        "answer": "Immerse it in the water, clear of the bottom and sides so the reading represents the water."
+      }
+    }
   }
 }

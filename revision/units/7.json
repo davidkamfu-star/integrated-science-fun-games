@@ -46,7 +46,39 @@
         ]
       ]
     },
-    "coach": "Convert the percentage to a fraction of one before multiplying; carry the original volume unit to your answer."
+    "coach": "Convert the percentage to a fraction of one before multiplying; carry the original volume unit to your answer.",
+    "notes": {
+      "explain": [
+        "Air is a mixture of gases. Dry air contains roughly 78% nitrogen and 21% oxygen by volume. Most of the remaining 1% is argon, with smaller amounts of carbon dioxide and other gases.",
+        "A gas percentage is a fraction of the total volume at the same conditions. Change the percentage to a fraction before multiplying. The amount of water vapour in air varies."
+      ],
+      "table": [
+        [
+          "Total dry air",
+          "Approximate oxygen volume"
+        ],
+        [
+          "100 cm³",
+          "21 cm³"
+        ],
+        [
+          "200 cm³",
+          "42 cm³"
+        ],
+        [
+          "1 000 cm³",
+          "210 cm³"
+        ]
+      ],
+      "example": {
+        "question": "Estimate the volume of nitrogen in 500 cm³ of dry air.",
+        "answer": "Nitrogen volume ≈ 500 × 78 ÷ 100 = 390 cm³. Keep the volume unit from the question."
+      },
+      "recall": {
+        "question": "Why is air a mixture?",
+        "answer": "It contains different gases that are physically mixed, and their proportions can vary."
+      }
+    }
   },
   "7.2": {
     "goal": "Use a leaf comparison to support a photosynthesis conclusion.",
@@ -95,7 +127,35 @@
         ]
       ]
     },
-    "coach": "A colour change is evidence of starch. Use the difference between the setups to infer the factor being tested."
+    "coach": "A colour change is evidence of starch. Use the difference between the setups to infer the factor being tested.",
+    "notes": {
+      "explain": [
+        "Green plants use light energy absorbed by chlorophyll to make glucose from carbon dioxide and water. Oxygen is released. Some glucose can be converted to starch for storage.",
+        "In a leaf comparison, ask which factor differs and which conditions are shared. Iodine turning blue-black indicates starch. Use the pattern of the results to infer where photosynthesis occurred."
+      ],
+      "table": [
+        [
+          "Part of a previously destarched leaf in light",
+          "Iodine result"
+        ],
+        [
+          "Green area",
+          "Blue-black"
+        ],
+        [
+          "Area without chlorophyll",
+          "Yellow-brown"
+        ]
+      ],
+      "example": {
+        "question": "Two areas of a variegated leaf received the same light. Only the green area later contained starch. What does this support?",
+        "answer": "Starch accumulated in the green area, which contains chlorophyll. The comparison supports the need for chlorophyll for photosynthesis."
+      },
+      "recall": {
+        "question": "What is the difference between the direct test result and the conclusion?",
+        "answer": "The colour change directly indicates starch. Photosynthesis is inferred from the result and the controlled conditions."
+      }
+    }
   },
   "7.3": {
     "goal": "Explain how living cells release energy in darkness.",
@@ -144,7 +204,39 @@
         ]
       ]
     },
-    "coach": "Plants respire in darkness too. Name the process and where its energy comes from."
+    "coach": "Plants respire in darkness too. Name the process and where its energy comes from.",
+    "notes": {
+      "explain": [
+        "Respiration releases energy that living cells can use. In aerobic respiration, glucose reacts with oxygen, producing carbon dioxide and water. Cells can use the released energy for processes such as growth and movement.",
+        "Breathing moves air into and out of lungs. Respiration is a chemical process in cells. Plants, animals and many other organisms respire day and night."
+      ],
+      "table": [
+        [
+          "Aerobic respiration",
+          "Examples"
+        ],
+        [
+          "Inputs",
+          "Glucose and oxygen"
+        ],
+        [
+          "Products",
+          "Carbon dioxide and water"
+        ],
+        [
+          "Energy use",
+          "Cell activities including growth"
+        ]
+      ],
+      "example": {
+        "question": "A root cell receives glucose from the leaves. How can it obtain usable energy in the dark?",
+        "answer": "It can carry out aerobic respiration using glucose and oxygen. The reaction releases energy without requiring light."
+      },
+      "recall": {
+        "question": "Does a photosynthesising leaf stop respiring in sunlight?",
+        "answer": "No. Its cells continue to respire while photosynthesis also occurs."
+      }
+    }
   },
   "7.4": {
     "goal": "Explain net gas changes in light and darkness.",
@@ -193,7 +285,35 @@
         ]
       ]
     },
-    "coach": "Say which process removes the gas and which supplies it before describing the net change."
+    "coach": "Say which process removes the gas and which supplies it before describing the net change.",
+    "notes": {
+      "explain": [
+        "Leaves exchange gases with the air mainly through stomata. Gas particles diffuse down concentration gradients. Respiration uses oxygen and releases carbon dioxide throughout the day and night.",
+        "Photosynthesis in light uses carbon dioxide and releases oxygen. The net gas change depends on which process is faster. In darkness the gas exchange of respiration is easier to see."
+      ],
+      "table": [
+        [
+          "Condition",
+          "Likely net change in surrounding air"
+        ],
+        [
+          "Dark, respiring leaf",
+          "Oxygen falls and carbon dioxide rises"
+        ],
+        [
+          "Bright light, photosynthesis faster than respiration",
+          "Oxygen rises and carbon dioxide falls"
+        ]
+      ],
+      "example": {
+        "question": "Carbon dioxide around a leaf decreases in bright light. Does this prove respiration stopped?",
+        "answer": "No. Photosynthesis can take up carbon dioxide faster than respiration releases it. The measurement shows the combined effect."
+      },
+      "recall": {
+        "question": "Why might there be little net gas change at a particular light intensity?",
+        "answer": "Photosynthesis and respiration may exchange the gases at similar rates."
+      }
+    }
   },
   "7.5": {
     "goal": "Identify exhaled air from paired gas readings.",
@@ -242,7 +362,38 @@
         ]
       ]
     },
-    "coach": "Write both values and say which is greater. A number on its own does not identify the sample."
+    "coach": "Write both values and say which is greater. A number on its own does not identify the sample.",
+    "notes": {
+      "explain": [
+        "Ventilation moves air into and out of the lungs. At the alveoli, oxygen diffuses from the air into the blood and carbon dioxide diffuses from the blood into the air.",
+        "Many alveoli provide a large surface area. Thin exchange surfaces give gases a short diffusion distance. Compare specific percentages when identifying an inhaled or exhaled sample."
+      ],
+      "table": [
+        [
+          "In humans at rest",
+          "Inhaled air (approx.)",
+          "Exhaled air (approx.)"
+        ],
+        [
+          "Oxygen",
+          "21%",
+          "16%"
+        ],
+        [
+          "Carbon dioxide",
+          "0.04%",
+          "4%"
+        ]
+      ],
+      "example": {
+        "question": "Does exhaled air still contain oxygen? Use typical data to explain.",
+        "answer": "Yes. Its oxygen content is about 16%, lower than the 21% inhaled. Only part of the inhaled oxygen was taken into the blood."
+      },
+      "recall": {
+        "question": "How does a thin alveolar wall help gas exchange?",
+        "answer": "It shortens the distance over which oxygen and carbon dioxide diffuse."
+      }
+    }
   },
   "7.6": {
     "goal": "Trace carbon dioxide through a named process.",
@@ -291,7 +442,43 @@
         ]
       ]
     },
-    "coach": "Follow the carbon dioxide into or out of the air, not just into or out of an organism."
+    "coach": "Follow the carbon dioxide into or out of the air, not just into or out of an organism.",
+    "notes": {
+      "explain": [
+        "Photosynthesis removes carbon dioxide and releases oxygen. Respiration and complete combustion of carbon-based fuels use oxygen and release carbon dioxide. Trace the gases in both directions.",
+        "The balance depends on the rates of these processes. A change in vegetation or fuel use can change the net exchange between living systems and the atmosphere."
+      ],
+      "table": [
+        [
+          "Process",
+          "Oxygen",
+          "Carbon dioxide"
+        ],
+        [
+          "Photosynthesis",
+          "Released",
+          "Taken in"
+        ],
+        [
+          "Aerobic respiration",
+          "Taken in",
+          "Released"
+        ],
+        [
+          "Complete combustion of carbon fuel",
+          "Taken in",
+          "Released"
+        ]
+      ],
+      "example": {
+        "question": "A woodland is cleared and the wood is burned. Give two reasons this can raise atmospheric carbon dioxide.",
+        "answer": "Burning releases carbon dioxide. Removing trees also reduces future carbon dioxide uptake by photosynthesis, other conditions being equal."
+      },
+      "recall": {
+        "question": "Which process in green plants returns carbon dioxide to their surroundings?",
+        "answer": "Respiration. Net release depends on the simultaneous rate of photosynthesis."
+      }
+    }
   },
   "7.7": {
     "goal": "Compare air-quality data without claiming an untested cause.",
@@ -340,6 +527,38 @@
         ]
       ]
     },
-    "coach": "A comparison can establish a difference. Ask whether the suggested source was isolated."
+    "coach": "A comparison can establish a difference. Ask whether the suggested source was isolated.",
+    "notes": {
+      "explain": [
+        "Air quality measurements describe quantities such as the concentration of suspended particles. Always read the pollutant name, unit, location and averaging period before comparing values.",
+        "A higher reading shows a difference at the sampled times. Weather, wind and multiple sources can affect it. Repeated measurements under comparable conditions give stronger evidence about a pattern."
+      ],
+      "table": [
+        [
+          "Same hour and pollutant",
+          "Particle concentration"
+        ],
+        [
+          "Roadside",
+          "32 µg/m³"
+        ],
+        [
+          "Park",
+          "18 µg/m³"
+        ],
+        [
+          "Difference",
+          "14 µg/m³"
+        ]
+      ],
+      "example": {
+        "question": "Can these two values establish that a particular bus caused the difference?",
+        "answer": "They show that the roadside reading was higher by 14 µg/m³. Identifying one source would need more evidence, such as repeated comparisons under similar wind and traffic conditions."
+      },
+      "recall": {
+        "question": "Which comparison is fairer: two sites at the same hour, or one at rush hour and one at midnight?",
+        "answer": "The same-hour comparison controls time more closely. Use matching units and sampling periods as well."
+      }
+    }
   }
 }

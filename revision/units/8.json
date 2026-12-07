@@ -46,7 +46,38 @@
         ]
       ]
     },
-    "coach": "Trace the loop from one battery terminal all the way back to the other."
+    "coach": "Trace the loop from one battery terminal all the way back to the other.",
+    "notes": {
+      "explain": [
+        "A cell supplies electrical energy to a circuit. A closed conducting loop must connect both cell terminals through the component for a steady current to flow. An open switch breaks the loop.",
+        "Trace the path around the whole circuit with your finger. Check that the path goes through the lamp and returns to the other cell terminal. In a circuit diagram, follow the connections rather than the physical shape of the wires."
+      ],
+      "table": [
+        [
+          "Circuit state",
+          "Path",
+          "Lamp"
+        ],
+        [
+          "Switch open",
+          "Gap in the loop",
+          "Off"
+        ],
+        [
+          "Switch closed, good connections",
+          "Complete loop through lamp",
+          "On"
+        ]
+      ],
+      "example": {
+        "question": "A lamp touches one terminal of a cell. A wire from its other contact leads nowhere. Why is it off?",
+        "answer": "There is no complete return path. In the diagram, the free end must connect back to the other terminal of the cell to complete the loop."
+      },
+      "recall": {
+        "question": "If a wire in a single-loop circuit breaks on the far side of the lamp, what happens?",
+        "answer": "The lamp goes out because the whole conducting path is broken."
+      }
+    }
   },
   "8.2": {
     "goal": "Choose how to measure current and convert its unit.",
@@ -95,7 +126,39 @@
         ]
       ]
     },
-    "coach": "Check the unit you are converting to. A reading has a larger numerical value in mA than in A."
+    "coach": "Check the unit you are converting to. A reading has a larger numerical value in mA than in A.",
+    "notes": {
+      "explain": [
+        "Electric current is the rate of flow of charge. Its unit is the ampere (A). An ammeter must be in series so that the current through the component also passes through the meter.",
+        "A single series loop has the same steady current at all points. A lamp transfers energy but charge continues around the loop. Multiply amperes by 1 000 to obtain milliamperes."
+      ],
+      "table": [
+        [
+          "Position in one closed series loop",
+          "Current"
+        ],
+        [
+          "Before lamp",
+          "0.18 A"
+        ],
+        [
+          "After lamp",
+          "0.18 A"
+        ],
+        [
+          "Either reading in milliamperes",
+          "180 mA"
+        ]
+      ],
+      "example": {
+        "question": "One ammeter reads 250 mA before a lamp. Predict the reading after the lamp in amperes.",
+        "answer": "250 ÷ 1 000 = 0.25 A. Both meters are in the same series path, so the second reads 0.25 A too."
+      },
+      "recall": {
+        "question": "Why should an ammeter be connected in series with the lamp?",
+        "answer": "That arrangement lets the same charge flow through the lamp and the meter."
+      }
+    }
   },
   "8.3": {
     "goal": "Measure a potential difference across the intended component.",
@@ -144,7 +207,38 @@
         ]
       ]
     },
-    "coach": "One lead belongs at each end of the component. Count intervals rather than scale marks."
+    "coach": "One lead belongs at each end of the component. Count intervals rather than scale marks.",
+    "notes": {
+      "explain": [
+        "Voltage, or potential difference, describes energy transferred per unit charge between two points. Its unit is the volt (V). A voltmeter needs a connection to each end of the component.",
+        "Connect the voltmeter in parallel across the chosen component. For a scale, divide the labelled difference by the number of equal intervals, then count intervals from the known value."
+      ],
+      "table": [
+        [
+          "Meter",
+          "Quantity",
+          "Connection"
+        ],
+        [
+          "Voltmeter",
+          "Potential difference (V)",
+          "Across two ends"
+        ],
+        [
+          "Ammeter",
+          "Current (A)",
+          "In the same path"
+        ]
+      ],
+      "example": {
+        "question": "A voltmeter has five intervals from 0 to 2 V. The pointer is three intervals above zero. What does it read?",
+        "answer": "One interval is 2 ÷ 5 = 0.4 V. Three intervals give 3 × 0.4 = 1.2 V."
+      },
+      "recall": {
+        "question": "A lamp lies between points A and B. Where do the two voltmeter leads go?",
+        "answer": "One lead to A and the other to B, across the lamp."
+      }
+    }
   },
   "8.4": {
     "goal": "Use voltage and current together to compare resistance.",
@@ -193,7 +287,38 @@
         ]
       ]
     },
-    "coach": "Calculate V divided by I for each resistor even when the larger current looks like an obvious clue."
+    "coach": "Calculate V divided by I for each resistor even when the larger current looks like an obvious clue.",
+    "notes": {
+      "explain": [
+        "Resistance measures how strongly a component opposes current. Calculate it from the voltage across that component and the current through it: R = V ÷ I. Resistance is measured in ohms (Ω).",
+        "Convert mA to A before dividing. At a given voltage a larger resistance gives a smaller current. To compare resistances at different voltages, calculate each ratio separately."
+      ],
+      "table": [
+        [
+          "Component",
+          "Voltage",
+          "Current"
+        ],
+        [
+          "P",
+          "3 V",
+          "0.15 A"
+        ],
+        [
+          "Q",
+          "6 V",
+          "0.20 A"
+        ]
+      ],
+      "example": {
+        "question": "Which component in the table has the greater resistance?",
+        "answer": "P: 3 ÷ 0.15 = 20 Ω. Q: 6 ÷ 0.20 = 30 Ω. Q has the larger resistance even though its measured current is larger."
+      },
+      "recall": {
+        "question": "A resistor has 2 V across it and carries 100 mA. What is its resistance?",
+        "answer": "100 mA = 0.10 A, so R = 2 ÷ 0.10 = 20 Ω."
+      }
+    }
   },
   "8.5": {
     "goal": "Predict what opening a switch does to a circuit.",
@@ -242,7 +367,38 @@
         ]
       ]
     },
-    "coach": "Trace a separate complete path for the lamp in question before predicting its state."
+    "coach": "Trace a separate complete path for the lamp in question before predicting its state.",
+    "notes": {
+      "explain": [
+        "In a series circuit, components lie on a single path and share the same current. A break anywhere on that path stops the current throughout the loop.",
+        "In a parallel circuit, each branch connects across the same two junctions. Current splits at a junction and recombines later. Opening one branch can leave the other branch complete."
+      ],
+      "table": [
+        [
+          "Arrangement",
+          "Current relationship",
+          "If one lamp is removed"
+        ],
+        [
+          "Series",
+          "Same current through both",
+          "Both go out"
+        ],
+        [
+          "Parallel with separate lamp branches",
+          "Branch currents add to total",
+          "Other branch can stay on"
+        ]
+      ],
+      "example": {
+        "question": "A main wire carries 0.50 A into a junction. One branch carries 0.18 A. Find the other branch current.",
+        "answer": "Charge is conserved at the junction. Other branch current = 0.50 − 0.18 = 0.32 A."
+      },
+      "recall": {
+        "question": "Two lamps are drawn side by side. How can you tell whether they are electrically in parallel?",
+        "answer": "Trace their ends. Each lamp must connect across the same pair of junctions."
+      }
+    }
   },
   "8.6": {
     "goal": "Explain how a protective device interrupts excessive current.",
@@ -291,7 +447,39 @@
         ]
       ]
     },
-    "coach": "Connect the device action to the current in the protected path, then to heating."
+    "coach": "Connect the device action to the current in the protected path, then to heating.",
+    "notes": {
+      "explain": [
+        "Household appliances are normally connected on parallel branches. Each receives the supply voltage and can be switched independently. Think about which branch a switch or protective device opens.",
+        "A fuse melts or a circuit breaker trips when the current is excessive. This opens a path and helps prevent overheating. In diagrams, distinguish the normal control switch from overcurrent protection."
+      ],
+      "table": [
+        [
+          "Device in a diagram",
+          "Job"
+        ],
+        [
+          "Switch",
+          "Opens or closes a path during normal control"
+        ],
+        [
+          "Fuse",
+          "Melts under excessive current"
+        ],
+        [
+          "Circuit breaker",
+          "Trips to interrupt excessive current"
+        ]
+      ],
+      "example": {
+        "question": "An exam diagram shows a fuse in series with a faulty appliance. Why does current stop when the fuse melts?",
+        "answer": "The melted fuse leaves a gap, so the protected path is open. This interrupts the excessive current in that path."
+      },
+      "recall": {
+        "question": "Why can one household lamp be turned off while another remains lit?",
+        "answer": "Their parallel branches can be controlled independently."
+      }
+    }
   },
   "8.7": {
     "goal": "Calculate efficiency and interpret the remaining input.",
@@ -340,6 +528,38 @@
         ]
       ]
     },
-    "coach": "Place useful output on top of the fraction. Check that the two quantities have matching units."
+    "coach": "Place useful output on top of the fraction. Check that the two quantities have matching units.",
+    "notes": {
+      "explain": [
+        "Power is the rate of energy transfer: P = E ÷ t. One watt means one joule transferred per second. For energy in joules, use time in seconds.",
+        "Efficiency compares the useful output with the total input. Use either two energy values or two power values with matching units. Efficiency (%) = useful output ÷ total input × 100%."
+      ],
+      "table": [
+        [
+          "Device input and output in 10 s",
+          "Value"
+        ],
+        [
+          "Input energy",
+          "240 J"
+        ],
+        [
+          "Useful output energy",
+          "180 J"
+        ],
+        [
+          "Other energy transfers",
+          "60 J"
+        ]
+      ],
+      "example": {
+        "question": "Use the table to find input power and efficiency.",
+        "answer": "Input power = 240 ÷ 10 = 24 W. Efficiency = 180 ÷ 240 × 100% = 75%. These answer different questions."
+      },
+      "recall": {
+        "question": "Two motors deliver the same useful energy. Which is more efficient?",
+        "answer": "The one requiring less input energy for that output."
+      }
+    }
   }
 }

@@ -46,7 +46,39 @@
         ]
       ]
     },
-    "coach": "Look for a process the organism carries out. A push or moving air can move a non-living object."
+    "coach": "Look for a process the organism carries out. A push or moving air can move a non-living object.",
+    "notes": {
+      "explain": [
+        "Living organisms show a combination of life processes, including obtaining materials, respiration, growth, response to stimuli, excretion and reproduction. Movement by itself gives limited evidence.",
+        "Look for a change produced by the organism over time. A plant can respond and grow without moving from place to place. A dormant seed may show little visible activity in a short observation."
+      ],
+      "table": [
+        [
+          "Observation",
+          "Evidence it offers"
+        ],
+        [
+          "Seedling makes new leaves",
+          "Growth"
+        ],
+        [
+          "Shoot bends towards light",
+          "Response to a stimulus"
+        ],
+        [
+          "Toy rolls downhill",
+          "Movement caused by an external force"
+        ]
+      ],
+      "example": {
+        "question": "A stationary plant grows a new root. Why is this stronger evidence of life than a rolling ball?",
+        "answer": "The plant produced new living tissue. The ball’s movement can be explained by a push or gravity."
+      },
+      "recall": {
+        "question": "Name one life process a plant and an animal both carry out day and night.",
+        "answer": "Respiration. Their cells release energy from food."
+      }
+    }
   },
   "3.2": {
     "goal": "Classify a vertebrate using distinguishing features.",
@@ -95,7 +127,39 @@
         ]
       ]
     },
-    "coach": "Pick a feature that separates the groups. Living in water or flying can describe members of different groups."
+    "coach": "Pick a feature that separates the groups. Living in water or flying can describe members of different groups.",
+    "notes": {
+      "explain": [
+        "Classification groups organisms by shared characteristics. Use features that help distinguish groups, such as feathers in birds or hair and milk production in mammals.",
+        "Work from broad groups to more specific ones. An animal with a backbone is a vertebrate. For the next decision, look for diagnostic structures or reproductive features in the description."
+      ],
+      "table": [
+        [
+          "Feature",
+          "Group supported"
+        ],
+        [
+          "Feathers",
+          "Bird"
+        ],
+        [
+          "Hair and milk production",
+          "Mammal"
+        ],
+        [
+          "Jointed legs and external skeleton",
+          "Arthropod"
+        ]
+      ],
+      "example": {
+        "question": "A bat has wings and hair and feeds milk to its young. Which evidence identifies its group?",
+        "answer": "Hair and milk production support mammal. Flight alone is shared by several groups."
+      },
+      "recall": {
+        "question": "Why is “it lives in water” insufficient to identify a fish?",
+        "answer": "Many groups live in water. Look for features such as fins and gills."
+      }
+    }
   },
   "3.3": {
     "goal": "Follow two branches of an identification key.",
@@ -144,7 +208,38 @@
         ]
       ]
     },
-    "coach": "Write down both decisions. Count pairs when the key uses pairs."
+    "coach": "Write down both decisions. Count pairs when the key uses pairs.",
+    "notes": {
+      "explain": [
+        "A branching identification key uses pairs of contrasting statements to narrow down the possibilities. Start at the first pair and follow only the branch that matches the specimen.",
+        "Use visible, consistently defined features. “Has six legs” and “has eight legs” are easier to check than “looks large”. A key only identifies specimens included in it."
+      ],
+      "table": [
+        [
+          "Decision",
+          "If yes",
+          "If no"
+        ],
+        [
+          "1. Does it have wings?",
+          "Go to 2",
+          "Specimen C"
+        ],
+        [
+          "2. Does it have spots?",
+          "Specimen A",
+          "Specimen B"
+        ]
+      ],
+      "example": {
+        "question": "A specimen has wings but no spots. Trace its path through this key.",
+        "answer": "Start at 1: wings present, so go to 2. At 2 choose “no” for spots. The specimen is B."
+      },
+      "recall": {
+        "question": "Why can two specimens with spots have different identities in a key?",
+        "answer": "Earlier decisions can send them down different branches. Follow the full path in order."
+      }
+    }
   },
   "3.4": {
     "goal": "Predict a food-web change and state the feeding link.",
@@ -193,6 +288,37 @@
         ]
       ]
     },
-    "coach": "Name the eater and the food in your explanation; then connect the change in food supply to your prediction."
+    "coach": "Name the eater and the food in your explanation; then connect the change in food supply to your prediction.",
+    "notes": {
+      "explain": [
+        "Biodiversity includes the variety of species in a habitat. Comparing species counts tells you about species richness. A large number of individuals can still belong to just one species.",
+        "Organisms depend on one another. Food-chain arrows point from food to consumer and show the direction of energy transfer. Protecting habitats helps preserve these relationships."
+      ],
+      "table": [
+        [
+          "Pond sample",
+          "Individuals",
+          "Species"
+        ],
+        [
+          "A",
+          "40",
+          "2"
+        ],
+        [
+          "B",
+          "30",
+          "5"
+        ]
+      ],
+      "example": {
+        "question": "Which sample shows greater species richness, and what would make the comparison fair?",
+        "answer": "B has five species compared with two in A. Compare the same sampled area using the same method and similar effort."
+      },
+      "recall": {
+        "question": "Algae → insect larvae → fish. If larvae become scarce, what may happen to the fish?",
+        "answer": "Fish have less of this food available. Their numbers may fall if they cannot find enough alternative food."
+      }
+    }
   }
 }

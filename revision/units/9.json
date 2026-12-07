@@ -46,7 +46,39 @@
         ]
       ]
     },
-    "coach": "Write the starting and final indicator colours in order."
+    "coach": "Write the starting and final indicator colours in order.",
+    "notes": {
+      "explain": [
+        "Acids and alkalis are classes of substances. In aqueous solution, acids have pH below 7 and alkalis have pH above 7 at room temperature. An alkali is a base that dissolves in water.",
+        "Use indicator evidence to classify an unknown. Blue litmus turns red in acid, and red litmus turns blue in alkali. An indicator result can classify a solution without identifying its exact chemical name."
+      ],
+      "table": [
+        [
+          "Recorded observation",
+          "Conclusion"
+        ],
+        [
+          "Blue litmus turns red",
+          "Acidic"
+        ],
+        [
+          "Red litmus turns blue",
+          "Alkaline"
+        ],
+        [
+          "Both strips retain their original colours",
+          "Consistent with neutral"
+        ]
+      ],
+      "example": {
+        "question": "Solution P turns red litmus blue. Can you conclude that it is a specific alkali?",
+        "answer": "The colour change supports “alkaline”. The test cannot distinguish which alkali is present."
+      },
+      "recall": {
+        "question": "What change would you expect when blue litmus is placed in an acidic solution?",
+        "answer": "It changes from blue to red."
+      }
+    }
   },
   "9.2": {
     "goal": "Choose a second indicator test when one result is inconclusive.",
@@ -95,7 +127,43 @@
         ]
       ]
     },
-    "coach": "An unchanged strip leaves two possibilities. Choose a strip whose colour could change."
+    "coach": "An unchanged strip leaves two possibilities. Choose a strip whose colour could change.",
+    "notes": {
+      "explain": [
+        "Use the right indicator for the question. Litmus distinguishes acidic and alkaline behaviour. Universal indicator gives an approximate pH when compared with its colour chart.",
+        "An unchanged strip can be ambiguous. Check the other litmus colour. When comparing pH values, a lower value indicates a more acidic solution under the stated conditions."
+      ],
+      "table": [
+        [
+          "Solution",
+          "Red litmus",
+          "Blue litmus"
+        ],
+        [
+          "Acidic",
+          "Stays red",
+          "Turns red"
+        ],
+        [
+          "Neutral",
+          "Stays red",
+          "Stays blue"
+        ],
+        [
+          "Alkaline",
+          "Turns blue",
+          "Stays blue"
+        ]
+      ],
+      "example": {
+        "question": "Blue litmus stays blue in X. What second result would support “neutral”?",
+        "answer": "Test red litmus. If red litmus also stays its original colour, the pair of results supports neutral. If it turns blue, X is alkaline."
+      },
+      "recall": {
+        "question": "What extra information can universal indicator provide beyond litmus?",
+        "answer": "An approximate pH range, read using the supplied colour chart."
+      }
+    }
   },
   "9.3": {
     "goal": "Interpret a neutralisation pH record at room temperature.",
@@ -144,7 +212,39 @@
         ]
       ]
     },
-    "coach": "Check whether acid or alkali is being added before describing the final excess."
+    "coach": "Check whether acid or alkali is being added before describing the final excess.",
+    "notes": {
+      "explain": [
+        "Neutralisation is the reaction between an acid and a base. With a hydroxide alkali the products are a salt and water. As alkali is added to an acidic solution, the pH generally rises.",
+        "Track which reactant remains in excess. For a strong acid and strong alkali at room temperature, a neutral mixture has pH about 7. Equal volumes alone do not guarantee a neutral result."
+      ],
+      "table": [
+        [
+          "Recorded pH",
+          "Mixture"
+        ],
+        [
+          "3",
+          "Acidic"
+        ],
+        [
+          "7",
+          "Neutral at room temperature"
+        ],
+        [
+          "10",
+          "Alkaline"
+        ]
+      ],
+      "example": {
+        "question": "A strong acid and a strong alkali give pH 9 after mixing. Which is in excess?",
+        "answer": "The final solution is alkaline, so some alkali remains after reaction. The pH evidence matters more than the volumes alone."
+      },
+      "recall": {
+        "question": "A pupil says all neutralisation mixtures must finish at pH 7. What is missing?",
+        "answer": "The relative amounts matter. An excess of acid or alkali can leave an acidic or alkaline mixture."
+      }
+    }
   },
   "9.4": {
     "goal": "Separate a reaction observation from a gas identification.",
@@ -193,7 +293,39 @@
         ]
       ]
     },
-    "coach": "Bubbles show gas formation. Use the separate gas test to identify the gas."
+    "coach": "Bubbles show gas formation. Use the separate gas test to identify the gas.",
+    "notes": {
+      "explain": [
+        "Acids can damage some materials. With carbonate minerals such as limestone, acid reacts to form a salt, water and carbon dioxide. The solid surface can gradually wear away.",
+        "Separate observations from identification. Bubbles indicate gas formation. A reported positive limewater test supports carbon dioxide. Different materials can give different products on reaction with acid."
+      ],
+      "table": [
+        [
+          "Evidence",
+          "Interpretation"
+        ],
+        [
+          "Bubbles on carbonate stone",
+          "Gas is produced"
+        ],
+        [
+          "Limewater turns milky",
+          "Evidence for carbon dioxide"
+        ],
+        [
+          "Stone loses mass or detail",
+          "Some stone has reacted"
+        ]
+      ],
+      "example": {
+        "question": "A report says a carbonate statue lost surface detail after exposure to acidic water. Explain the change.",
+        "answer": "Acid reacted with carbonate in the stone. Material was removed from the surface, so carved detail became less sharp."
+      },
+      "recall": {
+        "question": "Do bubbles alone identify carbon dioxide?",
+        "answer": "No. They show a gas is produced. Further evidence such as a positive limewater result is needed to identify it."
+      }
+    }
   },
   "9.5": {
     "goal": "Use a pH criterion and explain an effect of acid rain.",
@@ -242,7 +374,35 @@
         ]
       ]
     },
-    "coach": "“Below” excludes a sample exactly at the stated boundary."
+    "coach": "“Below” excludes a sample exactly at the stated boundary.",
+    "notes": {
+      "explain": [
+        "Sulfur dioxide and nitrogen oxides can contribute to acid rain when they form acids in the atmosphere. Wind can carry pollutants away from their source before the rain falls.",
+        "Use the threshold stated in the question to classify a sample. Link an effect to a material or habitat: acidic water can react with carbonate stone or lower the pH of freshwater habitats."
+      ],
+      "table": [
+        [
+          "If the threshold is pH below 5.6",
+          "Classification"
+        ],
+        [
+          "Rain P, pH 5.1",
+          "Below threshold"
+        ],
+        [
+          "Rain Q, pH 5.7",
+          "Above threshold"
+        ]
+      ],
+      "example": {
+        "question": "Which sample meets the stated acid-rain threshold, and which is more acidic?",
+        "answer": "P meets the threshold because 5.1 is below 5.6. P also has the lower pH, so it is more acidic than Q."
+      },
+      "recall": {
+        "question": "Why can a lake far from a power station be affected by its emissions?",
+        "answer": "Winds can carry the gases or their reaction products before acidic deposition reaches the lake."
+      }
+    }
   },
   "9.6": {
     "goal": "Link a hazard label to a precaution and its purpose.",
@@ -291,6 +451,38 @@
         ]
       ]
     },
-    "coach": "Choose protection for the part exposed to the corrosive liquid, and explain how it prevents contact."
+    "coach": "Choose protection for the part exposed to the corrosive liquid, and explain how it prevents contact.",
+    "notes": {
+      "explain": [
+        "Hazard labels describe a chemical’s potential to cause harm. Both acids and alkalis can be corrosive. Identify the labelled hazard and how exposure could happen in the illustrated situation.",
+        "Explain what a precaution protects and how. In a school practical, follow the teacher’s instructions and report a spill or splash immediately. Use the hazard information supplied for the actual solution."
+      ],
+      "table": [
+        [
+          "Clue in a question",
+          "Relevant response"
+        ],
+        [
+          "Corrosive pictogram",
+          "Can damage tissue or materials"
+        ],
+        [
+          "Risk of eye splashes",
+          "Eye protection helps block droplets"
+        ],
+        [
+          "Unlabelled bottle",
+          "Alert the teacher before use"
+        ]
+      ],
+      "example": {
+        "question": "A pupil writes “be careful” for a labelled corrosive liquid that may splash. Improve the answer.",
+        "answer": "Specify the protection and purpose: wear the eye protection specified for the practical to reduce the chance of splashes reaching the eyes."
+      },
+      "recall": {
+        "question": "Can you judge which bottle is corrosive from its colour alone?",
+        "answer": "No. Use the label and hazard information for the particular chemical and concentration."
+      }
+    }
   }
 }

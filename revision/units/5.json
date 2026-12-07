@@ -46,7 +46,35 @@
         ]
       ]
     },
-    "coach": "Name the energy in the useful output. Account for the rest by stating another form or destination."
+    "coach": "Name the energy in the useful output. Account for the rest by stating another form or destination.",
+    "notes": {
+      "explain": [
+        "Energy can be stored and transferred. A raised object has gravitational potential energy. A moving object has kinetic energy. A battery stores energy chemically and can transfer energy electrically to a device.",
+        "Identify the system, its input and the useful output for the stated purpose. The total energy is conserved. Other outputs often transfer energy to the surroundings as sound or by heating."
+      ],
+      "table": [
+        [
+          "Device",
+          "Useful change"
+        ],
+        [
+          "Motor lifting a weight",
+          "Electrical input increases gravitational potential energy"
+        ],
+        [
+          "Moving bicycle braking",
+          "Kinetic energy decreases as the brakes and surroundings warm"
+        ]
+      ],
+      "example": {
+        "question": "A lamp receives 60 J and transfers 15 J as visible light. Where could the other 45 J go?",
+        "answer": "60 − 15 = 45 J. Energy can be transferred to the surroundings by heating and by radiation outside the visible range."
+      },
+      "recall": {
+        "question": "When a moving trolley stops, has its energy disappeared?",
+        "answer": "Its kinetic energy has decreased. Energy has been transferred, for example by friction warming the wheels and track."
+      }
+    }
   },
   "5.2": {
     "goal": "Identify how thermal energy travels and cite a clue.",
@@ -95,7 +123,39 @@
         ]
       ]
     },
-    "coach": "Look for moving fluid, contact through a solid, or transfer across empty space."
+    "coach": "Look for moving fluid, contact through a solid, or transfer across empty space.",
+    "notes": {
+      "explain": [
+        "Thermal energy transfers from a hotter region to a cooler one. In conduction, neighbouring parts transfer energy without a bulk flow of the material. Metals are generally good conductors.",
+        "Convection carries energy with the bulk movement of a fluid. Radiation transfers energy by electromagnetic waves and can cross a vacuum. Identify what moves in the example."
+      ],
+      "table": [
+        [
+          "Clue",
+          "Transfer"
+        ],
+        [
+          "Metal handle warms along its length",
+          "Conduction"
+        ],
+        [
+          "Warm air rises and cooler air replaces it",
+          "Convection"
+        ],
+        [
+          "Sunlight travels through space",
+          "Radiation"
+        ]
+      ],
+      "example": {
+        "question": "Warm water rises above a heater at the bottom of a tank. Explain the circulation.",
+        "answer": "The heated water expands and becomes less dense. It rises while cooler, denser water moves down to replace it, forming a convection current."
+      },
+      "recall": {
+        "question": "Which mechanism transfers energy from the Sun across space to Earth?",
+        "answer": "Radiation, because electromagnetic waves can travel through a vacuum."
+      }
+    }
   },
   "5.3": {
     "goal": "Choose storage using the timing of energy supply and demand.",
@@ -144,6 +204,38 @@
         ]
       ]
     },
-    "coach": "Compare the time of production with the time of demand before explaining storage."
+    "coach": "Compare the time of production with the time of demand before explaining storage.",
+    "notes": {
+      "explain": [
+        "Energy sources differ in how quickly nature replaces them. Sunlight and wind are renewable. Coal, oil and natural gas formed over timescales much longer than the time taken to consume them.",
+        "To evaluate a source, connect a feature to a practical consequence. Generation may vary with weather or time of day. Storage can supply energy when demand and generation occur at different times."
+      ],
+      "table": [
+        [
+          "Source",
+          "Availability or effect"
+        ],
+        [
+          "Solar",
+          "Output depends on light"
+        ],
+        [
+          "Wind",
+          "Output varies with wind conditions"
+        ],
+        [
+          "Fossil fuel",
+          "Can be stored, but combustion releases carbon dioxide"
+        ]
+      ],
+      "example": {
+        "question": "A solar-powered sign must work at midnight. What job does its battery do?",
+        "answer": "During daylight the panel can supply energy to charge the battery. At night the battery supplies the sign when the panel receives no sunlight."
+      },
+      "recall": {
+        "question": "Does a rechargeable battery create a renewable energy source?",
+        "answer": "A battery stores energy supplied to it. Whether that energy came from a renewable source depends on how it was generated."
+      }
+    }
   }
 }

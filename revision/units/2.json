@@ -46,7 +46,48 @@
         ]
       ]
     },
-    "coach": "“It stayed the same” needs two times and a temperature. In the explanation, say what happened to the ice while the heater supplied energy."
+    "coach": "“It stayed the same” needs two times and a temperature. In the explanation, say what happened to the ice while the heater supplied energy.",
+    "notes": {
+      "explain": [
+        "Ice, liquid water and water vapour are the same substance in different states. Melting and evaporation absorb energy. Freezing and condensation release energy to the surroundings.",
+        "On a heating curve for pure ice at normal atmospheric pressure, temperature rises until melting begins. While ice and water coexist at 0 °C, energy melts ice. Once all the ice has melted, continued heating raises the water temperature."
+      ],
+      "table": [
+        [
+          "Heating time (min)",
+          "Temperature (°C)",
+          "What you see"
+        ],
+        [
+          "0",
+          "−6",
+          "Ice"
+        ],
+        [
+          "1",
+          "0",
+          "First liquid"
+        ],
+        [
+          "3",
+          "0",
+          "Less ice"
+        ],
+        [
+          "5",
+          "8",
+          "Liquid only"
+        ]
+      ],
+      "example": {
+        "question": "A pupil says the heater must be off because the reading is 0 °C at both 1 and 3 min. How do the observations help?",
+        "answer": "Quote both readings, then compare the states: less ice remains at 3 min. The temperature stayed at 0 °C while energy supplied by the heater changed solid water into liquid water."
+      },
+      "recall": {
+        "question": "How does evaporation differ from boiling?",
+        "answer": "Evaporation happens at the liquid surface over a range of temperatures. During boiling, vapour bubbles form throughout the liquid at its boiling point for that pressure."
+      }
+    }
   },
   "2.2": {
     "goal": "Locate a change of state and name both states.",
@@ -95,7 +136,43 @@
         ]
       ]
     },
-    "coach": "Water vapour is a gas. The tiny drops you can see on a cool surface are liquid water."
+    "coach": "Water vapour is a gas. The tiny drops you can see on a cool surface are liquid water.",
+    "notes": {
+      "explain": [
+        "The Sun supplies energy for evaporation from oceans, reservoirs and wet ground. Plants also release water vapour. As moist air cools, vapour can condense into tiny liquid droplets that form clouds.",
+        "Water returns as precipitation. Some runs across the ground into streams, some enters the soil, and some is stored underground or in reservoirs. Follow one parcel of water and name each change of state."
+      ],
+      "table": [
+        [
+          "From",
+          "To",
+          "Process"
+        ],
+        [
+          "Puddle",
+          "Water vapour",
+          "Evaporation"
+        ],
+        [
+          "Water vapour",
+          "Cloud droplets",
+          "Condensation"
+        ],
+        [
+          "Cloud droplets",
+          "Rain reaching ground",
+          "Precipitation"
+        ]
+      ],
+      "example": {
+        "question": "Drops appear on the outside of a cold, sealed metal can. Trace their origin.",
+        "answer": "The surrounding air contains water vapour. It cools near the can and condenses into liquid droplets on the outside."
+      },
+      "recall": {
+        "question": "A wet playground dries on a cool day. Must the water have boiled?",
+        "answer": "No. Water evaporates from the surface even below its boiling point."
+      }
+    }
   },
   "2.3": {
     "goal": "Distinguish dissolving rate from the amount that dissolves.",
@@ -144,7 +221,38 @@
         ]
       ]
     },
-    "coach": "Underline the unit. Seconds measure time; grams per 100 g of water describe how much can dissolve."
+    "coach": "Underline the unit. Seconds measure time; grams per 100 g of water describe how much can dissolve.",
+    "notes": {
+      "explain": [
+        "A solute dissolves in a solvent to make a solution. Stirring or using smaller pieces can shorten dissolving time. Compare the time for the same mass to dissolve when judging rate.",
+        "Solubility describes the maximum mass that will dissolve in a specified amount of solvent at a stated temperature. A saturated solution already holds that amount. Solubility and dissolving time answer different questions."
+      ],
+      "table": [
+        [
+          "Question",
+          "What to keep fixed",
+          "What to record"
+        ],
+        [
+          "Which dissolves faster?",
+          "Mass of solute and test conditions",
+          "Time until dissolved"
+        ],
+        [
+          "Which is more soluble?",
+          "Solvent mass and temperature",
+          "Maximum mass dissolved"
+        ]
+      ],
+      "example": {
+        "question": "At one temperature, 100 g of water can dissolve up to 32 g of a solid. What happens when 40 g is added and mixed long enough?",
+        "answer": "32 g dissolves and the solution is saturated. The excess, 40 − 32 = 8 g, remains as solid."
+      },
+      "recall": {
+        "question": "Does a crushed sugar cube necessarily have a greater solubility than a whole cube?",
+        "answer": "No. Crushing increases exposed surface area and can shorten dissolving time. The maximum amount at the same temperature stays the same."
+      }
+    }
   },
   "2.4": {
     "goal": "Choose a separation method using the state of an impurity.",
@@ -193,7 +301,39 @@
         ]
       ]
     },
-    "coach": "Clear filtrate can contain dissolved solutes. Explain what happens to water vapour if the aim is to collect liquid water."
+    "coach": "Clear filtrate can contain dissolved solutes. Explain what happens to water vapour if the aim is to collect liquid water.",
+    "notes": {
+      "explain": [
+        "Choose a separation method by asking where each substance is. Filter paper traps insoluble particles. A dissolved substance travels through with the water in the filtrate.",
+        "To obtain dissolved salt, remove water by evaporation. To collect pure water from salt solution, evaporate the water and cool its vapour so the water condenses into a separate container."
+      ],
+      "table": [
+        [
+          "Mixture and target",
+          "Method"
+        ],
+        [
+          "Sand in water → collect sand",
+          "Filtration"
+        ],
+        [
+          "Salt solution → collect salt",
+          "Evaporation"
+        ],
+        [
+          "Salt solution → collect water",
+          "Distillation"
+        ]
+      ],
+      "example": {
+        "question": "A filter removes the mud from salty water. Why does the clear filtrate still contain salt?",
+        "answer": "Mud particles are retained by the paper. The salt is dissolved and passes through with the water. Distillation would let you collect the water separately."
+      },
+      "recall": {
+        "question": "Where is the residue after filtration?",
+        "answer": "On the filter paper. The liquid that has passed through is the filtrate."
+      }
+    }
   },
   "2.5": {
     "goal": "Match treatment stages to the problem each solves.",
@@ -242,7 +382,39 @@
         ]
       ]
     },
-    "coach": "Ask whether the problem is visible particles or microorganisms; clarity alone cannot answer a microbial test."
+    "coach": "Ask whether the problem is visible particles or microorganisms; clarity alone cannot answer a microbial test.",
+    "notes": {
+      "explain": [
+        "Drinking-water treatment tackles more than one problem. Settling and filtration reduce suspended particles. Disinfection reduces harmful microorganisms that may remain in the water.",
+        "Read a treatment diagram in order and match each stage to its purpose. Clear appearance tells you about visible particles and gives little information about invisible contaminants."
+      ],
+      "table": [
+        [
+          "Stage",
+          "Main purpose"
+        ],
+        [
+          "Sedimentation",
+          "Let suspended solids settle"
+        ],
+        [
+          "Filtration",
+          "Remove remaining suspended particles"
+        ],
+        [
+          "Disinfection",
+          "Reduce harmful microorganisms"
+        ]
+      ],
+      "example": {
+        "question": "A pupil judges two treated samples by their clarity alone. What information is missing?",
+        "answer": "Clarity can show that fewer particles remain. It does not establish whether harmful microorganisms remain. That requires appropriate testing."
+      },
+      "recall": {
+        "question": "Why does a treatment works use filtration and disinfection?",
+        "answer": "They address different problems: suspended material and harmful microorganisms."
+      }
+    }
   },
   "2.6": {
     "goal": "Use water-use records and trace a source of pollution.",
@@ -291,6 +463,38 @@
         ]
       ]
     },
-    "coach": "Convert the observation period to one hour before reporting a loss per hour."
+    "coach": "Convert the observation period to one hour before reporting a loss per hour.",
+    "notes": {
+      "explain": [
+        "Conservation reduces the amount of fresh water used or wasted. Use the difference between two meter readings to find consumption, then compare equal time periods.",
+        "Pollution control starts with identifying what enters the water and where it comes from. Match the action to that source and explain how less pollutant would reach the water."
+      ],
+      "table": [
+        [
+          "Evidence",
+          "What it can show"
+        ],
+        [
+          "Meter rises from 142 to 148 m³",
+          "6 m³ used"
+        ],
+        [
+          "Tap drips while unused",
+          "Avoidable water loss"
+        ],
+        [
+          "Wastewater enters stream",
+          "Possible pollution source"
+        ]
+      ],
+      "example": {
+        "question": "Two equal school weeks use 48 m³ and 36 m³ after leaks are repaired. How much water was saved?",
+        "answer": "Subtract the later consumption from the earlier: 48 − 36 = 12 m³ saved. Keep the unit and the comparison period."
+      },
+      "recall": {
+        "question": "Why compare water use over weeks of similar attendance?",
+        "answer": "More pupils may use more water. Similar attendance makes the comparison fairer."
+      }
+    }
   }
 }

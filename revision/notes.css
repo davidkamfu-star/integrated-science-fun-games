@@ -1,0 +1,23 @@
+.revision-note {color:#20344b}
+.revision-note h2,.revision-note h3 {letter-spacing:-.025em;line-height:1.2;margin:0 0 .7rem}
+.revision-note h2 {font-size:clamp(1.6rem,3vw,2.1rem)}
+.revision-note h3 {font-size:1.16rem}
+.revision-note p {line-height:1.6;margin:.65rem 0;max-width:74ch}
+.note-intro,.note-reference,.note-example,.note-recall {background:white;border:1px solid #cbd4dd;border-radius:15px;padding:clamp(16px,2.8vw,28px)}
+.note-intro {margin-bottom:14px}.note-intro .term {max-width:74ch}
+.note-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.note-example {background:#edf3fc}.note-example .question {font-weight:720}
+.note-table table {font-size:.93rem;width:100%;table-layout:fixed;border-spacing:0;border-collapse:collapse}
+.note-table th,.note-table td {overflow-wrap:anywhere;vertical-align:top;text-align:left;line-height:1.46;padding:8px;border:1px solid #cbd6dc}
+.note-table th {color:#204658;background:#e8f2ee}.note-table tbody th {background:#f2f7f4;font-weight:630}
+.note-table caption {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.note-figure {margin:0 0 14px}.note-figure svg {width:100%;max-height:190px;display:block}
+.note-figure figcaption {font-size:.88rem;color:#45566d;margin:.25rem 0 .55rem}
+.exam-tip {border-left:3px solid #b07d23;padding:4px 12px;margin:16px 0 0;background:#fff8e7}.exam-tip p {margin:.15rem 0}
+.note-recall {margin:14px 0;background:#f0f6ed;display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 8px}
+.note-recall h3 {margin:0}.note-recall p,.note-recall details {grid-column:1/-1}
+.note-recall details,.note-intro summary {cursor:pointer}.note-recall details p{cursor:text}
+.cover-notes {background:white;color:#244c57;border:1px solid #93afa6;padding:7px 12px;border-radius:7px}
+.note-actions {flex-wrap:wrap}.revision-note [hidden]{display:none!important}
+@media(max-width:710px){.note-grid{grid-template-columns:1fr}.note-table th,.note-table td{padding:6px}}
+@media print{#note-material[hidden]{display:block!important}.cover-notes,.note-actions{display:none!important}.note-grid{display:block}.note-reference,.note-example{break-inside:avoid}}

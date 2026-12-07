@@ -46,7 +46,43 @@
         ]
       ]
     },
-    "coach": "For a single segment use differences on both axes; do not divide the final readings directly."
+    "coach": "For a single segment use differences on both axes; do not divide the final readings directly.",
+    "notes": {
+      "explain": [
+        "Speed tells how much distance is travelled per unit time. Average speed = total distance ÷ total time. A distance–time graph uses time on the horizontal axis and distance on the vertical axis.",
+        "For one straight segment, use the changes between its two ends. A steeper rising line means greater speed on matching axes. A horizontal line means time passes while distance travelled stays unchanged."
+      ],
+      "table": [
+        [
+          "Time (s)",
+          "Distance travelled (m)"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "2",
+          "6"
+        ],
+        [
+          "5",
+          "6"
+        ],
+        [
+          "7",
+          "10"
+        ]
+      ],
+      "example": {
+        "question": "Use the table to identify rest and find the speed from 5 s to 7 s.",
+        "answer": "Distance remains 6 m from 2 s to 5 s, so the object is at rest then. For the final segment: (10 − 6) m ÷ (7 − 5) s = 2 m/s."
+      },
+      "recall": {
+        "question": "What does a horizontal line at 6 m mean on a distance–time graph?",
+        "answer": "The object is at rest after travelling 6 m. The graph height is distance, not speed."
+      }
+    }
   },
   "11.2": {
     "goal": "Represent force size and direction using a scale arrow.",
@@ -95,7 +131,39 @@
         ]
       ]
     },
-    "coach": "Use the given scale for length, and start the arrow on the object receiving the force."
+    "coach": "Use the given scale for length, and start the arrow on the object receiving the force.",
+    "notes": {
+      "explain": [
+        "A force is a push or pull arising from an interaction. It can change an object’s speed, direction or shape. Force is measured in newtons (N) and has both size and direction.",
+        "In a scale diagram, draw an arrow starting at the point where the force acts. Its direction shows the force direction and its length represents magnitude using the stated scale."
+      ],
+      "table": [
+        [
+          "Scale: 1 cm represents 3 N",
+          "Arrow length"
+        ],
+        [
+          "3 N",
+          "1 cm"
+        ],
+        [
+          "6 N",
+          "2 cm"
+        ],
+        [
+          "12 N",
+          "4 cm"
+        ]
+      ],
+      "example": {
+        "question": "A cord pulls a box left with 9 N. Use the table scale to describe the arrow.",
+        "answer": "Start at the attachment point on the box. Draw a 9 ÷ 3 = 3 cm arrow pointing left and label the force."
+      },
+      "recall": {
+        "question": "Two force arrows are the same length but point opposite ways. What do you know if the scale is the same?",
+        "answer": "They have equal magnitude and opposite directions. You still need to know which object each acts on."
+      }
+    }
   },
   "11.3": {
     "goal": "Use constant velocity to identify balanced forces.",
@@ -144,7 +212,35 @@
         ]
       ]
     },
-    "coach": "Zero resultant force is compatible with steady motion. Include the direction as well as the magnitude."
+    "coach": "Zero resultant force is compatible with steady motion. Include the direction as well as the magnitude.",
+    "notes": {
+      "explain": [
+        "A free-body diagram includes the forces acting on one chosen object. The resultant is their combined effect. Forces in the same direction add; opposite forces along one line subtract.",
+        "Zero resultant force means no acceleration: an object can remain at rest or continue in a straight line at constant speed. A non-zero resultant changes velocity in the direction of the resultant."
+      ],
+      "table": [
+        [
+          "Horizontal forces on a trolley",
+          "Resultant"
+        ],
+        [
+          "5 N right and 5 N left",
+          "0 N"
+        ],
+        [
+          "7 N right and 5 N left",
+          "2 N right"
+        ]
+      ],
+      "example": {
+        "question": "A crate moves right at constant velocity. The pull is 8 N right. Find friction if these are its only horizontal forces.",
+        "answer": "Constant velocity means zero resultant force. Friction must therefore be 8 N to the left, balancing the pull."
+      },
+      "recall": {
+        "question": "Can an object move while its forces are balanced?",
+        "answer": "Yes. It can move in a straight line at constant speed."
+      }
+    }
   },
   "11.4": {
     "goal": "Distinguish mass from weight when gravity changes.",
@@ -193,7 +289,38 @@
         ]
       ]
     },
-    "coach": "Use kg for mass and N for weight. Only the weight changes with the local gravitational field."
+    "coach": "Use kg for mass and N for weight. Only the weight changes with the local gravitational field.",
+    "notes": {
+      "explain": [
+        "Mass measures the amount of matter and is measured in kilograms. Weight is the gravitational force on an object and is measured in newtons. Near a planet it acts towards the planet’s centre.",
+        "Use W = m × g. The value of g is gravitational field strength in N/kg. If an object moves to a location with a different g, its mass is unchanged and its weight changes."
+      ],
+      "table": [
+        [
+          "Same 2 kg object",
+          "Field strength",
+          "Weight"
+        ],
+        [
+          "Location A",
+          "10 N/kg",
+          "20 N"
+        ],
+        [
+          "Location B",
+          "4 N/kg",
+          "8 N"
+        ]
+      ],
+      "example": {
+        "question": "A bag weighs 30 N where g = 10 N/kg. Find its mass, then its weight where g = 4 N/kg.",
+        "answer": "Mass = 30 ÷ 10 = 3 kg. The mass remains 3 kg, so the new weight is 3 × 4 = 12 N."
+      },
+      "recall": {
+        "question": "Which quantity would you label on a downward force arrow, 3 kg or 30 N?",
+        "answer": "30 N, because the arrow represents the force of gravity."
+      }
+    }
   },
   "11.5": {
     "goal": "Design a fair comparison of air resistance.",
@@ -242,7 +369,39 @@
         ]
       ]
     },
-    "coach": "Name the factor deliberately changed, then look for a second difference that could affect fall time."
+    "coach": "Name the factor deliberately changed, then look for a second difference that could affect fall time.",
+    "notes": {
+      "explain": [
+        "Friction opposes relative sliding or the tendency to slide between surfaces. Air resistance acts against motion relative to the air. Its size depends on factors including speed, shape and exposed area.",
+        "Use the correct force direction for the situation. To investigate one factor, change only that factor, identify what to keep constant and define a measurement such as fall time over a set height."
+      ],
+      "table": [
+        [
+          "Falling parachute in still air",
+          "Direction"
+        ],
+        [
+          "Weight",
+          "Downwards"
+        ],
+        [
+          "Air resistance",
+          "Upwards"
+        ],
+        [
+          "At steady falling speed",
+          "Forces balance"
+        ]
+      ],
+      "example": {
+        "question": "How could you compare two canopy areas while testing their effect on fall time?",
+        "answer": "Use the same total mass, canopy material and drop height. Vary canopy area, time the descent and repeat each condition. Compare the mean times."
+      },
+      "recall": {
+        "question": "A parachute is falling steadily. Is air resistance bigger than weight?",
+        "answer": "They have equal magnitudes at steady speed in a straight line. Air resistance acts upwards and weight acts downwards."
+      }
+    }
   },
   "11.6": {
     "goal": "Identify the two objects in an action–reaction pair.",
@@ -291,7 +450,35 @@
         ]
       ]
     },
-    "coach": "Reverse the giver and receiver before writing the opposite direction."
+    "coach": "Reverse the giver and receiver before writing the opposite direction.",
+    "notes": {
+      "explain": [
+        "Forces arise in pairs when two objects interact. If A exerts a force on B, B simultaneously exerts an equal force in the opposite direction on A. Each force acts on a different object.",
+        "Write both the giver and receiver of each force. For balanced forces you examine one object. For an interaction pair you swap the two objects and keep the same type of interaction."
+      ],
+      "table": [
+        [
+          "Force on first object",
+          "Partner force"
+        ],
+        [
+          "Hand pushes wall",
+          "Wall pushes hand"
+        ],
+        [
+          "Foot pushes ground backwards",
+          "Ground pushes foot forwards"
+        ]
+      ],
+      "example": {
+        "question": "A book rests on a table. What is the partner force to the table pushing upwards on the book?",
+        "answer": "The book pushes downwards on the table. The weight of the book also acts on the book, so it is not the partner to the table’s contact force."
+      },
+      "recall": {
+        "question": "Do the two forces of an interaction pair cancel on one object?",
+        "answer": "No. They act on different objects, so they are not added on one free-body diagram."
+      }
+    }
   },
   "11.7": {
     "goal": "Explain apparent weightlessness during an orbit.",
@@ -340,6 +527,38 @@
         ]
       ]
     },
-    "coach": "Think about what happens to the floor of the cabin as well as to the floating object."
+    "coach": "Think about what happens to the floor of the cabin as well as to the floating object.",
+    "notes": {
+      "explain": [
+        "Gravity can change the direction of a moving object. In a near-circular orbit, a spacecraft moves forwards as gravity continually bends its path towards Earth.",
+        "An astronaut, a loose object and their spacecraft are all falling around Earth together. A loose object can appear to float relative to the cabin even while Earth’s gravity acts on it."
+      ],
+      "table": [
+        [
+          "What you see",
+          "Physical explanation"
+        ],
+        [
+          "Satellite curves around Earth",
+          "Gravity changes its direction"
+        ],
+        [
+          "Pen stays beside an astronaut",
+          "Both are in orbital free fall"
+        ],
+        [
+          "Object still has mass",
+          "It still resists a change of motion"
+        ]
+      ],
+      "example": {
+        "question": "A pupil says a pen floats inside a spacecraft because Earth’s gravity ends above the atmosphere. Correct the explanation.",
+        "answer": "Earth’s gravity still acts at the spacecraft and is responsible for the curved orbit. The pen and the astronaut fall together, so the pen appears to float nearby."
+      },
+      "recall": {
+        "question": "Why does an orbiting satellite need a force even if its speed stays about the same?",
+        "answer": "Its direction changes continuously. A change in direction is a change in velocity."
+      }
+    }
   }
 }

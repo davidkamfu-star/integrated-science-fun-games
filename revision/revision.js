@@ -1,3 +1,4 @@
+import {notePage} from './notes.js';
 import {unitIcon} from '../assets/unit-icons.js';
 import {units} from '../assets/fieldbook-data.js';
 import {graph} from './figures.js';
@@ -8,7 +9,7 @@ const root=document.querySelector('#revision');
 const topics=new Map(units.flatMap(u=>u.missions.map(m=>[m.id,m])));
 const banks=new Map();
 const modes=['learn','guide','exam','retest'];
-const names={learn:'Learn',guide:'Guided practice',exam:'Exam question',retest:'Retest'};
+const names={learn:'Notes',guide:'Guided practice',exam:'Exam question',retest:'Retest'};
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url=(id,mode='learn')=>'#'+id+'/'+mode;
 const button=(href,text,primary=false)=>'<a class="btn '+(primary?'primary':'')+'" href="'+href+'">'+esc(text)+'</a>';
@@ -17,7 +18,7 @@ let active=null;
 
 async function bank(n){
   if(!banks.has(n)){
-    const request=fetch('./units/'+n+'.json').then(r=>{
+    const request=fetch('./units/'+n+'.json?v=notes1').then(r=>{
       if(!r.ok)throw Error('Missing unit');return r.json();
     }).catch(err=>{banks.delete(n);throw err;});
     banks.set(n,request);
@@ -32,8 +33,8 @@ function heading(m,mode){
   return '<a class="back" href="#topics">‹ All revision topics</a><section class="hero"><p class="kicker">Unit '+m.id.split('.')[0]+' · Section '+m.id+'</p><h1>'+esc(m.section)+'</h1><p class="lead">'+esc(active.lesson.goal)+'</p></section><div class="steps" aria-label="Section activities">'+modes.map(key=>'<a href="'+url(m.id,key)+'" '+(key===mode?'aria-current="page"':'')+'>'+names[key]+'</a>').join('')+'</div>';
 }
 function directory(){
-  const blocks=units.map(u=>'<details class="unit directory-unit tone-'+((u.id-1)%4)+'"><summary>'+unitIcon(u.id)+'<span><small>Unit '+u.id+' · '+u.missions.length+' topics</small><strong>'+esc(u.title)+'</strong></span><b class="disclose" aria-hidden="true">+</b></summary>'+u.missions.map(m=>'<div class="topic" data-name="'+esc((m.id+' '+m.section+' '+u.title).toLowerCase())+'"><b>'+m.id+' · '+esc(m.section)+'</b><div class="row">'+button(url(m.id),'Revise')+button(url(m.id,'exam'),'Exam question')+'</div></div>').join('')+'</details>').join('');
-  place('<section class="directory-intro"><div><p class="overline">Exam revision</p><h1>Topic library</h1><p>Choose a topic for guided practice or go straight to its exam question.</p></div><a class="sample-link" href="'+url('2.1','guide')+'"><img src="../assets/melting-studio.webp" width="96" height="76" alt=""><span><small>Sample lesson · 2.1</small><b>The melting plateau →</b></span></a></section><div class="search-strip"><label for="search">Find a topic</label><input id="search" type="search" placeholder="Search by name or section number"><span>'+units.length+' units · '+topics.size+' topics</span></div><p id="empty" hidden>No matching topic.</p><div class="directory-grid">'+blocks+'</div>','Topic library');
+  const blocks=units.map(u=>'<details class="unit directory-unit tone-'+((u.id-1)%4)+'"><summary>'+unitIcon(u.id)+'<span><small>Unit '+u.id+' · '+u.missions.length+' topics</small><strong>'+esc(u.title)+'</strong></span><b class="disclose" aria-hidden="true">+</b></summary>'+u.missions.map(m=>'<div class="topic" data-name="'+esc((m.id+' '+m.section+' '+m.title+' '+m.prompt+' '+u.title).toLowerCase())+'"><b>'+m.id+' · '+esc(m.section)+'</b><div class="row">'+button(url(m.id),'Read notes',true)+button(url(m.id,'exam'),'Exam question')+'</div></div>').join('')+'</details>').join('');
+  place('<section class="directory-intro"><div><p class="overline">Integrated Science</p><h1>Revision notes</h1><p>Choose a topic to learn the ideas, study a worked example and check what you can recall.</p></div><a class="sample-link" href="'+url('2.1','learn')+'"><img src="../assets/melting-studio.webp" width="96" height="76" alt=""><span><small>Sample notes · 2.1</small><b>The melting plateau →</b></span></a></section><div class="search-strip"><label for="search">Find a topic</label><input id="search" type="search" placeholder="Search by name or section number"><span>'+units.length+' units · '+topics.size+' topics</span></div><p id="empty" hidden>No matching topic.</p><div class="directory-grid">'+blocks+'</div>','Revision notes');
   document.querySelector('#search').oninput=e=>{
     const term=e.target.value.toLowerCase().trim();let total=0;
     for(const group of root.querySelectorAll('.unit')){
@@ -58,8 +59,11 @@ function terms(lesson){
   return '<details class="term"><summary>Key words · 繁中提示</summary><p lang="zh-HK">'+esc(lesson.terms)+'</p></details>';
 }
 function learn(m,l){
-  let lab=m.id==='2.1'?button('../lab/melting/replay/','Play the melting time challenge') + button('../lab/melting/','Run the full lab'):m.id==='11.1'?button('../lab/motion/','Play the trolley time challenge'):'';
-  return '<section class="card"><h2>Quick check</h2><p><strong>'+esc(m.title)+'</strong></p><p>'+esc(m.prompt)+'</p>'+button('../#mission-'+m.id,'Open the evidence and try the mission')+'</section><section class="card"><h2>What to remember</h2><p>'+esc(l.concept)+'</p>'+terms(l)+'<div class="actions">'+button(url(m.id,'guide'),'Try guided practice',true)+lab+'</div></section><p class="meta">Textbook §'+m.id+' · Printed pp. '+m.printed+' · Unit PDF pp. '+m.pdf+'</p>';
+  const links=[button(url(m.id,'guide'),'Try guided practice',true),button(url(m.id,'exam'),'Try an exam question')];
+  if(m.id==='2.1')links.push(button('../lab/melting/replay/','Play the melting time challenge'),button('../lab/melting/','Run the full lab'));
+  if(m.id==='11.1')links.push(button('../lab/motion/','Play the trolley time challenge'));
+  links.push(button('../#mission-'+m.id,'Try the topic mission'));
+  return notePage(m,l,terms(l),links.join(''));
 }
 function labPair(){
   try{
@@ -178,6 +182,14 @@ root.addEventListener('input',e=>{
 root.addEventListener('click',e=>{
   const btn=e.target.closest('button');if(!btn)return;
   const action=btn.dataset.action;if(action==='retry'){route();return;}
+  if(action==='cover-notes' && active?.mode==='learn'){
+    const material=root.querySelector('#note-material');
+    material.hidden=!material.hidden;
+    btn.setAttribute('aria-expanded',String(!material.hidden));
+    btn.textContent=material.hidden?'Show notes':'Hide notes';
+    if(!material.hidden)material.scrollIntoView({block:'start'});
+    return;
+  }
   if(!active?.record)return;
   const {m,mode,record:r}=active;
   if(btn.hasAttribute('data-reveal')){

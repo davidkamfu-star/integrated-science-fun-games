@@ -36,20 +36,20 @@ function home() {
     (completed(u.missions)?'<small>'+completed(u.missions)+' missions complete</small>':'')+'</span><span class="tile-arrow" aria-hidden="true">→</span></a>').join('');
   return `<section class="front">
     <div class="intro"><p class="overline">Junior secondary · Integrated Science</p>
-      <h1>Science<br><em>revision.</em></h1><p class="intro-text">Learn the concept, practise with a guide, then write an exam answer on your own.</p>
-      <div class="front-links"><a class="cta" href="./revision/">Browse topics <span aria-hidden="true">→</span></a><a href="./arcade/">Play a chapter game</a></div>
+      <h1>Science<br><em>revision.</em></h1><p class="intro-text">Read the notes, try a worked example, then check what you can answer on your own.</p>
+      <div class="front-links"><a class="cta" href="./revision/">Find revision notes <span aria-hidden="true">→</span></a><a href="./arcade/">Play a chapter game</a></div>
     </div>
-    <a class="feature" href="./lab/melting/replay/"><img src="./assets/melting-studio.webp" alt="Ice melting in a beaker with a thermometer" width="1150" height="767">
-      <div class="feature-caption"><div><small>Interactive lab · Water 2.1</small><strong>Catch the melting plateau</strong></div><span aria-hidden="true">→</span></div>
+    <a class="feature" href="./revision/#2.1/learn"><img src="./assets/melting-studio.webp" alt="Ice melting in a beaker with a thermometer" width="1150" height="767">
+      <div class="feature-caption"><div><small>Featured notes · Water 2.1</small><strong>Why does melting ice stay at 0 °C?</strong></div><span aria-hidden="true">→</span></div>
     </a>
-  </section>`+examPicker()+
-    '<section class="atlas"><div class="section-heading"><h2>Explore by unit</h2><span>'+units.length+' units · '+missions.length+' topics</span></div><div class="atlas-grid">'+cards+'</div></section>'+
-    '<footer class="hub-footer">'+link('./revision/#progress','My revision')+link('water.html','Water games')+link('#teacher','Textbook mission map')+'</footer>';
+  </section>`+
+    '<section class="atlas"><div class="section-heading"><h2>Revision notes by unit</h2><span>'+units.length+' units · '+missions.length+' topics</span></div><div class="atlas-grid">'+cards+'</div></section>'+
+    examPicker()+'<footer class="hub-footer">'+link('./revision/#progress','My revision')+link('water.html','Water games')+link('#teacher','Textbook mission map')+'</footer>';
 }
 function unitView(u) {
   const next=u.missions.find(m=>!saved[m.id]) || u.missions[0];
-  const rows=u.missions.map(m=>'<article class="unit-topic"><div><small>Section '+m.id+'</small><h2>'+esc(m.section)+'</h2><p>'+esc(m.title)+' · '+kindNames[m.kind]+(saved[m.id]?' · Mission completed':'')+'</p></div><div class="unit-actions">'+link('./revision/#'+m.id+'/learn','Revise','btn')+link('./revision/#'+m.id+'/exam','Exam question','quiet')+missionLink(m,'Play mission','quiet')+'</div></article>').join('');
-  return '<div class="course">'+link('#home','← All units','back')+'<section class="unit-cover tone-'+((u.id-1)%4)+'">'+unitIcon(u.id)+'<div><small>Unit '+u.id+'</small><h1>'+esc(u.title)+'</h1><p>'+completed(u.missions)+' of '+u.missions.length+' missions completed</p></div></section><div class="actions">'+link('./arcade/?unit='+u.id,'Play chapter game','btn')+missionLink(next,'Open next mission','quiet')+(u.id===2?link('water.html','Water games','quiet'):'')+'</div><div class="unit-rows">'+rows+'</div></div>';
+  const rows=u.missions.map(m=>'<article class="unit-topic"><div><small>Section '+m.id+'</small><h2>'+esc(m.section)+'</h2><p>'+esc(m.title)+' · '+kindNames[m.kind]+(saved[m.id]?' · Mission completed':'')+'</p></div><div class="unit-actions">'+link('./revision/#'+m.id+'/learn','Read notes','btn')+link('./revision/#'+m.id+'/exam','Exam question','quiet')+missionLink(m,'Play mission','quiet')+'</div></article>').join('');
+  return '<div class="course">'+link('#home','← All units','back')+'<section class="unit-cover tone-'+((u.id-1)%4)+'">'+unitIcon(u.id)+'<div><small>Unit '+u.id+'</small><h1>'+esc(u.title)+'</h1><p>'+u.missions.length+' topics · Revision notes and practice</p></div></section><div class="actions">'+link('./revision/#'+u.missions[0].id+'/learn','Read the first topic','btn')+link('./arcade/?unit='+u.id,'Play chapter game','quiet')+missionLink(next,'Open next mission','quiet')+(u.id===2?link('water.html','Water games','quiet'):'')+'</div><div class="unit-rows">'+rows+'</div></div>';
 }
 function teacherMap() {
   return '<section class="teacher">'+link('#home','← All units','back')+'<h1>Textbook mission map</h1><p>One mission per numbered section across 11 units. Each row identifies the skill practised and the pages supporting it. The activities use original scenarios and illustrative data.</p><div class="links">'+link('./revision/#teacher','Exam marking guide','btn')+link('./textbook-map.csv','Download lesson map (CSV)','quiet')+link('water.html','Original Water games')+'</div><p class="meta">Water already had five quiz questions per section. The new missions add graph reading, model interpretation, calculations and decisions. The other ten units are new to the hub.</p>'+

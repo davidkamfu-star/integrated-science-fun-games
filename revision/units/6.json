@@ -47,7 +47,35 @@
       ]
     },
     "source": "2024/25 A11, A20; 2025/26 A9",
-    "coach": "The speck you see and the invisible particles hitting it are different objects."
+    "coach": "The speck you see and the invisible particles hitting it are different objects.",
+    "notes": {
+      "explain": [
+        "Matter consists of tiny particles with spaces between them. Particles move continuously. In a gas or liquid their random movement can spread a substance from a region of higher concentration into the surroundings.",
+        "Distinguish diffusion from evidence of collisions. Diffusion describes the overall spreading of a substance. Brownian motion is the irregular motion of visible specks caused by uneven collisions with much smaller particles."
+      ],
+      "table": [
+        [
+          "What you observe",
+          "Particle explanation"
+        ],
+        [
+          "A coloured region slowly spreads in still water",
+          "Random motion spreads the dye"
+        ],
+        [
+          "A suspended speck jitters irregularly",
+          "Uneven collisions change its direction"
+        ]
+      ],
+      "example": {
+        "question": "A drop of dye slowly colours a glass of still water. Why does the colour spread without stirring?",
+        "answer": "Particles of dye and water move randomly. Over time the dye becomes more evenly distributed through the water."
+      },
+      "recall": {
+        "question": "In a Brownian-motion observation, are the visible specks individual air molecules?",
+        "answer": "No. They are larger particles whose irregular motion gives indirect evidence of collisions with air molecules."
+      }
+    }
   },
   "6.2": {
     "goal": "Link particle spacing and movement to properties.",
@@ -97,7 +125,43 @@
       ]
     },
     "source": "2024/25 C2(a–c); 2025/26 A11, D1(a)(ii)",
-    "coach": "Use spacing for compression or volume. Use freedom of movement for shape."
+    "coach": "Use spacing for compression or volume. Use freedom of movement for shape.",
+    "notes": {
+      "explain": [
+        "In solids, particles are close and vibrate about fixed positions. In liquids, particles remain close but can move past one another. In gases, particles are widely spaced and move freely between collisions.",
+        "Use spacing to explain compressibility, and arrangement and motion to explain shape. A liquid takes the shape of its container while retaining a nearly fixed volume."
+      ],
+      "table": [
+        [
+          "State",
+          "Shape",
+          "Volume"
+        ],
+        [
+          "Solid",
+          "Usually fixed",
+          "Nearly fixed"
+        ],
+        [
+          "Liquid",
+          "Matches the occupied part of its container",
+          "Nearly fixed"
+        ],
+        [
+          "Gas",
+          "Fills container",
+          "Matches container"
+        ]
+      ],
+      "example": {
+        "question": "Why can air in a sealed syringe be compressed much more than water?",
+        "answer": "Gas particles have much larger spaces between them. Pushing the plunger reduces those spaces. Liquid particles already have little space between them."
+      },
+      "recall": {
+        "question": "When a liquid changes shape, do its individual particles change shape?",
+        "answer": "No. The particles move past one another and change their arrangement."
+      }
+    }
   },
   "6.3": {
     "goal": "Decide whether to calculate mass or explain volume using particles.",
@@ -147,7 +211,39 @@
       ]
     },
     "source": "2024/25 B(d), C2(d); 2025/26 B(e), D1(a)(i, iii), D1(b)",
-    "coach": "Circle mass or volume first. Check whether your explanation accounts for all the particles."
+    "coach": "Circle mass or volume first. Check whether your explanation accounts for all the particles.",
+    "notes": {
+      "explain": [
+        "During dissolving, solute particles separate and spread among solvent particles. The dissolved substance is still present even when its crystals are no longer visible.",
+        "If nothing enters or leaves, total mass is conserved. Add masses to predict the final mass. The final volume depends on particle arrangement and may differ from the sum of the starting volumes."
+      ],
+      "table": [
+        [
+          "Closed sample",
+          "Mass"
+        ],
+        [
+          "Water",
+          "75 g"
+        ],
+        [
+          "Solute added",
+          "6 g"
+        ],
+        [
+          "Final solution",
+          "81 g"
+        ]
+      ],
+      "example": {
+        "question": "A closed flask with water and sugar weighs 140 g before shaking. What should it weigh after all the sugar dissolves?",
+        "answer": "140 g including the flask. The sugar particles have dispersed, and no material has entered or left."
+      },
+      "recall": {
+        "question": "How can you explain a smaller-than-expected final volume without losing mass?",
+        "answer": "Particles can arrange more closely when mixed. The amount of matter remains the same."
+      }
+    }
   },
   "6.4": {
     "goal": "Explain expansion without changing the size of a particle.",
@@ -197,7 +293,38 @@
       ]
     },
     "source": "2024/25 B(e–f), D2(a)(iii); 2025/26 B(f), D2(b)(ii)",
-    "coach": "Keep the particle size fixed in both drawings; change the gaps."
+    "coach": "Keep the particle size fixed in both drawings; change the gaps.",
+    "notes": {
+      "explain": [
+        "Most materials expand when heated and contract when cooled. Heating increases particle motion and usually increases the average distance between neighbouring particles.",
+        "Use the particle model at the correct scale: it is the whole object that expands. In applications, allow space for a material to expand or use different expansion rates to produce movement."
+      ],
+      "table": [
+        [
+          "Change",
+          "Particle model",
+          "Observable result"
+        ],
+        [
+          "Heat a metal strip",
+          "Average separation increases",
+          "Strip length increases"
+        ],
+        [
+          "Cool the strip",
+          "Average separation decreases",
+          "Strip length decreases"
+        ]
+      ],
+      "example": {
+        "question": "Why are expansion gaps left between sections of a bridge?",
+        "answer": "In hot weather the sections expand. A gap allows movement and reduces the risk of the sections pressing hard against one another."
+      },
+      "recall": {
+        "question": "A pupil draws larger particles in a heated metal rod. What should change in the drawing?",
+        "answer": "Keep particle size the same and slightly increase the average spacing."
+      }
+    }
   },
   "6.5": {
     "goal": "Explain pressure changes using collisions with a wall.",
@@ -247,7 +374,38 @@
       ]
     },
     "source": "2024/25 A17–19, D1; 2025/26 A8, E1(b) (optional)",
-    "coach": "State what hits what and how often. “They move around” alone does not explain pressure."
+    "coach": "State what hits what and how often. “They move around” alone does not explain pressure.",
+    "notes": {
+      "explain": [
+        "Moving gas particles collide with the walls of a container and exert forces. Pressure is the force per unit area on the wall. Frequent or stronger collisions can give a higher pressure.",
+        "Change one condition at a time. Compressing a fixed amount at constant temperature gives more frequent wall collisions. Heating a fixed amount at constant volume makes particles move faster on average."
+      ],
+      "table": [
+        [
+          "Conditions",
+          "Change",
+          "Expected pressure"
+        ],
+        [
+          "Fixed amount and temperature",
+          "Smaller volume",
+          "Higher"
+        ],
+        [
+          "Fixed volume and temperature",
+          "Fewer particles",
+          "Lower"
+        ]
+      ],
+      "example": {
+        "question": "Two identical sealed rigid containers hold the same gas at the same temperature. One contains twice as many particles. Which has higher pressure?",
+        "answer": "The one with more particles has more collisions with the walls per second and therefore higher pressure."
+      },
+      "recall": {
+        "question": "Gas is compressed slowly at constant temperature. Must its particles become larger?",
+        "answer": "No. The same particles occupy a smaller space and collide with the walls more frequently."
+      }
+    }
   },
   "6.6": {
     "goal": "Calculate density and locate an object in layered liquids.",
@@ -297,6 +455,38 @@
       ]
     },
     "source": "2024/25 A21–22, D2; 2025/26 A12, D2(a–b)",
-    "coach": "Subtract the two cylinder readings first. For position, compare the object's density with the liquid above and below."
+    "coach": "Subtract the two cylinder readings first. For position, compare the object's density with the liquid above and below.",
+    "notes": {
+      "explain": [
+        "Density is mass per unit volume: density = mass ÷ volume. For an irregular solid that sinks and does not dissolve, complete immersion gives a volume equal to the rise in water reading.",
+        "Use compatible units and show them in the answer. Compare an object’s average density with that of the liquid to predict floating or sinking. More mass alone does not establish greater density."
+      ],
+      "table": [
+        [
+          "Water reading",
+          "Value"
+        ],
+        [
+          "Initial volume",
+          "40 cm³"
+        ],
+        [
+          "With fully submerged stone",
+          "52 cm³"
+        ],
+        [
+          "Stone volume",
+          "12 cm³"
+        ]
+      ],
+      "example": {
+        "question": "A 30 g stone raises a cylinder reading from 40 to 52 cm³. Find its density.",
+        "answer": "First find the stone’s volume: 52 − 40 = 12 cm³. Then divide mass by this volume: 30 ÷ 12 = 2.5 g/cm³."
+      },
+      "recall": {
+        "question": "Two blocks have equal volume. Which is denser?",
+        "answer": "The block with the greater mass, because its mass per unit volume is larger."
+      }
+    }
   }
 }

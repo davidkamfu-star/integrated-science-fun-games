@@ -46,7 +46,43 @@
         ]
       ]
     },
-    "coach": "Use three nouns or phrases: change in the surroundings, detector, and action taken."
+    "coach": "Use three nouns or phrases: change in the surroundings, detector, and action taken.",
+    "notes": {
+      "explain": [
+        "A stimulus is a detectable change, such as light or sound. Receptors in sense organs detect stimuli and produce signals. The body can then respond using an effector such as a muscle.",
+        "Keep the stages distinct in answers. Name the stimulus, the sense organ or receptor, and the observable response. Use a verb for the response."
+      ],
+      "table": [
+        [
+          "Stimulus",
+          "Sense organ",
+          "Possible response"
+        ],
+        [
+          "Bright light",
+          "Eye",
+          "Pupil constricts"
+        ],
+        [
+          "Sound of a bell",
+          "Ear",
+          "Head turns"
+        ],
+        [
+          "Odour",
+          "Nose",
+          "Person turns towards source"
+        ]
+      ],
+      "example": {
+        "question": "A goalie sees a ball approach and raises a hand. Identify the detected stimulus and the response.",
+        "answer": "Light reflected from the approaching ball reaches the eyes. Raising the hand is the response carried out by muscles."
+      },
+      "recall": {
+        "question": "In “a pupil hears a buzzer and presses a button”, which part is the response?",
+        "answer": "Pressing the button. The buzzer sound is the stimulus."
+      }
+    }
   },
   "10.2": {
     "goal": "Trace light to the retina and a nerve signal to the brain.",
@@ -95,7 +131,43 @@
         ]
       ]
     },
-    "coach": "End the light path at the retina. Start a new path for the nerve signal."
+    "coach": "End the light path at the retina. Start a new path for the nerve signal.",
+    "notes": {
+      "explain": [
+        "Light from an object enters the eye through the cornea and pupil. The lens helps focus light on the retina. Receptors in the retina produce nerve signals when stimulated.",
+        "The optic nerve carries signals from the retina to the brain, where visual information is interpreted. The iris adjusts pupil size to control how much light enters."
+      ],
+      "table": [
+        [
+          "Part",
+          "Function"
+        ],
+        [
+          "Iris",
+          "Controls pupil size"
+        ],
+        [
+          "Lens",
+          "Helps focus light"
+        ],
+        [
+          "Retina",
+          "Detects light"
+        ],
+        [
+          "Optic nerve",
+          "Carries nerve signals"
+        ]
+      ],
+      "example": {
+        "question": "Trace the path from light reflected by a book to your awareness of the text.",
+        "answer": "Light enters the eye and is focused on the retina. Receptors respond. Signals travel along the optic nerve to the brain, which interprets them."
+      },
+      "recall": {
+        "question": "What travels along the optic nerve: light or nerve signals?",
+        "answer": "Nerve signals. Light reaches the retina inside the eye."
+      }
+    }
   },
   "10.3": {
     "goal": "Separate pitch from loudness when comparing waves.",
@@ -144,7 +216,35 @@
         ]
       ]
     },
-    "coach": "Compare frequency for pitch and amplitude for loudness."
+    "coach": "Compare frequency for pitch and amplitude for loudness.",
+    "notes": {
+      "explain": [
+        "A vibrating object produces sound. Vibrations travel through a material to the ear. The eardrum vibrates, the middle-ear bones transmit the vibrations, and the inner ear produces nerve signals.",
+        "Frequency is the number of vibrations each second, measured in hertz (Hz). Higher frequency gives higher pitch. Greater amplitude usually gives a louder sound under comparable conditions."
+      ],
+      "table": [
+        [
+          "Change to a sound wave",
+          "What a listener notices"
+        ],
+        [
+          "More cycles in the same time",
+          "Higher pitch"
+        ],
+        [
+          "Larger amplitude at same frequency",
+          "Louder sound"
+        ]
+      ],
+      "example": {
+        "question": "Tone A makes 300 vibrations each second and tone B makes 600. Their amplitudes are equal. Compare the pitch.",
+        "answer": "B has twice the frequency, so it has a higher pitch. The frequency comparison alone gives no reason to say B is louder."
+      },
+      "recall": {
+        "question": "Two wave diagrams use the same scales. Which feature would you compare to decide which sound is louder?",
+        "answer": "The amplitude, measured from the centre line to a peak."
+      }
+    }
   },
   "10.4": {
     "goal": "Explain how smell and taste contribute to flavour.",
@@ -193,7 +293,39 @@
         ]
       ]
     },
-    "coach": "Distinguish an aroma from a basic taste such as sweetness or saltiness."
+    "coach": "Distinguish an aroma from a basic taste such as sweetness or saltiness.",
+    "notes": {
+      "explain": [
+        "Chemicals dissolved in saliva can stimulate taste receptors on the tongue. Airborne substances reaching smell receptors in the nose provide information about odours.",
+        "Flavour combines taste and smell, among other sensations. A person may recognise sweetness yet have difficulty identifying a fruit when less odour reaches the nose."
+      ],
+      "table": [
+        [
+          "Observation",
+          "Sense involved"
+        ],
+        [
+          "Recognising sweetness",
+          "Taste"
+        ],
+        [
+          "Recognising an aroma",
+          "Smell"
+        ],
+        [
+          "Recognising a fruit flavour",
+          "Taste and smell together"
+        ]
+      ],
+      "example": {
+        "question": "A pupil recognises that two sweets are equally sweet but distinguishes their fruit flavours by smell. Explain.",
+        "answer": "Taste receptors give information about sweetness. Different odours stimulate smell receptors differently and help distinguish the flavours."
+      },
+      "recall": {
+        "question": "Does losing the aroma necessarily remove the sensation of sweetness?",
+        "answer": "No. Dissolved substances can still stimulate taste receptors on the tongue."
+      }
+    }
   },
   "10.5": {
     "goal": "Use two-point thresholds to compare sensitivity.",
@@ -242,7 +374,35 @@
         ]
       ]
     },
-    "coach": "A smaller threshold means two closer points can be distinguished."
+    "coach": "A smaller threshold means two closer points can be distinguished.",
+    "notes": {
+      "explain": [
+        "Skin receptors respond to stimuli such as touch, pressure and temperature changes. Different parts of the body vary in sensitivity. Hearing and sight are only two of the body’s sensory systems.",
+        "A two-point threshold is the smallest separation felt as two distinct touches. A smaller threshold means finer discrimination. Compare results made under similar conditions."
+      ],
+      "table": [
+        [
+          "Site",
+          "Smallest separation detected as two touches"
+        ],
+        [
+          "P",
+          "4 mm"
+        ],
+        [
+          "Q",
+          "15 mm"
+        ]
+      ],
+      "example": {
+        "question": "Which site can distinguish finer detail and how do the data show it?",
+        "answer": "P can detect two points only 4 mm apart. Q needs 15 mm, so P has the smaller threshold and finer discrimination."
+      },
+      "recall": {
+        "question": "Why should the same method and pressure be used when comparing two sites?",
+        "answer": "Otherwise a difference in stimulation could affect the result as well as the site being tested."
+      }
+    }
   },
   "10.6": {
     "goal": "Compare reactions using ruler-drop results and repeats.",
@@ -291,6 +451,38 @@
         ]
       ]
     },
-    "coach": "A shorter drop means less time only when release conditions match. Repeats reveal variation."
+    "coach": "A shorter drop means less time only when release conditions match. Repeats reveal variation.",
+    "notes": {
+      "explain": [
+        "The nervous system receives sensory information, processes it and coordinates responses. In a voluntary response, sensory signals reach the brain and motor signals are sent to muscles.",
+        "Reaction time includes several stages between the stimulus and the action. In a ruler-drop test from the same starting position, a larger distance fallen before the catch indicates a longer reaction time."
+      ],
+      "table": [
+        [
+          "Stage in catching a ruler",
+          "Example"
+        ],
+        [
+          "Detect",
+          "Eyes see ruler start to fall"
+        ],
+        [
+          "Process",
+          "Brain coordinates the response"
+        ],
+        [
+          "Respond",
+          "Finger muscles close"
+        ]
+      ],
+      "example": {
+        "question": "One pupil catches a ruler after 9, 11 and 10 cm. Why use several trials?",
+        "answer": "The catches vary from trial to trial. Repeats allow a representative mean: (9 + 11 + 10) ÷ 3 = 10 cm. This is mean distance, not time."
+      },
+      "recall": {
+        "question": "One ruler falls 7 cm and another 17 cm before being caught from the same start. Which catch was faster?",
+        "answer": "The 7 cm catch because the ruler fell for less time."
+      }
+    }
   }
 }
