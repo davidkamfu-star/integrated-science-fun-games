@@ -17,7 +17,7 @@ body {margin:0;background:#faf9f4;color:var(--ink)}
 .wordmark {display:flex;align-items:center;gap:10px;font:780 1.35rem/1 "DM Sans",system-ui,sans-serif;letter-spacing:-.055em}
 .brandmark {background:#243fa0;color:#ffe085;display:grid;place-items:center;width:34px;height:34px;font:28px/1 system-ui;border-radius:9px}
 body>main {padding-top:clamp(24px,3.7vw,50px);padding-bottom:50px}
-.front {display:grid;grid-template-columns:.92fr 1.08fr;align-items:stretch;gap:clamp(24px,4.6vw,72px);margin-bottom:32px}
+.front {display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:stretch;gap:clamp(24px,4.6vw,72px);margin-bottom:32px}
 .intro {align-self:center;padding:12px 0}
 .overline,.feature-caption small,.tile-copy small,.unit-cover small,.unit-topic small,.directory-unit summary small,.sample-link small {
   display:block;font:700 .75rem/1.4 "DM Sans",system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase
@@ -30,7 +30,7 @@ body>main {padding-top:clamp(24px,3.7vw,50px);padding-bottom:50px}
 .front-links a {font-weight:700;color:#263d71;font-size:.96rem}
 .front-links .cta,.quick-exam .primary,.primary,.btn.primary,.unit-actions .btn {background:#2446a5;color:white;border-color:#2446a5}
 .front-links .cta {display:inline-flex;align-items:center;gap:23px;padding:13px 21px;text-decoration:none;border-radius:10px}
-.feature {display:block;position:relative;overflow:hidden;border-radius:22px;background:#b8cafc;min-height:300px;aspect-ratio:1.55;color:#172643;text-decoration:none}
+.feature {width:100%;min-width:0;display:block;position:relative;overflow:hidden;border-radius:22px;background:#b8cafc;min-height:300px;aspect-ratio:1.55;color:#172643;text-decoration:none}
 .feature>img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
 .feature:hover>img {transform:scale(1.025)}
 .feature-caption {position:absolute;bottom:17px;left:17px;right:17px;padding:14px 17px;display:flex;align-items:center;justify-content:space-between;gap:15px;background:#fff9e9;border-radius:12px}

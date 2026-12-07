@@ -33,14 +33,14 @@ function examPicker() {
 function home() {
   const cards=units.map(u=>'<a class="atlas-tile tone-'+((u.id-1)%4)+'" href="#unit-'+u.id+'">'+unitIcon(u.id)+
     '<span class="tile-copy"><small>Unit '+u.id+' · '+u.missions.length+' topics</small><strong>'+esc(u.title)+'</strong>'+
-    (completed(u.missions)?'<small>'+completed(u.missions)+' missions complete</small>':'')+'</span><span class="tile-arrow" aria-hidden="true">↗</span></a>').join('');
+    (completed(u.missions)?'<small>'+completed(u.missions)+' missions complete</small>':'')+'</span><span class="tile-arrow" aria-hidden="true">→</span></a>').join('');
   return `<section class="front">
     <div class="intro"><p class="overline">Junior secondary · Integrated Science</p>
       <h1>Science<br><em>revision.</em></h1><p class="intro-text">Learn the concept, practise with a guide, then write an exam answer on your own.</p>
       <div class="front-links"><a class="cta" href="./revision/">Browse topics <span aria-hidden="true">→</span></a><a href="./arcade/">Play a chapter game</a></div>
     </div>
     <a class="feature" href="./revision/#2.1/guide"><img src="./assets/melting-studio.webp" alt="Ice melting in a beaker with a thermometer" width="1150" height="767">
-      <div class="feature-caption"><div><small>Featured lesson · Water 2.1</small><strong>The melting plateau</strong></div><span aria-hidden="true">↗</span></div>
+      <div class="feature-caption"><div><small>Featured lesson · Water 2.1</small><strong>The melting plateau</strong></div><span aria-hidden="true">→</span></div>
     </a>
   </section>`+examPicker()+
     '<section class="atlas"><div class="section-heading"><h2>Explore by unit</h2><span>'+units.length+' units · '+missions.length+' topics</span></div><div class="atlas-grid">'+cards+'</div></section>'+
