@@ -1,3 +1,4 @@
+import {unitIcon} from '../assets/unit-icons.js';
 import {units} from '../assets/fieldbook-data.js';
 import {graph} from './figures.js';
 import {newAttempt,read,result,retestParts,save,score} from './records.js';
@@ -31,8 +32,8 @@ function heading(m,mode){
   return '<a class="back" href="#topics">‹ All revision topics</a><section class="hero"><p class="kicker">Unit '+m.id.split('.')[0]+' · Section '+m.id+'</p><h1>'+esc(m.section)+'</h1><p class="lead">'+esc(active.lesson.goal)+'</p></section><div class="steps" aria-label="Section activities">'+modes.map(key=>'<a href="'+url(m.id,key)+'" '+(key===mode?'aria-current="page"':'')+'>'+names[key]+'</a>').join('')+'</div>';
 }
 function directory(){
-  const blocks=units.map(u=>'<details class="unit"><summary>Unit '+u.id+' · '+esc(u.title)+'</summary>'+u.missions.map(m=>'<div class="topic" data-name="'+esc((m.id+' '+m.section+' '+u.title).toLowerCase())+'"><b>'+m.id+' · '+esc(m.section)+'</b><div class="row">'+button(url(m.id),'Revise')+button(url(m.id,'exam'),'Exam question')+'</div></div>').join('')+'</details>').join('');
-  place('<section class="hero"><p class="kicker">Integrated Science</p><h1>Exam revision</h1><p>Choose a section to practise writing an answer, or go straight to its exam question.</p><div class="actions">'+button(url('2.1'),'Start with melting',true)+button('#progress','My revision')+'</div></section><label for="search"><strong>Find a topic</strong></label><input id="search" type="search" placeholder="Section number or topic name"><p id="empty" hidden>No matching topic.</p>'+blocks,'Exam revision');
+  const blocks=units.map(u=>'<details class="unit directory-unit tone-'+((u.id-1)%4)+'"><summary>'+unitIcon(u.id)+'<span><small>Unit '+u.id+' · '+u.missions.length+' topics</small><strong>'+esc(u.title)+'</strong></span><b class="disclose" aria-hidden="true">+</b></summary>'+u.missions.map(m=>'<div class="topic" data-name="'+esc((m.id+' '+m.section+' '+u.title).toLowerCase())+'"><b>'+m.id+' · '+esc(m.section)+'</b><div class="row">'+button(url(m.id),'Revise')+button(url(m.id,'exam'),'Exam question')+'</div></div>').join('')+'</details>').join('');
+  place('<section class="directory-intro"><div><p class="overline">Exam revision</p><h1>Topic library</h1><p>Choose a topic for guided practice or go straight to its exam question.</p></div><a class="sample-link" href="'+url('2.1','guide')+'"><img src="../assets/melting-studio.webp" width="96" height="76" alt=""><span><small>Sample lesson · 2.1</small><b>The melting plateau ↗</b></span></a></section><div class="search-strip"><label for="search">Find a topic</label><input id="search" type="search" placeholder="Search by name or section number"><span>'+units.length+' units · '+topics.size+' topics</span></div><p id="empty" hidden>No matching topic.</p><div class="directory-grid">'+blocks+'</div>','Topic library');
   document.querySelector('#search').oninput=e=>{
     const term=e.target.value.toLowerCase().trim();let total=0;
     for(const group of root.querySelectorAll('.unit')){
@@ -90,10 +91,10 @@ function sectionTask(m,l,mode,rec){
   const q=l[mode], reviewing=rec.status==='mark', completed=rec.status==='done';
   const targeted=mode==='retest'&&rec.indices.length===1;
   const header=mode==='exam'?'Independent exam question':'Retest';
-  let out='<section class="card"><div class="spread"><h2>'+header+'</h2><small>Original practice · '+rec.indices.length+' mark'+(rec.indices.length===1?'':'s')+'</small></div>';
+  let out='<section class="exam-layout"><div class="exam-source"><div class="spread"><h2>'+header+'</h2><small>Original practice · '+rec.indices.length+' mark'+(rec.indices.length===1?'':'s')+'</small></div>';
   if(targeted)out+='<div class="source">Focus on your missed point: '+esc(l.skills[rec.indices[0]])+'.</div>';
   if(rec.attempt>1)out+='<p class="meta">Repeat attempt on this question.</p>';
-  out+='<p class="lead">'+esc(q.stem)+'</p>'+graph(m.id,mode);
+  out+='<p class="lead">'+esc(q.stem)+'</p>'+graph(m.id,mode)+'</div><div class="exam-writing"><h2>Your answer</h2>';
   for(const i of rec.indices){
     out+=input(i,q.parts[i][0],rec,rec.status==='draft'?'Write':'Your response',m.id==='1.4'&&i===0);
     if(reviewing||completed){
@@ -108,7 +109,7 @@ function sectionTask(m,l,mode,rec){
     const verdict=score(rec)+' / '+rec.indices.length+' self-marked';
     out+='<div class="feedback"><strong>'+verdict+'</strong>'+(score(rec)<rec.indices.length?'<p>'+esc(l.coach)+'</p>':'')+'</div><div class="actions">'+(mode==='exam'?'<button class="primary" data-action="new-retest">'+(score(rec)<rec.indices.length?'Retest the missed points':'Try the transfer retest')+'</button>':button('#progress','View my revision',true))+button(url(m.id,'learn'),'Review concept')+'<button data-action="repeat">Practise this question again</button></div>';
   }else out+='<button class="primary" data-action="submit">Submit and see marking points</button>';
-  return out+'<p class="alert" role="status"></p></section>';
+  return out+'<p class="alert" role="status"></p></div></section>';
 }
 function drawActivity(focus){
   const {m,lesson:l,mode,record:rec}=active;
@@ -142,6 +143,10 @@ async function teacher(token){
 async function route(){
   const token=++revision;active=null;
   const [id='topics',requested]=location.hash.slice(1).split('/');
+  const area=['progress','teacher'].includes(id)?id:'topics';
+  document.querySelectorAll('.site-nav [data-area]').forEach(a=>{
+    if(a.dataset.area===area)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+  });
   try{
     if(id==='teacher'){place('<p>Opening marking guide…</p>','Teacher');await teacher(token);}
     else if(id==='progress')report();

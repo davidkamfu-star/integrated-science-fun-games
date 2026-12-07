@@ -1,3 +1,4 @@
+import {unitIcon} from './unit-icons.js';
 import {units} from './fieldbook-data.js';
 
 const app = document.querySelector('#app');
@@ -23,16 +24,32 @@ const missionLink = (m,label,cls) => link('#mission-'+m.id,label,cls);
 const unitLink = (unit,label,cls) => link('#unit-'+unit.id,label,cls);
 const progressBar = (count,total) => '<div class="rail" aria-hidden="true"><i style="width:'+Math.round(100*count/total)+'%"></i></div>';
 const kindNames = {choice:'Evidence check',order:'Sequence',number:'Calculation',graph:'Graph reading'};
+function examPicker() {
+  const groups = units.map(u => '<optgroup label="Unit '+u.id+' · '+esc(u.title)+'">'+u.missions.map(m =>
+    '<option value="'+m.id+'" '+(m.id==='2.1'?'selected':'')+'>'+m.id+' · '+esc(m.section)+'</option>'
+  ).join('')+'</optgroup>').join('');
+  return '<form id="exam-picker" class="quick-exam"><label for="exam-topic">Start an exam question</label><select id="exam-topic" name="topic">'+groups+'</select><button class="primary" type="submit">Start question <span aria-hidden="true">→</span></button></form>';
+}
 function home() {
-  const picker = '<form id="exam-picker" class="exam-picker"><label for="exam-topic">Go straight to an exam question</label><div><select id="exam-topic" name="topic">'+units.map(u=>'<optgroup label="Unit '+u.id+' · '+esc(u.title)+'">'+u.missions.map(m=>'<option value="'+m.id+'" '+(m.id==='2.1'?'selected':'')+'>'+m.id+' · '+esc(m.section)+'</option>').join('')+'</optgroup>').join('')+'</select><button class="primary" type="submit">Start question</button></div></form>';
-  return '<section class="hero"><div class="hero-copy"><span class="kicker">Foundation science revision</span><h1>What will you practise today?</h1><p>Build an answer step by step, try an exam question on your own, then retest the marks you missed.</p><div class="actions">'+link('./revision/','Choose a revision topic','btn')+link('./revision/#2.1/guide','Try melting','quiet')+'</div>'+picker+'</div><div class="hero-art" role="img" aria-label="Young scientist exploring a water laboratory"><span>Water laboratory</span></div></section>'+
-    '<section><div class="hub-head"><h2>Choose a science unit</h2><span class="badge">11 units</span></div><div class="home-progress"><span class="meta count">'+completed(missions)+' of '+missions.length+' textbook missions completed on this device</span>'+progressBar(completed(missions),missions.length)+'</div><div class="unit-grid">'+
-    units.map(u=>'<a class="unit-card" href="#unit-'+u.id+'"><span class="kicker">Unit '+u.id+'</span><strong>'+esc(u.title)+'</strong><span class="meta">'+completed(u.missions)+' / '+u.missions.length+' completed</span>'+progressBar(completed(u.missions),u.missions.length)+'</a>').join('')+'</div></section>';
+  const cards=units.map(u=>'<a class="atlas-tile tone-'+((u.id-1)%4)+'" href="#unit-'+u.id+'">'+unitIcon(u.id)+
+    '<span class="tile-copy"><small>Unit '+u.id+' · '+u.missions.length+' topics</small><strong>'+esc(u.title)+'</strong>'+
+    (completed(u.missions)?'<small>'+completed(u.missions)+' missions complete</small>':'')+'</span><span class="tile-arrow" aria-hidden="true">↗</span></a>').join('');
+  return `<section class="front">
+    <div class="intro"><p class="overline">Junior secondary · Integrated Science</p>
+      <h1>Science<br><em>revision.</em></h1><p class="intro-text">Learn the concept, practise with a guide, then write an exam answer on your own.</p>
+      <div class="front-links"><a class="cta" href="./revision/">Browse topics <span aria-hidden="true">→</span></a><a href="./arcade/">Play a chapter game</a></div>
+    </div>
+    <a class="feature" href="./revision/#2.1/guide"><img src="./assets/melting-studio.webp" alt="Ice melting in a beaker with a thermometer" width="1150" height="767">
+      <div class="feature-caption"><div><small>Featured lesson · Water 2.1</small><strong>The melting plateau</strong></div><span aria-hidden="true">↗</span></div>
+    </a>
+  </section>`+examPicker()+
+    '<section class="atlas"><div class="section-heading"><h2>Explore by unit</h2><span>'+units.length+' units · '+missions.length+' topics</span></div><div class="atlas-grid">'+cards+'</div></section>'+
+    '<footer class="hub-footer">'+link('./revision/#progress','My revision')+link('water.html','Water games')+link('#teacher','Textbook mission map')+'</footer>';
 }
 function unitView(u) {
   const next=u.missions.find(m=>!saved[m.id]) || u.missions[0];
-  return '<div class="course">'+link('#home','← All units','back')+'<section class="panel"><span class="kicker">Unit '+u.id+'</span><h1>'+esc(u.title)+'</h1><p>'+completed(u.missions)+' of '+u.missions.length+' missions completed</p>'+progressBar(completed(u.missions),u.missions.length)+'<div class="actions">'+link('./revision/#'+u.missions[0].id+'/learn','Revise this unit','btn')+link('./arcade/?unit='+u.id,'Play chapter game','quiet')+missionLink(next,saved[next.id]?'Replay a mission':'Play next mission','quiet')+(u.id===2?link('water.html','Original 30 water challenges','quiet'):'')+'</div></section><div class="rows">'+u.missions.map(m=>
-    '<a class="row" href="#mission-'+m.id+'"><span class="secno">'+m.id+'</span><span><strong>'+esc(m.title)+'</strong><small>'+esc(m.section)+' · '+kindNames[m.kind]+'</small></span><span class="end tag">'+(saved[m.id]?'Done':'Play')+'</span></a>').join('')+'</div></div>';
+  const rows=u.missions.map(m=>'<article class="unit-topic"><div><small>Section '+m.id+'</small><h2>'+esc(m.section)+'</h2><p>'+esc(m.title)+' · '+kindNames[m.kind]+(saved[m.id]?' · Mission completed':'')+'</p></div><div class="unit-actions">'+link('./revision/#'+m.id+'/learn','Revise','btn')+link('./revision/#'+m.id+'/exam','Exam question','quiet')+missionLink(m,'Play mission','quiet')+'</div></article>').join('');
+  return '<div class="course">'+link('#home','← All units','back')+'<section class="unit-cover tone-'+((u.id-1)%4)+'">'+unitIcon(u.id)+'<div><small>Unit '+u.id+'</small><h1>'+esc(u.title)+'</h1><p>'+completed(u.missions)+' of '+u.missions.length+' missions completed</p></div></section><div class="actions">'+link('./arcade/?unit='+u.id,'Play chapter game','btn')+missionLink(next,'Open next mission','quiet')+(u.id===2?link('water.html','Water games','quiet'):'')+'</div><div class="unit-rows">'+rows+'</div></div>';
 }
 function teacherMap() {
   return '<section class="teacher">'+link('#home','← All units','back')+'<h1>Textbook mission map</h1><p>One mission per numbered section across 11 units. Each row identifies the skill practised and the pages supporting it. The activities use original scenarios and illustrative data.</p><div class="links">'+link('./revision/#teacher','Exam marking guide','btn')+link('./textbook-map.csv','Download lesson map (CSV)','quiet')+link('water.html','Original Water games')+'</div><p class="meta">Water already had five quiz questions per section. The new missions add graph reading, model interpretation, calculations and decisions. The other ten units are new to the hub.</p>'+
@@ -130,7 +147,7 @@ function render() {
   const mission=missions.find(m=>hash==='mission-'+m.id), unit=units.find(u=>hash==='unit-'+u.id);
   if(mission) {start(mission);displayRound();}
   else app.innerHTML=unit?unitView(unit):hash==='teacher'?teacherMap():home();
-  document.title=(mission?.title || unit?.title || (hash==='teacher'?'Textbook mission map':'Mission Hub'))+' · Integrated Science Fun Games';
+  document.title=(mission?.title || unit?.title || (hash==='teacher'?'Textbook mission map':'Science revision'))+' · Science Hub';
   window.scrollTo(0,0);app.focus({preventScroll:true});
 }
 window.addEventListener('hashchange',render);
