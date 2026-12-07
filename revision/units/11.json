@@ -81,6 +81,29 @@
       "recall": {
         "question": "What does a horizontal line at 6 m mean on a distance–time graph?",
         "answer": "The object is at rest after travelling 6 m. The graph height is distance, not speed."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Calculate average speed over several stages",
+            "Average speed uses the whole journey’s distance divided by its whole elapsed time, including stops. Averaging the listed speeds can give the wrong answer when the stages have different durations. To convert m/s to km/h, multiply by 3.6."
+          ],
+          [
+            "Read the slope carefully",
+            "Equal distance gains in equal times make a straight rising line. A curved distance–time graph shows changing speed when its slope changes. Speed alone does not give direction. Movement at constant speed round a bend still changes velocity."
+          ]
+        ],
+        "transfer": {
+          "question": "A runner travels 60 m in 12 s and rests for 8 s. What is the average speed over the whole interval?",
+          "answer": "Total distance = 60 m. Total time = 20 s, so average speed = 3 m/s. The 5 m/s running speed applies only during the first stage.",
+          "hintZh": "整段旅程的時間要計入停下來的時間。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "168–181",
+          "unit": 11,
+          "pdfStart": 2
+        }
       }
     }
   },
@@ -162,6 +185,29 @@
       "recall": {
         "question": "Two force arrows are the same length but point opposite ways. What do you know if the scale is the same?",
         "answer": "They have equal magnitude and opposite directions. You still need to know which object each acts on."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Identify what the force changes",
+            "A force can start or stop motion, alter speed, change direction or deform an object. The resulting effect depends on all the forces present. A moving ball that turns without speeding up still has a change of motion."
+          ],
+          [
+            "Read a force instrument and draw to scale",
+            "A spring balance can measure a pull in newtons. Read the zero and the scale interval before recording the value. Draw the force arrow on the object receiving the force. Show its point of application, length and direction, then identify the agent applying it."
+          ]
+        ],
+        "transfer": {
+          "question": "A spring balance reads 4 N as a string pulls a hook upwards. On a scale of 2 N per cm, how should the force on the hook appear?",
+          "answer": "A 2 cm arrow upwards starting at the point where the string acts on the hook. Label it as the string’s pull on the hook.",
+          "hintZh": "先找受力物體和作用點，再把牛頓按比例尺換成厘米。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "182–188",
+          "unit": 11,
+          "pdfStart": 4
+        }
       }
     }
   },
@@ -239,6 +285,29 @@
       "recall": {
         "question": "Can an object move while its forces are balanced?",
         "answer": "Yes. It can move in a straight line at constant speed."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Choose the object before drawing arrows",
+            "List the forces acting on that object alone. Contact forces include normal support, friction and tension. Gravity is a non-contact force. For a book on a horizontal table, draw the Earth’s pull downward and the table’s support upward on the book."
+          ],
+          [
+            "Resolve the directions separately",
+            "A trolley may have balanced vertical forces and unbalanced horizontal forces. Adding the numerical magnitudes of all arrows would discard direction. First compare vertical forces, then horizontal forces, and describe the resultant and its effect."
+          ]
+        ],
+        "transfer": {
+          "question": "A trolley has 6 N support up, 6 N weight down, 5 N pull right and 3 N friction left. What is the resultant?",
+          "answer": "The vertical forces cancel. The horizontal resultant is 5 − 3 = 2 N to the right, so its velocity changes towards the right.",
+          "hintZh": "把水平和垂直方向分開比較，最後寫出合力方向。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "189–198",
+          "unit": 11,
+          "pdfStart": 4
+        }
       }
     }
   },
@@ -319,6 +388,29 @@
       "recall": {
         "question": "Which quantity would you label on a downward force arrow, 3 kg or 30 N?",
         "answer": "30 N, because the arrow represents the force of gravity."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Read the gravitational field strength",
+            "A value of 10 N/kg means a gravitational force of about 10 N on each kilogram of mass. Double the mass in the same field and the weight doubles. Take the value of g from the question rather than using Earth’s value at every location."
+          ],
+          [
+            "Explain free fall",
+            "In free fall, gravity is the only significant force. In the same local gravitational field, objects fall with the same acceleration if air resistance is negligible. A flat sheet and a crumpled sheet falling differently in air are evidence that drag matters."
+          ]
+        ],
+        "transfer": {
+          "question": "Two balls of different masses are released together in a vacuum. The heavier ball has more weight. Does that make it accelerate faster?",
+          "answer": "No. Both have the same free-fall acceleration in the same field. The heavier ball also has proportionally more mass.",
+          "hintZh": "在相同重力場中，分開考慮重量與自由落體加速度。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "199–206",
+          "unit": 11,
+          "pdfStart": 6
+        }
       }
     }
   },
@@ -400,6 +492,29 @@
       "recall": {
         "question": "A parachute is falling steadily. Is air resistance bigger than weight?",
         "answer": "They have equal magnitudes at steady speed in a straight line. Air resistance acts upwards and weight acts downwards."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Measure friction from a steady pull",
+            "When an object slides in a straight line at constant speed under a horizontal pull, the pull and sliding friction balance. A spring balance then gives the magnitude of friction. While the speed is increasing, the pull exceeds friction and its reading alone is insufficient."
+          ],
+          [
+            "Decide whether resistance helps",
+            "Tread and friction help prevent slipping. Bearings or lubrication can reduce unwanted friction. Streamlining reduces air resistance for a moving vehicle, while a parachute deliberately increases it. Choose the design by describing the desired effect on motion."
+          ]
+        ],
+        "transfer": {
+          "question": "A spring balance reads 3 N as a block slides steadily, then 5 N while it speeds up. Which reading gives friction directly?",
+          "answer": "The 3 N reading during steady motion, assuming pull and friction are the only horizontal forces. During acceleration their magnitudes differ.",
+          "hintZh": "等速直線運動時合力為零；加速時合力不為零。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "207–224",
+          "unit": 11,
+          "pdfStart": 8
+        }
       }
     }
   },
@@ -477,6 +592,29 @@
       "recall": {
         "question": "Do the two forces of an interaction pair cancel on one object?",
         "answer": "No. They act on different objects, so they are not added on one free-body diagram."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Draw an interaction pair on separate objects",
+            "First write “A pushes B”. Draw that arrow on B. Now swap A and B and reverse the arrow. The two arrows must be equal in length if drawn to the same scale. Both belong to the same interaction and occur simultaneously."
+          ],
+          [
+            "Equal forces can have different effects",
+            "A small skater and a much heavier skater exert equal and opposite contact forces when they push apart. Their changes in motion can differ because their masses differ. Do not infer a larger force simply from a larger change in speed."
+          ]
+        ],
+        "transfer": {
+          "question": "Earth pulls down on a falling ball. Which object receives the partner force, and in which direction?",
+          "answer": "Earth receives the ball’s gravitational pull towards the ball. The partner acts on Earth, not on the ball.",
+          "hintZh": "把施力者與受力者對調，再指出相反的方向。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "225–231",
+          "unit": 11,
+          "pdfStart": 10
+        }
       }
     }
   },
@@ -558,6 +696,38 @@
       "recall": {
         "question": "Why does an orbiting satellite need a force even if its speed stays about the same?",
         "answer": "Its direction changes continuously. A change in direction is a change in velocity."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Separate launch, orbit and return",
+            "At launch, the rocket pushes exhaust gases backwards and the gases push the rocket forwards. No surrounding air is required for this interaction. An upward resultant is needed for upward acceleration. Gravity still acts after launch and in orbit."
+          ],
+          [
+            "Match design features to flight stages",
+            "Streamlining reduces drag while moving rapidly through air. On atmospheric re-entry, a heat shield protects the spacecraft from intense heating. Later in descent, a parachute increases drag where there is enough atmosphere. Inside an orbiting cabin, apparent weightlessness comes from shared free fall."
+          ]
+        ],
+        "transfer": {
+          "question": "Would the same parachute slow a descending craft on an airless moon? Explain.",
+          "answer": "No. A parachute needs an atmosphere to produce drag. Gravity still acts, so a different means of slowing the craft is needed.",
+          "hintZh": "先想降落傘靠甚麼產生阻力，再看月球環境有沒有它。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "232–239",
+          "unit": 11,
+          "pdfStart": 12
+        },
+        "flow": {
+          "title": "Flight stages",
+          "steps": [
+            "Thrust accelerates rocket",
+            "Gravity curves orbital path",
+            "Heat shield protects on re-entry",
+            "Parachute increases drag in air"
+          ]
+        }
       }
     }
   }

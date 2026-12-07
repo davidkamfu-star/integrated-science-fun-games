@@ -77,6 +77,29 @@
       "recall": {
         "question": "Why is air a mixture?",
         "answer": "It contains different gases that are physically mixed, and their proportions can vary."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Read evidence from gas tests",
+            "In a recorded school test, oxygen relights a glowing splint. Carbon dioxide turns limewater milky. A flame going out alone is inconclusive because more than one gas fails to support burning. Water vapour content varies, so percentages in a composition chart often refer to dry air."
+          ],
+          [
+            "Relate a property to a use",
+            "Nitrogen is relatively unreactive under ordinary conditions, which makes it useful as a protective atmosphere in food packaging. Oxygen supports combustion. Carbon dioxide can displace oxygen around certain fires. For “explain a use”, name the property and how it helps."
+          ]
+        ],
+        "transfer": {
+          "question": "Two gas samples both put out a small flame. What observation would support identifying one as carbon dioxide?",
+          "answer": "A positive limewater result: the limewater becomes milky. Extinguishing the flame does not by itself identify carbon dioxide.",
+          "hintZh": "熄滅只能說明不支持燃燒。找出能辨別二氧化碳的觀察。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "2–13",
+          "unit": 7,
+          "pdfStart": 2
+        }
       }
     }
   },
@@ -154,6 +177,38 @@
       "recall": {
         "question": "What is the difference between the direct test result and the conclusion?",
         "answer": "The colour change directly indicates starch. Photosynthesis is inferred from the result and the controlled conditions."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Trace matter and energy separately",
+            "Carbon dioxide enters a leaf through stomata, and water is supplied from the roots. In chloroplasts, light energy absorbed by chlorophyll supports glucose production. Some glucose is used in respiration; some is stored as starch. Energy is transferred from light into chemical stores."
+          ],
+          [
+            "Read a controlled leaf test",
+            "A previously destarched plant starts with little stored starch in its leaves. Comparing covered and uncovered areas of the same green leaf tests the effect of light. Removing chlorophyll from the sampled leaf makes the iodine colour change easier to see. In a food chain, a producer supplies material and energy to consumers."
+          ]
+        ],
+        "transfer": {
+          "question": "Why does a starch-positive green leaf taken straight from a cupboard not prove photosynthesis occurred in darkness?",
+          "answer": "The starch could have been made earlier in light. The starting starch level and light exposure must be controlled.",
+          "hintZh": "澱粉可以早已存在，留意測試前葉片的狀況。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "14–35",
+          "unit": 7,
+          "pdfStart": 4
+        },
+        "flow": {
+          "title": "Track carbon from air to food",
+          "steps": [
+            "Carbon dioxide enters leaf",
+            "Photosynthesis makes glucose",
+            "Some glucose becomes starch",
+            "A consumer eats the plant"
+          ]
+        }
       }
     }
   },
@@ -235,6 +290,29 @@
       "recall": {
         "question": "Does a photosynthesising leaf stop respiring in sunlight?",
         "answer": "No. Its cells continue to respire while photosynthesis also occurs."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Balance the respiration equation",
+            "For aerobic respiration, one glucose molecule reacts overall with six oxygen molecules to form six carbon dioxide and six water molecules. Count carbon, hydrogen and oxygen atoms on both sides. Energy released can support cell activities and some is transferred as heat."
+          ],
+          [
+            "Compare respiration and photosynthesis",
+            "Respiration releases energy from chemical stores and takes place in living plant and animal cells. Photosynthesis requires light and chlorophyll and stores some light energy in organic material. A green leaf in daylight can carry out both processes at the same time."
+          ]
+        ],
+        "transfer": {
+          "question": "A pupil draws light as a required input to aerobic respiration in a mouse. What inputs belong there?",
+          "answer": "Glucose and oxygen are the material inputs. Respiration releases energy for cell activities and does not require light.",
+          "hintZh": "列出呼吸作用的兩種反應物，再判斷是否需要光。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "36–39",
+          "unit": 7,
+          "pdfStart": 8
+        }
       }
     }
   },
@@ -312,6 +390,29 @@
       "recall": {
         "question": "Why might there be little net gas change at a particular light intensity?",
         "answer": "Photosynthesis and respiration may exchange the gases at similar rates."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Interpret an indicator result",
+            "Hydrogencarbonate indicator changes with carbon dioxide concentration. In the usual school comparison, yellow indicates more carbon dioxide than the starting air, purple less, and red the reference level. Use the colour key supplied and compare with a chamber without a plant."
+          ],
+          [
+            "Explain a net reading",
+            "In darkness only respiration contributes to the leaf’s carbon dioxide exchange. In light both processes contribute. If both exchange carbon dioxide at the same rate, the indicator may stay near its reference colour even while both processes continue."
+          ]
+        ],
+        "transfer": {
+          "question": "A brightly lit leaf chamber turns purple while an otherwise identical empty chamber stays red. What does that support?",
+          "answer": "Carbon dioxide fell in the leaf chamber relative to the control. Photosynthesis took up carbon dioxide faster than respiration released it.",
+          "hintZh": "先用顏色表判斷二氧化碳增減，再比較兩個作用的速率。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "40–46",
+          "unit": 7,
+          "pdfStart": 10
+        }
       }
     }
   },
@@ -392,6 +493,38 @@
       "recall": {
         "question": "How does a thin alveolar wall help gas exchange?",
         "answer": "It shortens the distance over which oxygen and carbon dioxide diffuse."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Trace air and then trace oxygen",
+            "Air passes through the nose or mouth, trachea, bronchi and smaller airways to the alveoli. There, oxygen diffuses into the blood and is transported towards cells for respiration. Air in an airway and oxygen in a blood vessel are different stages of the route."
+          ],
+          [
+            "Use volume and pressure to explain inhalation",
+            "During inhalation the diaphragm contracts and flattens and the rib cage moves up and out. Chest volume increases, pressure inside the lungs falls below atmospheric pressure, and air enters. In quiet exhalation the changes reverse. Gas exchange across alveoli is diffusion, a separate mechanism."
+          ]
+        ],
+        "transfer": {
+          "question": "A diagram shows the diaphragm lower and flatter than before. Which way is air moving and why?",
+          "answer": "Air moves in. Increased chest volume lowers air pressure inside the lungs relative to outside.",
+          "hintZh": "把橫膈膜位置、胸腔體積、肺內氣壓和氣流方向串起來。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "47–66",
+          "unit": 7,
+          "pdfStart": 12
+        },
+        "flow": {
+          "title": "Trace an oxygen molecule",
+          "steps": [
+            "Airways",
+            "Alveolus",
+            "Blood in capillary",
+            "Respiring body cell"
+          ]
+        }
       }
     }
   },
@@ -477,6 +610,38 @@
       "recall": {
         "question": "Which process in green plants returns carbon dioxide to their surroundings?",
         "answer": "Respiration. Net release depends on the simultaneous rate of photosynthesis."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Separate the natural and enhanced greenhouse effects",
+            "Earth’s surface absorbs sunlight and emits infrared radiation. Greenhouse gases absorb and emit some of this infrared radiation, helping keep the surface warm. An increase in greenhouse gas concentrations can increase warming. The gases are not a solid lid over Earth."
+          ],
+          [
+            "Trace carbon through two systems",
+            "A tree can take carbon dioxide from the atmosphere and store carbon in wood. Burning the wood releases carbon dioxide. Burning fossil fuels transfers carbon from very long-term geological stores into the atmosphere. Removing forests can reduce future uptake as well."
+          ]
+        ],
+        "transfer": {
+          "question": "A pupil says carbon dioxide causes warming by using up oxygen. Which mechanism explains the greenhouse effect?",
+          "answer": "Carbon dioxide absorbs and emits infrared radiation. Its effect on Earth’s energy balance explains warming, rather than a shortage of oxygen.",
+          "hintZh": "想想地表向外發出哪一類輻射，以及二氧化碳如何與它作用。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "67–75",
+          "unit": 7,
+          "pdfStart": 16
+        },
+        "flow": {
+          "title": "Follow carbon through living things",
+          "steps": [
+            "Carbon dioxide in air",
+            "Glucose made in a leaf",
+            "Food eaten by an animal",
+            "Carbon dioxide from respiration"
+          ]
+        }
       }
     }
   },
@@ -558,6 +723,29 @@
       "recall": {
         "question": "Which comparison is fairer: two sites at the same hour, or one at rush hour and one at midnight?",
         "answer": "The same-hour comparison controls time more closely. Use matching units and sampling periods as well."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Identify pollutant, source and evidence",
+            "Particles can come from combustion and construction dust. Nitrogen oxides can come from combustion engines. Identify what the instrument actually measured. A particle concentration is an amount per volume of air; it is different from an air-quality index."
+          ],
+          [
+            "Choose a control that fits the source",
+            "Filtering exhaust can reduce particles from a source. Covering dusty materials can reduce dust entering the air. Hong Kong’s Air Quality Health Index summarises short-term health risk from a mixture of measured pollutants. Quote the appropriate concentration when the question asks for a numerical comparison between sites."
+          ]
+        ],
+        "transfer": {
+          "question": "A graph shows particulate concentration falling after a building site covered its stockpiles. What else would strengthen the explanation?",
+          "answer": "Compare similar times and weather and repeat the measurements. The cover can reduce airborne dust, but wind or changes in traffic might also affect the reading.",
+          "hintZh": "除了工程措施，風向、風速和車流也可能改變讀數。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "76–81",
+          "unit": 7,
+          "pdfStart": 18
+        }
       }
     }
   }

@@ -77,6 +77,38 @@
       "recall": {
         "question": "Would a cell from a plant root necessarily have chloroplasts?",
         "answer": "No. Many root cells grow underground and do not photosynthesise."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Read a microscope image",
+            "Start with low magnification to locate a specimen in a wide field. Higher magnification shows a smaller area in greater detail. In a compound light microscope, an image moves in the opposite direction to the slide. An electron microscope can resolve finer structures than a school light microscope."
+          ],
+          [
+            "Turn an observation into a drawing",
+            "Draw only visible structures using clear outlines and straight label lines. A plant cell wall lies outside the membrane. The membrane can be hard to distinguish when pressed against the wall. A large vacuole can leave the cytoplasm as a thin layer near the edge."
+          ]
+        ],
+        "transfer": {
+          "question": "A specimen appears at the right edge of a microscope field. Which way should the slide move to shift its image left towards the centre?",
+          "answer": "Move the slide to the right. Slide movement and image movement are opposite.",
+          "hintZh": "複式顯微鏡下，玻片與影像的移動方向相反。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "2–22",
+          "unit": 4,
+          "pdfStart": 2
+        },
+        "flow": {
+          "title": "Locate a specimen",
+          "steps": [
+            "Choose low power",
+            "Find and centre the specimen",
+            "Switch to higher power",
+            "Use fine focus"
+          ]
+        }
       }
     }
   },
@@ -162,6 +194,38 @@
       "recall": {
         "question": "Which level lies between an organ and an organism?",
         "answer": "An organ system, such as the digestive system."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Growth and specialisation",
+            "Before a typical body cell divides, its DNA is copied. The copies separate and the cell divides, usually producing two cells with the same chromosome number. Cells grow and may differentiate: a muscle cell develops structures suited to contraction, whereas a nerve cell is adapted to carrying signals."
+          ],
+          [
+            "From DNA to a trait",
+            "A chromosome contains a long DNA molecule. DNA is a double helix built from units containing the bases A, T, C and G. A gene is a stretch of DNA carrying information for a functional product, often a protein. Different proteins help cells carry out different jobs."
+          ]
+        ],
+        "transfer": {
+          "question": "A pupil ranks a gene above a chromosome because genes determine traits. How would you draw their relationship?",
+          "answer": "Show the nucleus containing chromosomes. Zoom in on one chromosome to show DNA, then label one segment of that DNA as a gene.",
+          "hintZh": "由最大的構造逐層放大，直至看見 DNA 上的一段。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "23–37",
+          "unit": 4,
+          "pdfStart": 12
+        },
+        "flow": {
+          "title": "Zoom in on genetic information",
+          "steps": [
+            "Cell nucleus",
+            "Chromosome",
+            "DNA molecule",
+            "Gene on the DNA"
+          ]
+        }
       }
     }
   },
@@ -243,6 +307,29 @@
       "recall": {
         "question": "Which structure produces eggs, and where does fertilisation usually occur?",
         "answer": "Eggs develop in the ovaries. Fertilisation usually occurs in an oviduct."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Trace the two routes",
+            "Sperm are produced in the testes and carried through sperm ducts. Semen leaves through the urethra. Eggs mature in the ovaries. After release, an egg can travel along an oviduct towards the uterus. Identify the place of production separately from the route travelled."
+          ],
+          [
+            "Trace chromosome contributions",
+            "In the typical XX/XY model, an egg contributes an X chromosome. A sperm can contribute X or Y. The resulting combinations are XX or XY. These are two of the 46 chromosomes of a typical human zygote."
+          ]
+        ],
+        "transfer": {
+          "question": "Why is “fertilisation restores 23 chromosomes” incorrect?",
+          "answer": "Each gamete supplies one set of 23. Their nuclei combine to restore 23 pairs, or 46 chromosomes in total.",
+          "hintZh": "「條」和「對」是不同的計數單位。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "38–45",
+          "unit": 4,
+          "pdfStart": 16
+        }
       }
     }
   },
@@ -324,6 +411,38 @@
       "recall": {
         "question": "What is the difference between fertilisation and implantation?",
         "answer": "Fertilisation brings the sperm and egg nuclei together. Implantation is the embryo embedding in the lining of the uterus."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Read a cycle from its starting point",
+            "Day 1 is the first day of menstruation. The lining later thickens. Ovulation is release of an egg, and its timing varies between cycles. In an exam diagram use the events and dates supplied instead of assuming every cycle lasts 28 days."
+          ],
+          [
+            "How the developing baby is supported",
+            "At the placenta, oxygen and nutrients pass towards the fetus and wastes pass towards the mother. Their blood normally remains in separate circulations. The umbilical cord connects fetus and placenta. The amnion encloses fluid which cushions the developing baby."
+          ]
+        ],
+        "transfer": {
+          "question": "A label points to the cord between fetus and placenta. Should the answer describe cushioning or transport?",
+          "answer": "Transport. Blood vessels in the umbilical cord carry blood between fetus and placenta. Amniotic fluid provides cushioning.",
+          "hintZh": "分清臍帶內血管的功能與羊水的功能。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "46–60",
+          "unit": 4,
+          "pdfStart": 20
+        },
+        "flow": {
+          "title": "Order the early stages",
+          "steps": [
+            "Egg released",
+            "Fertilisation in oviduct",
+            "Zygote divides",
+            "Embryo implants in uterus"
+          ]
+        }
       }
     }
   },
@@ -404,6 +523,29 @@
       "recall": {
         "question": "Why does “look after the baby” need more detail in an exam answer?",
         "answer": "It gives no specific action or purpose. For example, feeding provides nutrients needed for growth."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Separate evidence from certainty",
+            "A missed period can suggest pregnancy but can have other causes. Antenatal checks monitor the pregnancy. After birth the baby depends on caregivers for nutrition, warmth and protection. Human milk also contains antibodies that provide some protection to the infant."
+          ],
+          [
+            "Explain family planning mechanisms",
+            "Family planning involves decisions about whether and when to have children. For a mechanism question, identify the step affected. A barrier method can prevent sperm reaching an egg. Some hormonal methods prevent ovulation. These are different points in the reproductive sequence."
+          ]
+        ],
+        "transfer": {
+          "question": "A diagram shows a barrier preventing sperm from reaching the oviduct. Which event is prevented most directly?",
+          "answer": "Fertilisation, because sperm cannot reach the egg. The diagram gives no evidence that egg release has stopped.",
+          "hintZh": "先分清排卵、精子移動和受精的先後次序。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "61–67",
+          "unit": 4,
+          "pdfStart": 30
+        }
       }
     }
   },
@@ -484,6 +626,29 @@
       "recall": {
         "question": "What kind of variation is hand span measured in centimetres?",
         "answer": "Continuous variation because the measurements can take values across a range."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Select a graph for variation",
+            "For distinct categories such as blood groups, use a bar chart with gaps between bars. For continuous measurements such as height, group data into intervals and use adjoining bars in a histogram. Make boundaries unambiguous. With equal interval widths, bar height can show frequency."
+          ],
+          [
+            "What families and twins can show",
+            "A family tree can show a trait appearing in different generations. Identical twins come from one zygote and usually share very similar genetic information. Differences in their environments can affect their traits. A single family resemblance cannot establish a simple inheritance rule."
+          ]
+        ],
+        "transfer": {
+          "question": "A class groups heights into 140–150 cm and 150–160 cm. Where does exactly 150 cm belong?",
+          "answer": "Write the intervals explicitly, for example 140 ≤ height < 150 and 150 ≤ height < 160. Then 150 cm belongs only to the second group.",
+          "hintZh": "看看相鄰兩組的界線能否同時收錄同一個數值。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "68–82",
+          "unit": 4,
+          "pdfStart": 34
+        }
       }
     }
   }

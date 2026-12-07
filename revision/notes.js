@@ -35,16 +35,38 @@ function ammeter() {
     '<text x="84" y="26">0.18 A</text><text x="240" y="26">0.18 A</text><text x="162" y="84">Lamp</text><text x="162" y="149">Cell</text></g></svg><figcaption>Both ammeters are in the same loop as the lamp.</figcaption></figure>';
 }
 
+function stateMap() {
+  const path = (from,change,to) => '<li><strong>'+from+'</strong><span class="state-arrow">'+change+' →</span><strong>'+to+'</strong></li>';
+  return '<figure class="state-map"><figcaption>State changes of water at normal atmospheric pressure</figcaption>'+
+    '<h4>Water absorbs energy</h4><ul>'+path('Ice','Melting · 0 °C','Liquid water')+path('Liquid water','Evaporation at the surface','Water vapour')+path('Liquid water','Boiling throughout · 100 °C','Water vapour')+'</ul>'+
+    '<h4>Water releases energy</h4><ul>'+path('Water vapour','Condensation','Liquid water')+path('Liquid water','Freezing · 0 °C','Ice')+'</ul></figure>';
+}
+
+function detailsOfTopic(id, deeper) {
+  const sections = deeper.sections.map(([heading, body]) =>
+    '<section class="note-depth"><h3>'+escape(heading)+'</h3><p>'+escape(body)+'</p></section>').join('');
+  const flow = deeper.flow;
+  const figure = id==='2.1' ? stateMap() : flow ?
+    '<figure class="concept-route"><figcaption>'+escape(flow.title)+'</figcaption><ol>'+
+    flow.steps.map(step=>'<li>'+escape(step)+'</li>').join('')+'</ol></figure>' : '';
+  return '<div class="depth-grid">'+sections+'</div>'+figure;
+}
+
 export function notePage(m, lesson, terms, links) {
   const n=lesson.notes;
+  const {reading,transfer}=n.deeper;
   const visual = ['2.1','11.1'].includes(m.id) ? graph(m.id,n.table) : m.id==='8.2' ? ammeter() : '';
   return '<article class="revision-note"><div id="note-material"><section class="note-intro"><h2>Revision notes</h2>'+
-    n.explain.map(p=>'<p>'+escape(p)+'</p>').join('')+terms+'</section>'+
+    n.explain.map(p=>'<p>'+escape(p)+'</p>').join('')+terms+'</section>'+detailsOfTopic(m.id,n.deeper)+
     '<div class="note-grid"><section class="note-reference"><h3>At a glance</h3>'+visual+evidenceTable(n.table)+'</section>'+
     '<section class="note-example"><h3>Worked example</h3><p class="question">'+escape(n.example.question)+'</p><p>'+escape(n.example.answer)+'</p>'+
     '<div class="exam-tip"><b>Exam tip</b><p>'+escape(lesson.coach)+'</p></div></section></div></div>'+
     '<section class="note-recall" aria-labelledby="recall-title"><h3 id="recall-title">Check from memory</h3>'+
     '<button class="cover-notes" type="button" data-action="cover-notes" aria-controls="note-material" aria-expanded="true">Hide notes</button>'+
-    '<p>'+escape(n.recall.question)+'</p><details><summary>Check my answer</summary><p>'+escape(n.recall.answer)+'</p></details></section>'+
-    '<div class="actions note-actions">'+links+'</div><p class="meta">Textbook §'+escape(m.id)+' · Printed pp. '+escape(m.printed)+' · Unit PDF pp. '+escape(m.pdf)+'</p></article>';
+    '<p>'+escape(n.recall.question)+'</p><details><summary>Check my answer</summary><p>'+escape(n.recall.answer)+'</p></details>'+
+    '<div class="transfer-check"><h4>Apply it to a new situation</h4><p>'+escape(transfer.question)+'</p>'+
+    '<details><summary>Need a hint? · 繁中提示</summary><p lang="zh-HK">'+escape(transfer.hintZh)+'</p></details>'+
+    '<details><summary>Reveal the explanation</summary><p>'+escape(transfer.answer)+'</p></details></div></section>'+
+    '<div class="actions note-actions">'+links+'</div><p class="meta">Topic reading · Book '+escape(reading.book)+', pp. '+escape(reading.pages)+
+    ' · Oxford bilingual revision notes, Unit '+escape(reading.unit)+', section '+escape(m.id)+' starts on PDF p. '+escape(reading.pdfStart)+'.</p></article>';
 }

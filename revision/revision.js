@@ -1,4 +1,4 @@
-import {notePage} from './notes.js';
+import {notePage} from './notes.js?v=depth1';
 import {unitIcon} from '../assets/unit-icons.js';
 import {units} from '../assets/fieldbook-data.js';
 import {graph} from './figures.js';
@@ -18,7 +18,7 @@ let active=null;
 
 async function bank(n){
   if(!banks.has(n)){
-    const request=fetch('./units/'+n+'.json?v=notes1').then(r=>{
+    const request=fetch('./units/'+n+'.json?v=depth1').then(r=>{
       if(!r.ok)throw Error('Missing unit');return r.json();
     }).catch(err=>{banks.delete(n);throw err;});
     banks.set(n,request);

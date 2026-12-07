@@ -77,6 +77,29 @@
       "recall": {
         "question": "Name one life process a plant and an animal both carry out day and night.",
         "answer": "Respiration. Their cells release energy from food."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Use several signs of life",
+            "Respiration releases energy in cells, excretion removes metabolic waste, and sensitivity allows a response to a stimulus. Excretion differs from passing out undigested food. Reproduction is a characteristic of a species even though an individual may never reproduce."
+          ],
+          [
+            "Choose observations at the right scale",
+            "A tree and a single-celled organism both carry out life processes, although only the tree can be seen in detail with the unaided eye. Keep observations long enough to detect gradual change. A photograph can show structure, but a sequence can show growth."
+          ]
+        ],
+        "transfer": {
+          "question": "A parked car gives off heat and was once moving. Why are these two observations weak evidence of life?",
+          "answer": "Machines can release heat and move without cells or other life processes. Seek evidence of biological growth, cellular activity or reproduction.",
+          "hintZh": "哪些現象也能由機器產生？再找生物本身進行生命活動的證據。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "164–172",
+          "unit": 3,
+          "pdfStart": 2
+        }
       }
     }
   },
@@ -158,6 +181,38 @@
       "recall": {
         "question": "Why is “it lives in water” insufficient to identify a fish?",
         "answer": "Many groups live in water. Look for features such as fins and gills."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Sort the vertebrates",
+            "Fish usually have gills and fins. Amphibians generally have moist skin and larvae that undergo metamorphosis. Reptiles usually have dry scales. Feathers identify birds, while hair and milk production identify mammals. Test more than one clue when life stage or habitat could mislead."
+          ],
+          [
+            "Sort the plants",
+            "Vascular plants have conducting tissues that transport substances. Mosses lack true vascular tissue. Ferns have vascular tissue and reproduce by spores. Seed plants include flowering plants and conifers. Presence of roots, conducting tissue, flowers, cones or spores is more useful than plant height."
+          ]
+        ],
+        "transfer": {
+          "question": "A small plant has conducting tissue and spores on the underside of fronds. Is small size enough to call it a moss?",
+          "answer": "No. The conducting tissue and spore-bearing fronds support a fern. Both mosses and ferns can be small and reproduce by spores.",
+          "hintZh": "先找輸導組織，再找繁殖構造。大小並非可靠的分類特徵。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "173–191",
+          "unit": 3,
+          "pdfStart": 2
+        },
+        "flow": {
+          "title": "Identify a fern",
+          "steps": [
+            "Plant has conducting tissue",
+            "No flowers or seeds",
+            "Fronds bear spores",
+            "Evidence supports a fern"
+          ]
+        }
       }
     }
   },
@@ -238,6 +293,29 @@
       "recall": {
         "question": "Why can two specimens with spots have different identities in a key?",
         "answer": "Earlier decisions can send them down different branches. Follow the full path in order."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Build a two-choice key",
+            "Choose one clear, observable feature that divides the remaining specimens into two non-overlapping groups. Start a new pair of statements for any group that still contains more than one specimen. Finish each branch with one identification."
+          ],
+          [
+            "Test your own key",
+            "Try tracing every specimen from the start. If one fits both statements or neither, rewrite the pair. “Long” and “short” need a measurable boundary when the difference is unclear. Use features visible in the given drawings."
+          ]
+        ],
+        "transfer": {
+          "question": "A key offers “leaf longer than 5 cm” or “leaf shorter than 5 cm”. How would you repair it?",
+          "answer": "Use “longer than 5 cm” and “5 cm or shorter”. A leaf exactly 5 cm long now has one route.",
+          "hintZh": "把一片剛好 5 cm 長的葉代入兩個選項。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "192–196",
+          "unit": 3,
+          "pdfStart": 10
+        }
       }
     }
   },
@@ -318,6 +396,29 @@
       "recall": {
         "question": "Algae → insect larvae → fish. If larvae become scarce, what may happen to the fish?",
         "answer": "Fish have less of this food available. Their numbers may fall if they cannot find enough alternative food."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Connect a threat to a population",
+            "Habitat loss removes shelter, food or breeding sites. Overharvesting removes individuals faster than the population can replace them. A species is endangered when it faces a high risk of extinction. Its local rarity alone does not tell you its global status."
+          ],
+          [
+            "Choose a conservation measure",
+            "Habitat protection can safeguard many interacting species at once. Controls on capture and trade target overexploitation. Match the measure to the evidence of the threat. Biodiversity also provides resources such as food and raw materials."
+          ]
+        ],
+        "transfer": {
+          "question": "A nesting wetland is being filled in. How would protecting the site benefit more than the nesting birds?",
+          "answer": "It preserves breeding and feeding habitat for the birds and also protects plants, invertebrates and other organisms that share the wetland.",
+          "hintZh": "想想有哪些生物在濕地覓食、繁殖或棲息。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "197–208",
+          "unit": 3,
+          "pdfStart": 10
+        }
       }
     }
   }

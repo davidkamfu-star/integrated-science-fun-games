@@ -81,6 +81,38 @@
       "recall": {
         "question": "In “a pupil hears a buzzer and presses a button”, which part is the response?",
         "answer": "Pressing the button. The buzzer sound is the stimulus."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Match the stimulus to the receptor",
+            "Eyes detect light, ears detect sound vibrations, smell and taste receptors respond to particular chemicals, and skin contains receptors for several kinds of stimulus. The stimulus is a physical change. The sensation is the brain’s interpretation of signals from receptors."
+          ],
+          [
+            "Build a complete response chain",
+            "Light from a moving object can stimulate receptors in an eye. Nerve signals carry information to the brain. Motor signals travel to muscles, and contraction produces a movement. Name what travels along a nerve rather than saying light or sound reaches the brain itself."
+          ]
+        ],
+        "transfer": {
+          "question": "For “a pupil smells an orange and turns towards it”, give a stimulus, a detector and an effector.",
+          "answer": "Airborne chemicals from the orange are the stimulus. Smell receptors in the nose detect them. Neck muscles act as effectors to turn the head.",
+          "hintZh": "刺激是甚麼？哪裏感受到它？最後由甚麼構造產生動作？"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "78–81",
+          "unit": 10,
+          "pdfStart": 2
+        },
+        "flow": {
+          "title": "A pupil reacts to a bell",
+          "steps": [
+            "Sound stimulates ear receptors",
+            "Sensory signals reach brain",
+            "Motor signals reach muscles",
+            "Pupil turns towards the bell"
+          ]
+        }
       }
     }
   },
@@ -166,6 +198,38 @@
       "recall": {
         "question": "What travels along the optic nerve: light or nerve signals?",
         "answer": "Nerve signals. Light reaches the retina inside the eye."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Focus near and distant objects",
+            "The cornea and lens refract light to form an image on the retina. For near vision the lens becomes thicker and more strongly converging. For distant vision it becomes thinner. In simplified ray diagrams, short sight focuses distant light in front of the retina and is corrected by a diverging lens; long sight uses a converging lens."
+          ],
+          [
+            "Read the retina and the pupil",
+            "Rods help vision in dim light; cones support colour and fine detail in brighter light. The blind spot is where the optic nerve leaves and there are no light receptors. The iris controls light entry by changing pupil diameter. Pupil size and lens thickness perform different jobs."
+          ]
+        ],
+        "transfer": {
+          "question": "A pupil goes from a bright room to a dim one while looking at the same distant clock. Which change helps more light enter?",
+          "answer": "The pupil widens through the action of the iris. Focusing distance has not changed, so accommodation is not the explanation.",
+          "hintZh": "題目改變光度，沒有改變物距。分清瞳孔和晶狀體的作用。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "82–111",
+          "unit": 10,
+          "pdfStart": 4
+        },
+        "flow": {
+          "title": "Follow visual information",
+          "steps": [
+            "Light enters the eye",
+            "Retina detects light",
+            "Optic nerve carries signals",
+            "Brain interprets them"
+          ]
+        }
       }
     }
   },
@@ -243,6 +307,38 @@
       "recall": {
         "question": "Two wave diagrams use the same scales. Which feature would you compare to decide which sound is louder?",
         "answer": "The amplitude, measured from the centre line to a peak."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Follow a vibration into the inner ear",
+            "The pinna collects sound. Air in the ear canal transmits it to the eardrum. The small bones of the middle ear transmit vibrations to the inner ear. In the cochlea, sensory cells convert mechanical stimuli into nerve signals that travel towards the brain."
+          ],
+          [
+            "Use frequency and sound level correctly",
+            "Frequency is measured in hertz, and sound level in decibels. A typical young human hearing range is about 20–20 000 Hz, with individual variation. Ultrasound is above that range. In a graph, count cycles per second for frequency and measure centre-to-peak displacement for amplitude."
+          ]
+        ],
+        "transfer": {
+          "question": "A wave completes four cycles in 0.010 s. A second wave has the same period but taller peaks on the same axes. Compare them.",
+          "answer": "The first frequency is 4 ÷ 0.010 = 400 Hz. The second has the same frequency and pitch, but its greater amplitude generally gives a louder sound.",
+          "hintZh": "頻率等於振動次數除以時間；振幅是從中線到波峰的距離。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "112–132",
+          "unit": 10,
+          "pdfStart": 12
+        },
+        "flow": {
+          "title": "From vibration to hearing",
+          "steps": [
+            "Eardrum vibrates",
+            "Middle-ear bones vibrate",
+            "Cochlear receptors respond",
+            "Signals reach the brain"
+          ]
+        }
       }
     }
   },
@@ -324,6 +420,29 @@
       "recall": {
         "question": "Does losing the aroma necessarily remove the sensation of sweetness?",
         "answer": "No. Dissolved substances can still stimulate taste receptors on the tongue."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Follow a chemical signal",
+            "For smell, airborne molecules reach the nose, dissolve in mucus and stimulate receptor cells. For taste, dissolved substances reach receptor cells in taste buds. In each case, receptors produce signals that the brain interprets."
+          ],
+          [
+            "Distinguish taste from flavour",
+            "The five commonly recognised basic tastes are sweet, sour, salty, bitter and umami. A description such as strawberry flavour also uses smell information. A fair comparison controls the samples’ sweetness, temperature and amount before testing how smell affects identification."
+          ]
+        ],
+        "transfer": {
+          "question": "Two equally sweet samples have different aromas. Which part of the sensory pathway accounts for recognising the aromas?",
+          "answer": "Odour molecules stimulate smell receptors in the nose. The brain combines those signals with taste information from the tongue.",
+          "hintZh": "分辨「舌頭感到甜」與「鼻子辨認香氣」兩類訊號。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "133–138",
+          "unit": 10,
+          "pdfStart": 18
+        }
       }
     }
   },
@@ -401,6 +520,29 @@
       "recall": {
         "question": "Why should the same method and pressure be used when comparing two sites?",
         "answer": "Otherwise a difference in stimulation could affect the result as well as the site being tested."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Explain skin sensitivity and adaptation",
+            "Receptor distribution differs between body sites. A site with finer touch discrimination can separate two nearby contacts. Temperature sensation also depends on what the skin experienced just before. Use a thermometer for objective comparisons of temperature."
+          ],
+          [
+            "Coordinate balance",
+            "The brain combines visual information with signals from the inner ear and receptors in muscles and joints. Semicircular canals detect head rotation. Muscles adjust posture in response. Closing the eyes removes one source of information but leaves others available."
+          ]
+        ],
+        "transfer": {
+          "question": "Why can a person still sense a turn with eyes closed?",
+          "answer": "The semicircular canals in the inner ear can detect head rotation and send information to the brain.",
+          "hintZh": "視覺只是平衡的其中一種訊息來源，留意內耳的功能。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "139–147",
+          "unit": 10,
+          "pdfStart": 18
+        }
       }
     }
   },
@@ -482,6 +624,29 @@
       "recall": {
         "question": "One ruler falls 7 cm and another 17 cm before being caught from the same start. Which catch was faster?",
         "answer": "The 7 cm catch because the ruler fell for less time."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Distinguish the signal from the interpretation",
+            "The cerebrum contributes to conscious perception, memory, reasoning and voluntary action. The brain interprets sensory input using context. An optical illusion is an example where perception and a direct measurement can differ even when the eyes receive light normally."
+          ],
+          [
+            "Plan a fair reaction-time comparison",
+            "Use the same hand position, ruler orientation and starting mark. Vary the release time so the catcher cannot predict it. Repeat and compare representative results. If the question asks for time from fall distance, use the supplied conversion table. Alcohol and other substances can impair judgement and responses."
+          ]
+        ],
+        "transfer": {
+          "question": "A pupil always drops a ruler exactly three seconds after saying “ready”. Why might the measured reaction appear faster?",
+          "answer": "The catcher can anticipate release and begin moving early. Unpredictable release times help measure response to seeing the fall.",
+          "hintZh": "想想接尺者是因看見尺下跌才反應，還是已預計它何時下跌。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "148–159",
+          "unit": 10,
+          "pdfStart": 20
+        }
       }
     }
   }

@@ -76,6 +76,29 @@
       "recall": {
         "question": "If a wire in a single-loop circuit breaks on the far side of the lamp, what happens?",
         "answer": "The lamp goes out because the whole conducting path is broken."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "From a real component to a symbol",
+            "Draw a cell as unequal parallel lines, a wire as a line, a lamp as a circle with a cross and a switch as a pair of contacts. Closing the contacts completes the path. The drawing can be rearranged on the page while keeping the same connections."
+          ],
+          [
+            "Choose conductors and insulators",
+            "Metals usually conduct. Graphite is a conducting non-metal. Plastic normally insulates. A simple low-voltage test circuit can compare samples if the component contacts are sound. A lamp that stays dark may also indicate a poor contact or faulty lamp, so check the circuit with a known conductor."
+          ]
+        ],
+        "transfer": {
+          "question": "A sample fails to light a test lamp. Why test a metal strip in the same gap before concluding the sample is an insulator?",
+          "answer": "A known conductor checks that the cell, lamp and contacts work. Otherwise the dark lamp could be caused by a fault elsewhere.",
+          "hintZh": "用已知導體檢查其餘部分是否形成完整電路。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "90–103",
+          "unit": 8,
+          "pdfStart": 2
+        }
       }
     }
   },
@@ -157,6 +180,29 @@
       "recall": {
         "question": "Why should an ammeter be connected in series with the lamp?",
         "answer": "That arrangement lets the same charge flow through the lamp and the meter."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Track charge and energy separately",
+            "Conventional current in the external circuit goes from the positive terminal to the negative terminal. Mobile electrons in a metal drift the other way. A cell transfers energy to charges. In a steady single loop charge flows at the same rate through every component."
+          ],
+          [
+            "Detect current by a magnetic effect",
+            "A current-carrying wire produces a magnetic field that can deflect a nearby compass. Reversing current reverses the field direction. A current-carrying coil can behave like a magnet. The compass gives evidence of a magnetic effect, while an ammeter measures current."
+          ]
+        ],
+        "transfer": {
+          "question": "A lamp glows and the ammeter on either side reads 80 mA. What has the lamp received even though the current is unchanged?",
+          "answer": "The lamp has received electrical energy, transferred mainly as light and heating. Charge flows out at the same rate it flows in.",
+          "hintZh": "電流表比較電荷流動的速率；燈泡的發光涉及能量轉移。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "104–116",
+          "unit": 8,
+          "pdfStart": 6
+        }
       }
     }
   },
@@ -237,6 +283,29 @@
       "recall": {
         "question": "A lamp lies between points A and B. Where do the two voltmeter leads go?",
         "answer": "One lead to A and the other to B, across the lamp."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Add voltages with direction",
+            "For identical cells in series in the same orientation, their voltages add. A reversed cell opposes the others. Mark the positive and negative terminal of each cell before combining values. This predicts the ideal supply voltage."
+          ],
+          [
+            "Link voltage to energy per charge",
+            "One volt corresponds to one joule transferred per coulomb. A 3 V supply can transfer 3 J per coulomb of charge passing through it. Voltage is measured between two points. Current through a given fixed resistor increases if the voltage across it increases."
+          ]
+        ],
+        "transfer": {
+          "question": "Three ideal 1.5 V cells are in series and one opposes the other two. What is the resultant voltage magnitude?",
+          "answer": "1.5 + 1.5 − 1.5 = 1.5 V. Count the orientation rather than multiplying by the number of cells.",
+          "hintZh": "先替每個電池標出正負極，反向的電壓要相減。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "117–126",
+          "unit": 8,
+          "pdfStart": 10
+        }
       }
     }
   },
@@ -317,6 +386,29 @@
       "recall": {
         "question": "A resistor has 2 V across it and carries 100 mA. What is its resistance?",
         "answer": "100 mA = 0.10 A, so R = 2 ÷ 0.10 = 20 Ω."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Compare wires fairly",
+            "For wires of the same material and temperature, greater length means higher resistance and greater cross-sectional area means lower resistance. Material also matters: equal-sized copper and nichrome wires have different resistances. Change one property at a time in a comparison."
+          ],
+          [
+            "Read a variable resistor",
+            "A sliding contact can change the length of resistive wire included in a circuit. A longer active length usually increases resistance and reduces current at fixed supply voltage. Follow the connected terminals in the diagram before deciding which movement increases the active length."
+          ]
+        ],
+        "transfer": {
+          "question": "P and Q have the same length, material and temperature. Q is thicker. Which gives a smaller current at the same voltage?",
+          "answer": "P. Its smaller cross-sectional area gives a higher resistance, so the current through it is smaller.",
+          "hintZh": "先由粗幼判斷電阻，再用相同電壓比較電流。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "127–140",
+          "unit": 8,
+          "pdfStart": 10
+        }
       }
     }
   },
@@ -397,6 +489,29 @@
       "recall": {
         "question": "Two lamps are drawn side by side. How can you tell whether they are electrically in parallel?",
         "answer": "Trace their ends. Each lamp must connect across the same pair of junctions."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Compare series and parallel voltages",
+            "For resistors in one series loop, the supply voltage is shared between them. The voltage drops add to the supply voltage. In parallel, each branch joins the same two nodes and has the same voltage across it as the other branches."
+          ],
+          [
+            "Use the junction rule and the loop rule",
+            "At a junction, total current entering equals total current leaving. Around a simple loop, the voltage supplied equals the sum of the component voltage drops. Label the quantities with A or V before deciding whether to add them."
+          ]
+        ],
+        "transfer": {
+          "question": "A 6 V supply feeds two lamps in series. One lamp has 2 V across it. What voltage is across the other and what if both are connected in parallel across the supply?",
+          "answer": "In series the other drop is 6 − 2 = 4 V. In parallel each lamp is connected across the same 6 V supply.",
+          "hintZh": "先判斷是同一迴路還是並聯支路，再使用電壓關係。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "141–150",
+          "unit": 8,
+          "pdfStart": 12
+        }
       }
     }
   },
@@ -478,6 +593,38 @@
       "recall": {
         "question": "Why can one household lamp be turned off while another remains lit?",
         "answer": "Their parallel branches can be controlled independently."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Read a domestic circuit diagram",
+            "The live and neutral conductors carry the normal operating current. A protective earth conductor in a suitably designed appliance connects an exposed metal case to an earth path. A fault can then cause protective equipment to disconnect the supply. Identify the roles in diagrams of household circuits."
+          ],
+          [
+            "Distinguish two reasons for excessive current",
+            "In an overload, too many appliances draw current through a shared path. In a short circuit, an unintended low-resistance path allows a very large current. Both can heat wires. A fuse or breaker responds to excess current, whereas a normal switch controls operation."
+          ]
+        ],
+        "transfer": {
+          "question": "A diagram shows several functioning appliances on one branch. Their combined current exceeds its rating. What fault is described?",
+          "answer": "An overload. The evidence is the sum of the normal appliance currents being too large for the shared branch.",
+          "hintZh": "留意電流來自多部正常電器，還是意外形成的低電阻通路。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "151–170",
+          "unit": 8,
+          "pdfStart": 14
+        },
+        "flow": {
+          "title": "Explain an overload",
+          "steps": [
+            "More appliances share a path",
+            "Total current exceeds rating",
+            "Protection opens the circuit",
+            "Current in that path stops"
+          ]
+        }
       }
     }
   },
@@ -559,6 +706,29 @@
       "recall": {
         "question": "Two motors deliver the same useful energy. Which is more efficient?",
         "answer": "The one requiring less input energy for that output."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Read energy from a power rating",
+            "Energy = power × time. Use watts with seconds for joules, or kilowatts with hours for kWh. A kWh measures energy. One kWh equals 3.6 million joules. A rating describes power under specified operating conditions."
+          ],
+          [
+            "Compare use and cost",
+            "A meter records cumulative electrical energy. Subtract the earlier reading from the later one. Multiply the difference in kWh by the given price per kWh for a simplified cost. Higher power does not always mean higher total energy if the operating times differ."
+          ]
+        ],
+        "transfer": {
+          "question": "A 1.2 kW appliance runs for 15 min and a 0.20 kW appliance runs for 2 h. Which uses more energy?",
+          "answer": "The first uses 1.2 × 0.25 = 0.30 kWh. The second uses 0.20 × 2 = 0.40 kWh, so the lower-power appliance uses more over its longer running time.",
+          "hintZh": "兩者都用 kW 和小時，計算兩個耗電量後才比較。"
+        },
+        "reading": {
+          "book": "2A",
+          "pages": "171–181",
+          "unit": 8,
+          "pdfStart": 22
+        }
       }
     }
   }

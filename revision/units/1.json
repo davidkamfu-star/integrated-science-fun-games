@@ -78,6 +78,29 @@
       "recall": {
         "question": "A pupil writes “the leaf is yellow because it lacks light”. Which part is an observation?",
         "answer": "“The leaf is yellow.” The reason about light is an explanation to test."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Discovery and invention",
+            "A discovery explains something that already happens in nature. An invention uses knowledge to solve a problem. Measuring how a material transmits light is an investigation. Using those results to design a window is a technological application."
+          ],
+          [
+            "What evidence can settle",
+            "To choose a school window, scientists can compare light and heat transmission. Mathematics helps compare the measurements. The final choice may also depend on cost and privacy. Scientific evidence informs that decision but cannot set the school’s priorities."
+          ]
+        ],
+        "transfer": {
+          "question": "A pupil says the most transparent window must be the best one. Which part can science test?",
+          "answer": "Measure how much light passes through each window under the same conditions. Deciding which is best also requires the intended use and other criteria.",
+          "hintZh": "把「可以量度的性質」和「學校重視甚麼」分開。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "2–15",
+          "unit": 1,
+          "pdfStart": 2
+        }
       }
     }
   },
@@ -160,6 +183,38 @@
       "recall": {
         "question": "Why is “keep everything the same” an incomplete answer?",
         "answer": "The test needs one deliberate change. Name a specific condition to keep constant and say what you will measure."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Choose the investigation",
+            "A fair test changes an independent variable and measures a dependent variable. Pattern seeking looks for a relationship in existing observations, such as shade and the number of plants. Classification groups specimens by shared features. Choose the method to match the question."
+          ],
+          [
+            "From prediction to conclusion",
+            "Write a prediction before collecting results. State what you will measure, repeat comparable trials and look for a pattern. In the conclusion, answer the original question using the evidence. A pattern from two different habitats alone cannot establish its cause."
+          ]
+        ],
+        "transfer": {
+          "question": "A class records leaf size in sunny and shady places. Why is this pattern seeking?",
+          "answer": "The class observes existing groups. Water availability and plant species may also differ. A fair test of light would control those factors.",
+          "hintZh": "留意研究者有沒有主動改變一個變量。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "16–27",
+          "unit": 1,
+          "pdfStart": 4
+        },
+        "flow": {
+          "title": "Plan a fair test",
+          "steps": [
+            "Choose one variable",
+            "Define the measurement",
+            "Hold other factors constant",
+            "Repeat and compare"
+          ]
+        }
       }
     }
   },
@@ -242,6 +297,29 @@
       "recall": {
         "question": "Why would “wear goggles” earn little credit for a bag across an aisle?",
         "answer": "The stated risk is tripping. Move the bag to its designated storage place and clear the walking route."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Read the symbol before the task",
+            "A flame pictogram warns that material may catch fire. A corrosive pictogram warns of possible damage to tissue or materials. In an exam, name the particular hazard, then connect it to the exposure shown in the picture."
+          ],
+          [
+            "Fire and the laboratory",
+            "The fire triangle has three requirements: fuel, oxygen and enough heat. Removing one can stop burning. In a school incident, alert the teacher promptly and follow the laboratory’s emergency instructions. Know the locations of the exit and safety equipment before practical work."
+          ]
+        ],
+        "transfer": {
+          "question": "A drawing shows a flammable-material label beside a lit flame. Which two features explain the risk?",
+          "answer": "The material can act as fuel and the flame supplies heat. Oxygen is already present in air.",
+          "hintZh": "先在圖中圈出燃料和熱源，再聯想空氣中的氣體。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "28–39",
+          "unit": 1,
+          "pdfStart": 6
+        }
       }
     }
   },
@@ -324,6 +402,29 @@
       "recall": {
         "question": "Where should the bulb be when measuring the temperature of water in a beaker?",
         "answer": "Immerse it in the water, clear of the bottom and sides so the reading represents the water."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Accuracy, precision and scale errors",
+            "Accuracy describes closeness to a reference value. Precision describes agreement between repeated readings. A balance which reads 0.5 g when empty adds a systematic offset. Repeating helps estimate random variation but leaves the same offset in every reading."
+          ],
+          [
+            "Choose and draw the equipment",
+            "A beaker is convenient for holding or mixing liquids. A measuring cylinder has finer volume graduations. A dropper transfers small amounts. In a sectional diagram draw the outline, open mouth and relative positions clearly. In flame diagrams, distinguish the bright yellow luminous flame from the hotter blue non-luminous flame."
+          ]
+        ],
+        "transfer": {
+          "question": "A reference mass is 10.0 g. A balance reads 10.5, 10.5 and 10.5 g. Describe the results.",
+          "answer": "They are precise because they agree, but inaccurate relative to the reference. Check for zero error rather than relying on another average.",
+          "hintZh": "先比較三次讀數之間的差，再把它們跟標準值比較。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "40–71",
+          "unit": 1,
+          "pdfStart": 12
+        }
       }
     }
   }

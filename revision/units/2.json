@@ -86,6 +86,29 @@
       "recall": {
         "question": "How does evaporation differ from boiling?",
         "answer": "Evaporation happens at the liquid surface over a range of temperatures. During boiling, vapour bubbles form throughout the liquid at its boiling point for that pressure."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Follow the energy in both directions",
+            "At normal atmospheric pressure, pure ice melts at 0 °C and pure liquid water boils at about 100 °C. Water absorbs energy in melting, evaporation and boiling. When vapour condenses or water freezes, water releases energy to the surroundings. Always name which substance gains or loses the energy."
+          ],
+          [
+            "Read what the thermometer cannot show",
+            "A temperature of 0 °C alone does not tell you whether ice is melting or water is freezing. Observe which state is gaining mass, then trace the energy transfer. Bubbles forming throughout boiling water contain water vapour. The visible mist above it consists of tiny liquid droplets formed by condensation."
+          ]
+        ],
+        "transfer": {
+          "question": "At 0 °C, a tray contains more ice after four minutes than it did at the start. Which process is occurring, and where is energy going?",
+          "answer": "The liquid is freezing. Ice is increasing while the temperature stays constant, and the water releases energy to its surroundings.",
+          "hintZh": "先看哪一種狀態變多，再從水的角度判斷吸熱還是放熱。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "80–91",
+          "unit": 2,
+          "pdfStart": 2
+        }
       }
     }
   },
@@ -171,6 +194,38 @@
       "recall": {
         "question": "A wet playground dries on a cool day. Must the water have boiled?",
         "answer": "No. Water evaporates from the surface even below its boiling point."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Cloud formation and transport",
+            "Evaporation transfers water from the ground or sea into air as invisible vapour. Cooling allows vapour to condense into cloud droplets. Wind transports moist air and clouds, so precipitation can fall far from the place where evaporation occurred."
+          ],
+          [
+            "Why washing dries at different rates",
+            "A larger exposed surface lets more water escape at once. Higher temperature, moving air and lower humidity generally speed drying. Moving air carries humid air away from the wet surface. In a comparison, change one factor and keep the initial amount of water the same."
+          ]
+        ],
+        "transfer": {
+          "question": "Two equally wet cloths hang at the same temperature. One is spread out and the other folded. Which should dry faster, and why?",
+          "answer": "The spread-out cloth exposes a larger wet surface to the air. More water can evaporate per unit time.",
+          "hintZh": "比較的是暴露在空氣中的濕表面面積。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "92–103",
+          "unit": 2,
+          "pdfStart": 4
+        },
+        "flow": {
+          "title": "Trace a water droplet",
+          "steps": [
+            "Liquid evaporates",
+            "Vapour cools and condenses",
+            "Wind transports clouds",
+            "Precipitation returns water"
+          ]
+        }
       }
     }
   },
@@ -251,6 +306,29 @@
       "recall": {
         "question": "Does a crushed sugar cube necessarily have a greater solubility than a whole cube?",
         "answer": "No. Crushing increases exposed surface area and can shorten dissolving time. The maximum amount at the same temperature stays the same."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Read a solubility value with its conditions",
+            "“36 g per 100 g water” refers to the mass of solvent, not solution. At that temperature, 50 g of water can dissolve up to half that mass of solute. The concentration of a solution tells how much solute it actually contains. Solubility sets the upper limit."
+          ],
+          [
+            "Predict crystals on cooling",
+            "Find the solubility at both temperatures. If less solute can remain dissolved after cooling, the excess can form crystals. Keep the water mass fixed in your calculation. Many solids become more soluble on warming, but the size of the change depends on the substance."
+          ]
+        ],
+        "transfer": {
+          "question": "A solid dissolves up to 40 g per 100 g water when warm and 25 g when cool. A warm saturated solution contains 50 g water. How much solid can crystallise?",
+          "answer": "Warm capacity is 20 g, cool capacity is 12.5 g. With no loss of water, 20 − 12.5 = 7.5 g can crystallise.",
+          "hintZh": "題目用 50 g 水，先把兩個「每 100 g 水」的數值減半。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "104–115",
+          "unit": 2,
+          "pdfStart": 6
+        }
       }
     }
   },
@@ -332,6 +410,38 @@
       "recall": {
         "question": "Where is the residue after filtration?",
         "answer": "On the filter paper. The liquid that has passed through is the filtrate."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Track the impurity at each step",
+            "Settling leaves heavier insoluble particles at the bottom. Decanting pours off the upper liquid, which may still contain fine particles. Filtration traps suspended solids. Dissolved substances can be present even when the filtrate is perfectly clear."
+          ],
+          [
+            "Follow water through a still",
+            "In a simple distillation diagram of salty water, water evaporates in the flask. Its vapour enters the condenser and transfers energy to cooling water across the glass wall. The condensed water collected in the receiver is the distillate. Dissolved salt stays in the flask."
+          ]
+        ],
+        "transfer": {
+          "question": "Why would collecting the condenser’s cooling water give the wrong sample?",
+          "answer": "The cooling water flows around the vapour tube in a separate jacket. The distillate comes from vapour that condensed inside the tube.",
+          "hintZh": "沿玻璃管內的蒸氣追蹤到接收器，再另行追蹤外套管的冷卻水。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "116–132",
+          "unit": 2,
+          "pdfStart": 8
+        },
+        "flow": {
+          "title": "Trace the water in a still",
+          "steps": [
+            "Salty water in flask",
+            "Water vapour leaves",
+            "Vapour cools in condenser",
+            "Liquid distillate collects"
+          ]
+        }
       }
     }
   },
@@ -413,6 +523,38 @@
       "recall": {
         "question": "Why does a treatment works use filtration and disinfection?",
         "answer": "They address different problems: suspended material and harmful microorganisms."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Match each treatment to its target",
+            "Sedimentation and filtration remove suspended particles. Chlorination disinfects the water and can leave a residual disinfectant during distribution. Fluoridation has a different purpose: fluoride helps protect tooth enamel. A question that asks about microbes requires the disinfection step."
+          ],
+          [
+            "Read two treatment diagrams carefully",
+            "A drinking-water works prepares source water for supply. A sewage works treats used water before discharge or further treatment. Identify the incoming water and the destination first, then follow the arrows through the named stages."
+          ]
+        ],
+        "transfer": {
+          "question": "Two tanks are labelled chlorine and fluoride. Which treatment is intended to address remaining microorganisms?",
+          "answer": "Chlorination. Fluoride is added for its dental-health purpose, so it does not replace disinfection.",
+          "hintZh": "題目問的是微生物；分清消毒和保護牙齒兩個目的。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "133–138",
+          "unit": 2,
+          "pdfStart": 12
+        },
+        "flow": {
+          "title": "Follow the treatment stages",
+          "steps": [
+            "Particles settle",
+            "Water passes through filters",
+            "Disinfection controls microbes",
+            "Treated water enters supply"
+          ]
+        }
       }
     }
   },
@@ -494,6 +636,29 @@
       "recall": {
         "question": "Why compare water use over weeks of similar attendance?",
         "answer": "More pupils may use more water. Similar attendance makes the comparison fairer."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Availability and demand",
+            "Most of Earth’s water is salty. Much fresh water is stored as ice or underground, and accessible water is unevenly distributed. A region can experience shortage when demand exceeds its usable supply even if the planet as a whole has abundant water."
+          ],
+          [
+            "Explain pollution through a chain",
+            "Link a source to a pollutant and then to an effect. Excess nutrients entering a pond can increase algal growth. When organic matter decays, decomposers use oxygen, leaving less for aquatic animals. Repairing a leak conserves water; preventing a discharge addresses pollution."
+          ]
+        ],
+        "transfer": {
+          "question": "A town fixes leaking pipes and diverts polluted wastewater to treatment. Which action helps fish in a receiving stream most directly?",
+          "answer": "Diverting the wastewater reduces the pollutant load entering the stream. Fixing leaks addresses avoidable consumption of clean water.",
+          "hintZh": "跟着污染物由排放處到河流的路線思考。"
+        },
+        "reading": {
+          "book": "1A",
+          "pages": "139–151",
+          "unit": 2,
+          "pdfStart": 14
+        }
       }
     }
   }

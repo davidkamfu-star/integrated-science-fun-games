@@ -73,6 +73,38 @@
       "recall": {
         "question": "When a moving trolley stops, has its energy disappeared?",
         "answer": "Its kinetic energy has decreased. Energy has been transferred, for example by friction warming the wheels and track."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Read a Sankey diagram",
+            "The width of the incoming arrow represents total energy supplied. Outgoing widths show how that input is shared. Read the arrow labels to decide which output fulfils the device’s purpose. Heating is useful in a kettle but usually unwanted in a motor."
+          ],
+          [
+            "Track energy through a generator",
+            "In a hydroelectric station, water stored high up has gravitational potential energy. Moving water turns a turbine, and a generator transfers energy electrically. Each stage also transfers some energy to the surroundings. For comparisons, convert all values to the same unit first: 1 kJ = 1 000 J."
+          ]
+        ],
+        "transfer": {
+          "question": "An input arrow represents 2 kJ and the useful output is 1 500 J. What fraction of the arrow width should be useful?",
+          "answer": "Convert 2 kJ to 2 000 J. The useful share is 1 500 ÷ 2 000 = 0.75, so it should take three quarters of the input width.",
+          "hintZh": "先把 kJ 化成 J，再用有用輸出除以總輸入。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "92–114",
+          "unit": 5,
+          "pdfStart": 2
+        },
+        "flow": {
+          "title": "Follow energy through a dam",
+          "steps": [
+            "Stored water at height",
+            "Moving water",
+            "Turbine rotates",
+            "Generator supplies electricity"
+          ]
+        }
       }
     }
   },
@@ -154,6 +186,29 @@
       "recall": {
         "question": "Which mechanism transfers energy from the Sun across space to Earth?",
         "answer": "Radiation, because electromagnetic waves can travel through a vacuum."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Follow a convection loop",
+            "Heating from below produces warmer, less dense fluid that rises. Cooler fluid moves in to replace it. Heating a tank from the top tends to leave the warmer, less dense layer at the top, so circulation throughout the tank is weaker."
+          ],
+          [
+            "Explain a design using surfaces",
+            "Under comparable conditions, dull dark surfaces are generally better absorbers and emitters of thermal radiation than shiny polished metal. An insulating handle slows conduction. A lid reduces energy transfer by evaporation and bulk air movement. Give a mechanism for each feature separately."
+          ]
+        ],
+        "transfer": {
+          "question": "Two identical warm metal cans, one dull black and one polished, stand in the same cool room. Which surface normally emits radiation faster?",
+          "answer": "The dull black surface, when both are at the same temperature. Keep size, contents and surroundings the same when comparing cooling.",
+          "hintZh": "比較輻射前，先確定兩物體的面積和溫度相同。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "115–134",
+          "unit": 5,
+          "pdfStart": 14
+        }
       }
     }
   },
@@ -235,6 +290,29 @@
       "recall": {
         "question": "Does a rechargeable battery create a renewable energy source?",
         "answer": "A battery stores energy supplied to it. Whether that energy came from a renewable source depends on how it was generated."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Trace each source to electricity",
+            "A solar cell transfers light energy directly to electrical energy. In a wind turbine or hydroelectric station, moving air or water turns a generator. Biomass stores chemical energy in recently grown material. Nuclear fuel provides energy but has a finite supply."
+          ],
+          [
+            "Evaluate with a stated criterion",
+            "Distinguish renewability from pollution, reliability and land use. A dam may supply renewable energy and also flood habitat. Wind power uses no fuel during generation but output changes with wind speed. Answer “evaluate” by naming both a benefit and a limitation relevant to the site."
+          ]
+        ],
+        "transfer": {
+          "question": "A pupil says a renewable station must have no environmental cost. Use a dam to evaluate this claim.",
+          "answer": "Rainfall can replenish its water supply, making it renewable. A reservoir can still flood habitats and change river flow.",
+          "hintZh": "分別回答「能否補充能源」及「對棲息地有甚麼影響」。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "135–154",
+          "unit": 5,
+          "pdfStart": 22
+        }
       }
     }
   }

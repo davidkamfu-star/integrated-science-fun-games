@@ -74,6 +74,29 @@
       "recall": {
         "question": "In a Brownian-motion observation, are the visible specks individual air molecules?",
         "answer": "No. They are larger particles whose irregular motion gives indirect evidence of collisions with air molecules."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Read an atom-and-molecule model",
+            "Matter has mass and occupies space. Atoms are building blocks of matter. A molecule contains bonded atoms. In a model, identical symbols mean the same element. Two oxygen atoms bonded together form an oxygen molecule; bonded hydrogen and oxygen atoms can form a water molecule."
+          ],
+          [
+            "Separate a model from an observation",
+            "Dots in a diagram stand for particles too small to see individually in an ordinary school microscope. Spaces between dots represent separation, not another material drawn as white paint. Use random motion to explain how particles spread without a person stirring them."
+          ]
+        ],
+        "transfer": {
+          "question": "A diagram has five separate pairs of identical joined circles. How many molecules and atoms does it represent?",
+          "answer": "Five molecules, each containing two atoms: ten atoms in total. Since all circles represent the same element, each molecule contains one type of atom.",
+          "hintZh": "先數相連的小組，再數每組內的原子。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "164–177",
+          "unit": 6,
+          "pdfStart": 2
+        }
       }
     }
   },
@@ -160,6 +183,29 @@
       "recall": {
         "question": "When a liquid changes shape, do its individual particles change shape?",
         "answer": "No. The particles move past one another and change their arrangement."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Translate a particle picture into a property",
+            "In a simple crystalline solid diagram, draw close particles in a regular array. In a liquid, draw close particles without a fixed pattern. In a gas, spread them far apart through the full container. For a change of state in a closed sample, keep the particle count and identity consistent."
+          ],
+          [
+            "Explain shape and volume separately",
+            "A liquid takes the shape of the lower part of a container because neighbours can exchange positions. Its volume changes little under pressure because gaps are small. A gas fills the available space because its particles travel between collisions throughout the container."
+          ]
+        ],
+        "transfer": {
+          "question": "A pupil draws liquid particles only half as large as the particles of the same solid. What should the pupil redraw?",
+          "answer": "Keep the particle size and count. Change the arrangement and show particles moving past nearby neighbours.",
+          "hintZh": "同一物質改變狀態時，比較粒子的排列和移動方式。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "178–185",
+          "unit": 6,
+          "pdfStart": 4
+        }
       }
     }
   },
@@ -242,6 +288,29 @@
       "recall": {
         "question": "How can you explain a smaller-than-expected final volume without losing mass?",
         "answer": "Particles can arrange more closely when mixed. The amount of matter remains the same."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Distinguish dissolving from melting",
+            "Melting changes a solid into its own liquid by a change of state. Dissolving disperses solute particles among solvent particles. A salt crystal disappears from sight in water, although the dissolved material is still present and can be recovered by removing the water."
+          ],
+          [
+            "Draw the mixture before and after",
+            "Use separate symbols for solvent and solute. Before mixing, show the solute grouped together. Afterwards, distribute the same number of solute symbols through the solvent. Keep a key. An apparent decrease in total volume can occur as the particles pack differently."
+          ]
+        ],
+        "transfer": {
+          "question": "An animation shows eight solute dots before mixing and only four after a closed sample has dissolved. What is wrong?",
+          "answer": "The missing dots incorrectly suggest loss of matter. Show all eight dispersed among the solvent particles.",
+          "hintZh": "封閉容器內物質沒有流失；重畫前後先數清粒子。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "186–193",
+          "unit": 6,
+          "pdfStart": 6
+        }
       }
     }
   },
@@ -323,6 +392,29 @@
       "recall": {
         "question": "A pupil draws larger particles in a heated metal rod. What should change in the drawing?",
         "answer": "Keep particle size the same and slightly increase the average spacing."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Use mass and volume together",
+            "When a sealed sample expands, the mass is unchanged and the volume increases. Its average density therefore decreases. Cooling usually produces the reverse change. Say what happens to the spaces between particles so your explanation matches the observation."
+          ],
+          [
+            "Explain differential expansion",
+            "Two different metals can expand by different amounts for the same temperature rise. If bonded into a strip, the metal that would expand more lies on the longer, outside curve when heated. This bending can operate a temperature-sensitive switch."
+          ]
+        ],
+        "transfer": {
+          "question": "A sealed metal block expands slightly when warmed. A pupil predicts it must weigh more because it looks bigger. What stays constant?",
+          "answer": "The mass remains the same because no material entered. With a larger volume, its density is lower.",
+          "hintZh": "體積、質量、密度是三個不同的量。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "194–204",
+          "unit": 6,
+          "pdfStart": 6
+        }
       }
     }
   },
@@ -404,6 +496,38 @@
       "recall": {
         "question": "Gas is compressed slowly at constant temperature. Must its particles become larger?",
         "answer": "No. The same particles occupy a smaller space and collide with the walls more frequently."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Explain a pressure difference",
+            "Atmospheric pressure comes from collisions of air particles with exposed surfaces and acts in all directions. Normally pressures on opposite sides largely balance. If the pressure on one side falls, the other side can exert a larger force on the same area."
+          ],
+          [
+            "Follow the forces in a drinking straw",
+            "Drawing air from above the liquid lowers pressure inside the straw. Atmospheric pressure on the liquid surface outside is now higher. This pressure difference pushes liquid up the tube. The explanation must identify both regions."
+          ]
+        ],
+        "transfer": {
+          "question": "A suction cup stays against a smooth wall after some air beneath it is removed. What pushes it towards the wall?",
+          "answer": "Outside air pressure is greater than the pressure beneath the cup. The resulting force acts towards the wall.",
+          "hintZh": "分別標示吸盤內外的氣壓，再判斷合力方向。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "205–216",
+          "unit": 6,
+          "pdfStart": 12
+        },
+        "flow": {
+          "title": "Heat gas in a rigid, closed tank",
+          "steps": [
+            "Temperature rises",
+            "Particles move faster on average",
+            "Wall collisions are more forceful and frequent",
+            "Pressure rises"
+          ]
+        }
       }
     }
   },
@@ -486,6 +610,29 @@
       "recall": {
         "question": "Two blocks have equal volume. Which is denser?",
         "answer": "The block with the greater mass, because its mass per unit volume is larger."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Work with different density units",
+            "1 cm³ is one millionth of a cubic metre, while 1 g is one thousandth of a kilogram. Thus 1 g/cm³ = 1 000 kg/m³. Convert to the same units before comparing an object and a liquid. Rearrange the formula when needed: volume = mass ÷ density."
+          ],
+          [
+            "Why a ship can float",
+            "Consider the whole ship, including its air-filled interior. Its mass is spread over a large outer volume, giving a low average density. A solid steel block can sink even though a hull made from the same steel floats. Flooding increases the mass carried within that volume."
+          ]
+        ],
+        "transfer": {
+          "question": "A model hull has mass 240 g and an enclosed outer volume of 400 cm³. Could it float in fresh water?",
+          "answer": "Its average density is 240 ÷ 400 = 0.60 g/cm³, less than fresh water at about 1.0 g/cm³. It can float with part of the hull above the surface.",
+          "hintZh": "用整個船身的質量和外部體積計算平均密度。"
+        },
+        "reading": {
+          "book": "1B",
+          "pages": "217–232",
+          "unit": 6,
+          "pdfStart": 16
+        }
       }
     }
   }

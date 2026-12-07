@@ -77,6 +77,29 @@
       "recall": {
         "question": "What change would you expect when blue litmus is placed in an acidic solution?",
         "answer": "It changes from blue to red."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Recognise examples in context",
+            "Citric acid occurs in citrus fruit and ethanoic acid in vinegar. Common laboratory acids include hydrochloric, sulfuric and nitric acids. Sodium hydroxide solution, aqueous ammonia and limewater are examples of alkalis. Recognise these from written descriptions and indicator results."
+          ],
+          [
+            "Link a use to a property",
+            "An acidic descaler can react with carbonate deposits. Some alkaline cleaners help remove greasy dirt. A product’s name or colour alone does not establish its acidity. Use the supplied test result, chemical name or label as evidence. Never taste or touch an unknown sample to classify it."
+          ]
+        ],
+        "transfer": {
+          "question": "A colourless liquid turns blue litmus red. Can you name which of hydrochloric acid and vinegar it is?",
+          "answer": "Either could give the observation. Litmus supports the acidic classification but cannot identify the acid.",
+          "hintZh": "石蕊的結果能辨別酸鹼性；想想能否分辨兩種不同的酸。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "2–8",
+          "unit": 9,
+          "pdfStart": 2
+        }
       }
     }
   },
@@ -162,6 +185,29 @@
       "recall": {
         "question": "What extra information can universal indicator provide beyond litmus?",
         "answer": "An approximate pH range, read using the supplied colour chart."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Choose a method for the evidence needed",
+            "Some plant pigments change colour with pH and can act as indicators if a reference chart is provided. Universal indicator gives an approximate pH by colour matching. A calibrated pH meter gives a numerical reading and can distinguish smaller differences, including in coloured samples."
+          ],
+          [
+            "Read the scale in the right direction",
+            "At room temperature, lower pH means more acidic and higher pH means more alkaline. Moving from pH 2 to 5 means acidity has decreased, although the solution remains acidic. Crossing pH 7 changes its classification in this school model."
+          ]
+        ],
+        "transfer": {
+          "question": "A red plant extract is mixed with a coloured drink. Why might a calibrated pH meter give a clearer comparison?",
+          "answer": "The drink’s own colour can mask an indicator colour. A pH meter gives a numerical reading without relying on judging the colour.",
+          "hintZh": "原來的液體已有顏色，會怎樣影響比色？"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "9–27",
+          "unit": 9,
+          "pdfStart": 6
+        }
       }
     }
   },
@@ -243,6 +289,29 @@
       "recall": {
         "question": "A pupil says all neutralisation mixtures must finish at pH 7. What is missing?",
         "answer": "The relative amounts matter. An excess of acid or alkali can leave an acidic or alkaline mixture."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Name the salt from both reactants",
+            "In a reaction between an acid and a metal hydroxide, the metal supplies the first part of the salt name. Hydrochloric acid gives a chloride, sulfuric acid a sulfate and nitric acid a nitrate. Water is the other product. Example: nitric acid + potassium hydroxide → potassium nitrate + water."
+          ],
+          [
+            "Follow energy and mass",
+            "Neutralisation can release thermal energy, so the mixture may warm. In a closed system the total mass is conserved. A rise in temperature is evidence of energy transfer; the substances in the mixture determine the products and the final pH."
+          ]
+        ],
+        "transfer": {
+          "question": "Write the word equation for hydrochloric acid reacting with calcium hydroxide.",
+          "answer": "Hydrochloric acid + calcium hydroxide → calcium chloride + water. “Calcium” comes from the hydroxide and “chloride” from the acid.",
+          "hintZh": "先由氫氧化物找出金屬名稱，再由酸決定鹽的另一部分名稱。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "28–44",
+          "unit": 9,
+          "pdfStart": 8
+        }
       }
     }
   },
@@ -324,6 +393,29 @@
       "recall": {
         "question": "Do bubbles alone identify carbon dioxide?",
         "answer": "No. They show a gas is produced. Further evidence such as a positive limewater result is needed to identify it."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Compare two acid reactions",
+            "For school examples such as zinc with dilute hydrochloric acid, the products are a salt and hydrogen. A carbonate reacting with an acid forms a salt, water and carbon dioxide. Both reactions can produce bubbles. Use the starting material and the gas-test evidence to distinguish them."
+          ],
+          [
+            "Explain the damage to a building",
+            "Marble and limestone contain calcium carbonate. Acid can convert this material into other substances. Carbon dioxide can escape and soluble products can be washed away. Repeated loss of surface material can blur a carving or inscription."
+          ]
+        ],
+        "transfer": {
+          "question": "Two reports both describe bubbles with dilute hydrochloric acid. One sample is zinc and the other chalk. Which report should mention carbon dioxide?",
+          "answer": "The chalk report, because chalk contains calcium carbonate. Zinc reacts in this example to give zinc chloride and hydrogen.",
+          "hintZh": "從反應物判斷：哪個樣本含碳酸鹽？"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "45–55",
+          "unit": 9,
+          "pdfStart": 12
+        }
       }
     }
   },
@@ -401,6 +493,38 @@
       "recall": {
         "question": "Why can a lake far from a power station be affected by its emissions?",
         "answer": "Winds can carry the gases or their reaction products before acidic deposition reaches the lake."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Explain why ordinary rain is already slightly acidic",
+            "Carbon dioxide dissolves in rainwater and forms a weakly acidic solution. A common school reference is pH about 5.6 for unpolluted rain. Use the threshold supplied in the question. Rain with pH just below 7 does not automatically meet the acid-rain criterion."
+          ],
+          [
+            "Follow a pollutant to an effect",
+            "Sulfur dioxide or nitrogen oxides released during combustion can form acids in the atmosphere. Deposition can acidify lakes and soils and weather carbonate stone. Choose a specific effect and name the material or organism affected."
+          ]
+        ],
+        "transfer": {
+          "question": "Rain P has pH 6.1 and rain Q has pH 4.8. Using the 5.6 threshold, how can both be acidic but only one be acid rain?",
+          "answer": "Both have pH below 7. Only Q is below the stated acid-rain threshold of 5.6.",
+          "hintZh": "分開比較兩條界線：中性的 pH 7，以及題目所定的酸雨界線。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "56–62",
+          "unit": 9,
+          "pdfStart": 14
+        },
+        "flow": {
+          "title": "Link an emission to a habitat",
+          "steps": [
+            "Pollutant gas released",
+            "Acids form in the atmosphere",
+            "Acidic deposition reaches lake",
+            "Lake pH may fall"
+          ]
+        }
       }
     }
   },
@@ -482,6 +606,29 @@
       "recall": {
         "question": "Can you judge which bottle is corrosive from its colour alone?",
         "answer": "No. Use the label and hazard information for the particular chemical and concentration."
+      },
+      "deeper": {
+        "sections": [
+          [
+            "Concentration and corrosive hazard",
+            "Two solutions with the same chemical name can have different concentrations. More concentrated corrosive products may cause more severe damage on contact. Use the hazard pictogram and product instructions for the actual sample. A neutral-looking colour gives no safety information."
+          ],
+          [
+            "Read a household label",
+            "Products have instructions for intended use, precautions and storage. Keep the original labelled container. Do not mix cleaning products: they can react and release hazardous substances. For a school scenario involving a spill, alert the teacher and follow the stated school procedure."
+          ]
+        ],
+        "transfer": {
+          "question": "Why is moving an unlabelled cleaner into a drinks bottle especially risky?",
+          "answer": "Someone could mistake it for a drink, and its hazard information and instructions are lost. Retaining the original label helps prevent exposure.",
+          "hintZh": "考慮別人會怎樣辨認飲品瓶，以及原有標籤提供哪些資料。"
+        },
+        "reading": {
+          "book": "2B",
+          "pages": "63–69",
+          "unit": 9,
+          "pdfStart": 14
+        }
       }
     }
   }

@@ -14,7 +14,14 @@ test('all textbook topics open complete notes with a worked example and a separa
       assert.ok(n.explain.every(p=>p.trim()),m.id);
       assert.ok(n.table.length>=3 && n.table[0].length>=2,m.id);
       assert.ok(n.table.every(row=>row.length===n.table[0].length && row.every(cell=>cell.trim())),m.id);
-      for(const q of [n.example,n.recall]){
+      const {sections,reading,transfer}=n.deeper;
+      assert.equal(sections.length,2,m.id);
+      assert.ok(sections.every(([title,body])=>title.trim() && body.trim()),m.id);
+      assert.match(reading.book,/^[12][AB]$/);
+      assert.equal(reading.unit,unit.id);
+      assert.ok(reading.pdfStart>=2,m.id);
+      assert.ok(transfer.hintZh.trim(),m.id);
+      for(const q of [n.example,n.recall,transfer]){
         assert.ok(q.question.trim() && q.answer.trim(),m.id);
         assert.ok(!questions.has(q.question),m.id);
         assert.ok(![lesson.exam.stem,lesson.retest.stem].includes(q.question),m.id);
@@ -25,5 +32,5 @@ test('all textbook topics open complete notes with a worked example and a separa
       assert.ok(!html.includes('undefined')&&!html.includes('NaN'),m.id);
     }
   }
-  assert.equal(questions.size,124);
+  assert.equal(questions.size,186);
 });
