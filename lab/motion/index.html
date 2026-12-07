@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catch the stopped trolley · Science Hub</title><link rel="icon" href="../../assets/favicon.svg"><link rel="stylesheet" href="../melting/replay/replay.css">
+<style>.track{display:block;width:100%;height:auto;background:#eaf3ef}.journey{padding:18px}.journey .panel{margin-top:10px}.number{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.number input{width:7em;padding:9px;font:inherit;border:1px solid #9eadc3;border-radius:6px}.panel svg.trackplot{max-height:200px}</style>
+<script type="module" src="./motion.js"></script></head>
+<body><header><nav><a href="../../">Science Hub</a><a href="../../arcade/">Chapter games</a></nav></header><main>
+<p class="unit">Unit 11.1 · Motion</p><h1>Catch the stopped trolley</h1>
+<p class="intro">The trolley stops once before it reaches the finish. Use the replay to prove when it stopped and work out how fast it moved afterwards.</p>
+<div class="console"><section class="experiment"><div class="label"><h2>Test track</h2><span>Distance travelled in metres</span></div>
+<svg class="track" viewBox="0 0 600 210" role="img" aria-label="Trolley on a straight track, viewed at an angle">
+<rect width="600" height="210" fill="#e7f1e9"/><path d="M0 85H600V210H0Z" fill="#cbdfd4"/>
+<path d="M18 154L559 154L590 101H50Z" fill="#b2c4ce" stroke="#51697c"/><g id="sleepers"></g><path d="M29 140H568M44 115H582" fill="none" stroke="#43566b" stroke-width="4"/>
+<g id="trolley"><g fill="#26354b"><circle cx="-17" cy="-4" r="6"/><circle cx="18" cy="-4" r="6"/></g><path d="M-27 -24L-12 -36H39L25 -24Z" fill="#ffdc82"/><path d="M25 -24L39 -36V-16L25 -4Z" fill="#b57722"/><path d="M-27 -24H25V-4H-27Z" fill="#e9a933"/><path d="M-8 -14H9" stroke="#453a32" stroke-width="3"/></g><g id="markers" fill="#283e4e" font-size="12" text-anchor="middle"></g></svg>
+<div class="meters"><div>Lab time <b id="moment">0 s</b></div><div>Distance travelled <b id="distance">0 m</b></div></div>
+<div class="timeline"><label for="time">Replay the journey</label><input type="range" id="time" min="0" max="10" step=".1" value="0">
+<div class="actions"><button id="play">Play journey</button><button class="gold" id="capture">Save this moment</button></div><p id="time-help">Move the slider to compare what the trolley and the graph do at the same moment.</p></div></section>
+<section class="panel"><h2>Distance–time graph</h2><svg class="trackplot" viewBox="0 0 310 190" role="img" aria-label="Graph of distance travelled against time, up to the selected moment">
+<g fill="none" stroke="#c9d6df"><path d="M38 20V150H286M38 90H286M38 30H286"/></g><g font-size="11" fill="#34465c"><text x="7" y="14">Distance (m)</text><text x="22" y="154">0</text><text x="15" y="94">10</text><text x="15" y="34">20</text><text x="35" y="167">0</text><text x="155" y="167">5</text><text x="273" y="167">10</text><text x="135" y="184">Time (s)</text></g><path id="line" fill="none" stroke="#2458b4" stroke-width="3"/><circle id="cursor" r="5" fill="#efac38" stroke="#382b13"/></svg>
+<details><summary>Word help · 繁中提示</summary><p lang="zh-HK">路程是小車已走過的距離。時間繼續，但路程不變，代表小車停了下來。某一段的速率等於該段路程除以該段所用時間。</p></details></section></div>
+<section class="evidence"><h2>Prove it stopped</h2><p>Save two different times at which the trolley is at the same distance.</p><ol id="readings"></ol><p id="feedback" role="status">Play the journey or drag the slider to start collecting evidence.</p>
+<form id="speed" hidden><h3>Now calculate its speed</h3><p id="question"></p><div class="number"><label for="answer">Speed</label><input id="answer" type="number" step="any" min="0" required> m/s <button>Check speed</button></div></form>
+<div id="finish" hidden><a class="primary" href="../../revision/#11.1/exam">Try a new exam question</a> <a href="../../revision/#11.1/retest">Try the written retest</a></div>
+<button id="restart" class="plain">Try a different journey</button></section></main></body></html>

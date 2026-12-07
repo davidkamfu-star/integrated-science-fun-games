@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catch the melting plateau · Science Hub</title>
+<link rel="icon" href="../../../assets/favicon.svg"><link rel="stylesheet" href="replay.css">
+<script type="module" src="replay.js"></script>
+</head>
+<body>
+<header><nav><a href="../../../">Science Hub</a><a href="../../../arcade/">Chapter games</a></nav></header>
+<main>
+<p class="unit">Unit 2.1 · Water</p><h1>Catch the melting plateau</h1>
+<p class="intro">Can ice keep melting while the thermometer stays still? Find two moments that prove your answer.</p>
+<div class="console">
+<section class="experiment" aria-labelledby="bench-title"><div class="label"><h2 id="bench-title">Your beaker</h2><span id="view-name">Side view</span></div>
+<div class="stage" id="stage"><div id="drawing"></div><output id="thermometer">−10.0 °C</output></div>
+<div class="meters"><div>Ice left <b id="ice">50.0 g</b></div><div>Liquid water <b id="liquid">0.0 g</b></div><div>Heater <b>100 W</b></div></div>
+<div class="timeline"><label for="time">Heating time <output id="clock" for="time">0 s</output></label>
+<input type="range" min="0" max="194" step="1" value="0" id="time" aria-describedby="time-help">
+<div class="actions"><button id="play">Play heating</button><button class="gold" id="capture">Save this reading</button></div>
+<p id="time-help">Drag time backwards or forwards. Pause to inspect a moment.</p></div></section>
+<section class="observations" aria-label="What changes over time">
+<div class="panel"><h2>Inside the sample</h2><svg id="particles" viewBox="0 0 340 105" role="img" aria-label="Model of water particles"></svg><p id="particle-note"></p>
+<details><summary>Word help · 繁中提示</summary><p lang="zh-HK">每點代表一個水分子。固態時，分子在固定位置附近振動。熔化後，分子仍然接近，但可以互相滑過。</p></details></div>
+<div class="panel"><h2>Heating curve</h2><svg id="curve" viewBox="0 0 340 136" role="img" aria-label="Temperature against heating time, up to the selected moment">
+<g fill="none" stroke="#cbd7e4"><path d="M42 17V104H322"/><path d="M42 60H322" stroke-dasharray="3 4"/></g>
+<g fill="#42536c" font-size="10"><text x="7" y="14">°C</text><text x="18" y="23">10</text><text x="24" y="64">0</text><text x="9" y="108">−10</text><text x="39" y="119">0</text><text x="174" y="119">100</text><text x="305" y="119">200</text><text x="143" y="133">Time (s)</text></g>
+<path id="trace" fill="none" stroke="#2458b4" stroke-width="3"/><circle id="cursor" r="5" fill="#e88714" stroke="#382b13"/></svg></div></section>
+</div>
+<section class="evidence"><h2>Your evidence</h2><p>Save two readings with <strong>both ice and water present</strong>. Find different ice masses at the same temperature.</p>
+<ol id="readings"></ol><p id="feedback" role="status">Start by playing the heating sequence or moving the time slider.</p>
+<div id="explain" hidden><h3>Where did the energy go between your readings?</h3><div class="choices"><button data-verdict="hot">It made the water hotter.</button><button data-verdict="melt">It changed some ice into liquid water.</button><button data-verdict="off">The heater stopped supplying energy.</button></div></div>
+<div id="finish" hidden><p id="result"></p><a class="primary" href="../../../revision/#2.1/guide">Write a guided answer</a> <a href="../../../revision/#2.1/exam">Try a new exam question</a></div>
+<button class="plain" id="again" hidden>Clear readings and try again</button></section>
+<p class="foot">Model of 50 g of pure ice at normal atmospheric pressure. The heater supplies energy throughout. Moving the slider replays the same run. The particle picture shows arrangement and movement on a simplified scale.</p>
+</main></body></html>

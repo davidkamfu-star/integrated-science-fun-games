@@ -39,8 +39,8 @@ function home() {
       <h1>Science<br><em>revision.</em></h1><p class="intro-text">Learn the concept, practise with a guide, then write an exam answer on your own.</p>
       <div class="front-links"><a class="cta" href="./revision/">Browse topics <span aria-hidden="true">→</span></a><a href="./arcade/">Play a chapter game</a></div>
     </div>
-    <a class="feature" href="./revision/#2.1/guide"><img src="./assets/melting-studio.webp" alt="Ice melting in a beaker with a thermometer" width="1150" height="767">
-      <div class="feature-caption"><div><small>Featured lesson · Water 2.1</small><strong>The melting plateau</strong></div><span aria-hidden="true">→</span></div>
+    <a class="feature" href="./lab/melting/replay/"><img src="./assets/melting-studio.webp" alt="Ice melting in a beaker with a thermometer" width="1150" height="767">
+      <div class="feature-caption"><div><small>Interactive lab · Water 2.1</small><strong>Catch the melting plateau</strong></div><span aria-hidden="true">→</span></div>
     </a>
   </section>`+examPicker()+
     '<section class="atlas"><div class="section-heading"><h2>Explore by unit</h2><span>'+units.length+' units · '+missions.length+' topics</span></div><div class="atlas-grid">'+cards+'</div></section>'+

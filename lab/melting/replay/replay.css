@@ -1,0 +1,18 @@
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{font:100%/1.5 "DM Sans",system-ui,sans-serif;color:#182943;background:#f8f8f2}
+body{margin:0}nav,main{max-width:1130px;margin:auto;padding:0 clamp(16px,4vw,48px)}
+header{border-bottom:1px solid #cbd3d6}nav{display:flex;justify-content:space-between;align-items:center;min-height:56px}nav a:first-child{font-size:1.2rem;font-weight:800;text-decoration:none;color:#192946}
+a{color:#24499c;font-weight:700}h1,h2,h3,p{margin:0}h1{font-size:clamp(2rem,5vw,4rem);line-height:1.03;letter-spacing:-.055em}h2{font-size:1.18rem;letter-spacing:-.03em}h3{font-size:1rem;margin:12px 0}
+.unit{color:#285196;font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;font-weight:750;margin:28px 0 5px}.intro{margin:10px 0 20px;max-width:65ch}
+.console{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}
+.experiment,.panel,.evidence{border:1px solid #cad4d9;border-radius:16px;background:#fff;overflow:hidden}.observations{display:grid;align-content:start;gap:12px}.panel,.evidence{padding:16px 20px}
+.label,.meters,.actions,.timeline label,.choices{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.label,.timeline label{justify-content:space-between}.label{padding:12px 18px}.label span,.foot,#time-help,details{font-size:.86rem;color:#4a5c71}
+.stage{position:relative;height:clamp(180px,23vw,265px);background:#e2eee8;overflow:hidden}.stage canvas,#drawing,#drawing svg{position:absolute;inset:0;width:100%;height:100%}.stage canvas{touch-action:none}.stage output{position:absolute;top:10px;left:12px;background:#152c50;color:white;padding:5px 10px;border-radius:7px;font-variant-numeric:tabular-nums;pointer-events:none}
+.meters{justify-content:space-around;padding:7px 10px;background:#e8f1fa;font-size:.8rem}.meters b{display:block;font-size:1rem;font-variant-numeric:tabular-nums}
+.timeline{padding:12px 18px}.timeline label{font-weight:700}.timeline input{width:100%;margin:6px 0;min-height:32px;accent-color:#2852ab}
+button,.primary{font:inherit;font-size:.95rem;font-weight:700;border:1px solid #adbdd2;border-radius:8px;padding:9px 12px;cursor:pointer;color:#193561;background:#f4f7fb}
+#play,.primary{background:#274ba4;border-color:#274ba4;color:white}.gold{background:#ffda7c;border-color:#dfbc60;color:#342b19}.actions{margin:1px 0 6px}.primary{display:inline-block;text-decoration:none;margin:5px 10px 0 0}
+.panel svg{display:block;width:100%;height:auto;max-height:144px}.panel p,.evidence p,.evidence li{font-size:.96rem}.panel p{margin-top:5px}summary{cursor:pointer;margin:6px 0}
+.evidence{margin-top:16px}.evidence>p{margin-top:6px}.evidence ol{margin:8px 0;padding-left:26px}.evidence li{padding:3px}.plain{background:white;font-size:.8rem;margin-top:12px}
+#feedback{border-left:4px solid #36837b;padding:7px 10px;background:#e8f4ef}.foot{margin:16px 0 32px;max-width:85ch}
+:focus-visible{outline:3px solid #9b5300;outline-offset:3px}@media(max-width:690px){.console{grid-template-columns:1fr}.panel{padding:12px 15px}.unit{margin-top:17px}.choices{align-items:stretch;flex-direction:column}.stage{height:195px}}

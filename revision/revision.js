@@ -58,14 +58,16 @@ function terms(lesson){
   return '<details class="term"><summary>Key words · 繁中提示</summary><p lang="zh-HK">'+esc(lesson.terms)+'</p></details>';
 }
 function learn(m,l){
-  let lab=m.id==='2.1'?button('../lab/melting/','Collect melting readings in the lab'):'';
+  let lab=m.id==='2.1'?button('../lab/melting/replay/','Play the melting time challenge') + button('../lab/melting/','Run the full lab'):m.id==='11.1'?button('../lab/motion/','Play the trolley time challenge'):'';
   return '<section class="card"><h2>Quick check</h2><p><strong>'+esc(m.title)+'</strong></p><p>'+esc(m.prompt)+'</p>'+button('../#mission-'+m.id,'Open the evidence and try the mission')+'</section><section class="card"><h2>What to remember</h2><p>'+esc(l.concept)+'</p>'+terms(l)+'<div class="actions">'+button(url(m.id,'guide'),'Try guided practice',true)+lab+'</div></section><p class="meta">Textbook §'+m.id+' · Printed pp. '+m.printed+' · Unit PDF pp. '+m.pdf+'</p>';
 }
 function labPair(){
   try{
-    const a=JSON.parse(localStorage.getItem('integrated-science-lab-2.1-badge-v1'));
-    const pair=a?.evidence;
-    if(a?.version===1 && Array.isArray(pair)&&pair.length===2 && pair.every(r=>r.heater&&[r.time,r.ice,r.temp].every(Number.isFinite)&&Math.abs(r.temp)<.05) && pair[1].time>pair[0].time && pair[0].ice>pair[1].ice)return pair.map(r=>({t:Number(r.time.toFixed(1)),ice:r.ice.toFixed(1)}));
+    for(const key of ['science-melting-replay-evidence-v1','integrated-science-lab-2.1-badge-v1']){
+      const a=JSON.parse(localStorage.getItem(key));
+      const pair=a?.evidence;
+      if(a?.version===1 && Array.isArray(pair)&&pair.length===2 && pair.every(r=>r.heater&&[r.time,r.ice,r.temp].every(Number.isFinite)&&Math.abs(r.temp)<.05) && pair[1].time>pair[0].time && pair[0].ice>pair[1].ice)return pair.map(r=>({t:Number(r.time.toFixed(1)),ice:r.ice.toFixed(1)}));
+    }
   }catch{/* Sample data are available to everyone. */}
   return null;
 }
