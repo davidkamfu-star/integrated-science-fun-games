@@ -1,4 +1,4 @@
-import {notePage} from './notes.js?v=depth1';
+import {notePage} from './notes.js?v=study2';
 import {unitIcon} from '../assets/unit-icons.js';
 import {units} from '../assets/fieldbook-data.js';
 import {graph} from './figures.js';
@@ -18,7 +18,7 @@ let active=null;
 
 async function bank(n){
   if(!banks.has(n)){
-    const request=fetch('./units/'+n+'.json?v=depth1').then(r=>{
+    const request=fetch('./units/'+n+'.json?v=study2').then(r=>{
       if(!r.ok)throw Error('Missing unit');return r.json();
     }).catch(err=>{banks.delete(n);throw err;});
     banks.set(n,request);
@@ -182,6 +182,19 @@ root.addEventListener('input',e=>{
 root.addEventListener('click',e=>{
   const btn=e.target.closest('button');if(!btn)return;
   const action=btn.dataset.action;if(action==='retry'){route();return;}
+  if(btn.dataset.noteJump && active?.mode==='learn'){
+    const target=document.getElementById(btn.dataset.noteJump);
+    const material=root.querySelector('#note-material');
+    if(material.hidden && material.contains(target)){
+      material.hidden=false;
+      const cover=root.querySelector('.cover-notes');
+      cover.textContent='Hide notes';
+      cover.setAttribute('aria-expanded','true');
+    }
+    target?.focus({preventScroll:true});
+    target?.scrollIntoView({block:'start'});
+    return;
+  }
   if(action==='cover-notes' && active?.mode==='learn'){
     const material=root.querySelector('#note-material');
     material.hidden=!material.hidden;

@@ -100,6 +100,61 @@
           "unit": 3,
           "pdfStart": 2
         }
+      },
+      "study": {
+        "title": "Look for evidence over time",
+        "paragraphs": [
+          "Living things can be hard to recognise in a single photograph. In dormant seeds, some life processes occur very slowly. A sequence of observations can show germination, growth and response to conditions. An increase in wet mass alone can also occur in material that simply absorbs water.",
+          "Separate the observation from the life process it supports. A shoot bending towards light shows a directional growth response. A root getting longer over several days gives measurable evidence of growth. Respiration releases energy inside living cells, including cells in roots."
+        ],
+        "question": "A dry sponge and a viable seed both gain mass in water. Which later observation would give stronger evidence that the seed is alive?",
+        "steps": [
+          "Ask whether a non-living object could show the same early change. Both can take up water.",
+          "Look for a coordinated change over time, such as a root emerging and lengthening over several days."
+        ],
+        "answer": "The growing root is stronger evidence of a life process than the initial gain in wet mass.",
+        "check": "Movement caused by pushing or water flow gives little evidence that an object is alive.",
+        "hintZh": "先想死物也能否出現相同變化，再找一項持續數天的生命活動證據。",
+        "reference": {
+          "title": "Recognise a life process from evidence",
+          "rows": [
+            [
+              "Observation",
+              "Life process",
+              "What to notice"
+            ],
+            [
+              "A seedling gains dry mass over days.",
+              "Growth",
+              "An increase in stored material goes beyond temporary water uptake."
+            ],
+            [
+              "A shoot bends towards a window.",
+              "Sensitivity and growth movement",
+              "Light direction affects the direction of growth."
+            ],
+            [
+              "An animal releases urea in urine.",
+              "Excretion",
+              "A waste product of metabolism leaves the body."
+            ],
+            [
+              "A plant takes in minerals through its roots.",
+              "Nutrition",
+              "Materials enter for growth and cell processes."
+            ],
+            [
+              "A plant produces new individuals from seeds.",
+              "Reproduction",
+              "The process produces offspring."
+            ],
+            [
+              "Root cells use oxygen and release carbon dioxide.",
+              "Aerobic respiration",
+              "Energy is released from food inside living cells."
+            ]
+          ]
+        }
       }
     }
   },
@@ -213,6 +268,56 @@
             "Evidence supports a fern"
           ]
         }
+      },
+      "study": {
+        "title": "Classify an unfamiliar animal by features",
+        "paragraphs": [
+          "Use characteristics shared within the group. Mammals have hair at some stage and females produce milk. Birds have feathers. A backbone places an animal among vertebrates, but many vertebrate groups have one. Use a second feature to narrow the group.",
+          "Habitat is a poor first test for these groups. Mammals, fish and some reptiles all live in water. For plants, distinguish a flowering structure or spores from general appearance. A fern has vascular tissue and reproduces by spores, whereas moss lacks true vascular tissue."
+        ],
+        "question": "An unknown animal has a backbone, lives at sea, breathes air and feeds its young milk. Which feature best supports its vertebrate group?",
+        "steps": [
+          "Use the backbone to identify the wider group. It narrows the search to vertebrates.",
+          "Find the feature that separates mammals from the other vertebrate groups in this question."
+        ],
+        "answer": "It is a mammal because females feed milk to their young. Living in the sea alone cannot distinguish mammals from fish.",
+        "check": "A useful distinguishing feature must separate the candidate groups in the key.",
+        "hintZh": "先問「哪些組別都有這個特徵？」再選出能把目標組別分開的特徵。",
+        "reference": {
+          "title": "Distinguish the five vertebrate groups",
+          "rows": [
+            [
+              "Group",
+              "Feature to look for",
+              "Reason the habitat may mislead"
+            ],
+            [
+              "Fish",
+              "Fins and gills in a typical adult",
+              "Living in water alone also fits whales."
+            ],
+            [
+              "Amphibians",
+              "Usually moist skin, with many species developing from aquatic larvae",
+              "Adults of many species live on land too."
+            ],
+            [
+              "Reptiles",
+              "Dry skin with scales",
+              "Some reptiles spend much of their lives in water."
+            ],
+            [
+              "Birds",
+              "Feathers",
+              "A penguin is a bird even though it cannot fly."
+            ],
+            [
+              "Mammals",
+              "Hair at some stage, and milk for young",
+              "Bats fly and whales swim."
+            ]
+          ]
+        }
       }
     }
   },
@@ -316,6 +421,21 @@
           "unit": 3,
           "pdfStart": 10
         }
+      },
+      "study": {
+        "title": "Write a choice someone else can use",
+        "paragraphs": [
+          "At each branch, offer two opposite statements about the same observable feature. “Edge smooth” and “edge toothed” can work if every sample has one of these states. A pair such as “large” and “green” overlaps and may send one specimen down both paths.",
+          "Test the finished key with every named specimen. Start at the first choice each time. Each route should lead to exactly one name. If two names remain together, look for a new feature shared by only one of them."
+        ],
+        "question": "Leaf P has a smooth edge. Q and R have toothed edges. Q has one leaflet and R has three. Give a two-stage key.",
+        "steps": [
+          "First separate P using the edge. Smooth leads to P. Toothed leads to the second choice.",
+          "Separate the two remaining leaves using leaflet number. Follow both paths to check the labels."
+        ],
+        "answer": "1. Smooth edge → P. Toothed edge → go to 2. 2. One leaflet → Q. Three leaflets → R.",
+        "check": "A key identifies specimens from the supplied set. A decision that works for this set may need revision when a new specimen is added.",
+        "hintZh": "每個分岔比較同一特徵。用全部標本試走一次，看會否走入兩條路。"
       }
     }
   },
@@ -419,6 +539,21 @@
           "unit": 3,
           "pdfStart": 10
         }
+      },
+      "study": {
+        "title": "Trace a change through a food web",
+        "paragraphs": [
+          "An arrow in a food chain points from the food to the organism receiving energy. In grass → grasshopper → frog, a fall in grasshopper numbers reduces one food source for frogs. A food web may show another prey species, so a population prediction should allow for alternatives.",
+          "Biodiversity includes the variety of living things. Counting individuals can hide a loss of species. Two sites can support the same total number of organisms but differ greatly in the number of species represented. Compare equal areas using similar methods."
+        ],
+        "question": "Survey A finds 12 individuals belonging to four species. An equal-area survey B finds 20 individuals belonging to two species. Which sample has higher species richness?",
+        "steps": [
+          "Count distinct species for richness. The number of individuals measures something else.",
+          "Compare the two counts and keep the conclusion limited to the sampled areas."
+        ],
+        "answer": "Sample A has higher species richness, with four species compared with two in B, even though B has more individuals.",
+        "check": "One unusually abundant species increases a head count without adding another species.",
+        "hintZh": "物種數要數不同種類。同一品種再多十隻，也只是同一物種。"
       }
     }
   }

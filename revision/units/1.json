@@ -101,6 +101,21 @@
           "unit": 1,
           "pdfStart": 2
         }
+      },
+      "study": {
+        "title": "How much can a result tell us?",
+        "paragraphs": [
+          "An observation can be a measurement or a description. Keep the record close to what someone else could check. “The mark moved 8 mm” gives a second group something to measure. “The material absorbed water” proposes a reason and needs a further test.",
+          "An invention can use a discovery without proving a new scientific claim. When judging an invention, decide which outcome matters. A quicker filter might also be more expensive. Measurements can compare speed and cost, while choosing which matters more involves a judgement."
+        ],
+        "question": "A pupil compares two lunch bags. After an hour the ice in bag P has lost 8 g and the ice in Q has lost 17 g. Does this establish that P is always better?",
+        "steps": [
+          "Identify what was measured. The two masses describe how much ice melted over the same time.",
+          "Limit the inference. Check that starting masses and surroundings matched, and repeat under other conditions before generalising."
+        ],
+        "answer": "Under these test conditions less ice melted in P. These readings support testing P further as an insulator.",
+        "check": "Two readings from one comparison cannot establish what happens under every condition.",
+        "hintZh": "把親眼見到或量到的結果寫在前面，再說這些結果支持哪一個推論。"
       }
     }
   },
@@ -215,6 +230,21 @@
             "Repeat and compare"
           ]
         }
+      },
+      "study": {
+        "title": "Plan a test another class could repeat",
+        "paragraphs": [
+          "Turn a broad question into two named quantities. For a paper spinner, “How does wing length affect fall time?” tells you what to change and what to time. Specify the start and finish of the timing so that different pupils measure the same interval.",
+          "List factors that could also change fall time, such as release height and paper type. Repeat each wing length to see how much times vary. Repetition helps with random variation. A stopwatch that runs slow will affect every repeat."
+        ],
+        "question": "Wing P falls in 1.2, 1.4 and 1.3 s. Wing Q falls in 1.6, 1.5 and 1.7 s. Compare the results.",
+        "steps": [
+          "Find typical values. P averages (1.2 + 1.4 + 1.3) ÷ 3 = 1.3 s. Q averages 1.6 s.",
+          "Use the direction of the difference. Q takes longer to cover the same height."
+        ],
+        "answer": "For these spinners, Q took 0.3 s longer on average to fall from the same height.",
+        "check": "“Time” on its own is too vague for a dependent variable. State the time from release to landing.",
+        "hintZh": "先寫「改變甚麼、量度甚麼」，再找出另一個也會影響結果的因素。"
       }
     }
   },
@@ -320,6 +350,21 @@
           "unit": 1,
           "pdfStart": 6
         }
+      },
+      "study": {
+        "title": "Read a hazard in context",
+        "paragraphs": [
+          "A hazard is something that could cause harm. Risk depends on the situation, including whether someone could be exposed. A splash hazard matters when an open container is carried past other pupils. Eye protection addresses splashes to the eyes. A clear route reduces the chance of a collision.",
+          "The fire triangle links fuel, oxygen and sufficient heat. A safety diagram may ask which part a control affects. In a school incident, alert the teacher immediately and follow the laboratory’s instructions. Use the triangle to explain a diagram rather than to choose an emergency response yourself."
+        ],
+        "question": "A diagram shows a closed container of flammable liquid on a bench beside a heat source. Explain why the position matters.",
+        "steps": [
+          "Read the label. Flammable describes material that can catch fire readily.",
+          "Link position to the fire triangle. A nearby heat source introduces a possible source of ignition."
+        ],
+        "answer": "The liquid is a fuel. Keeping it away from ignition sources reduces the chance of a fire.",
+        "check": "“Be careful” names no hazard and gives no reason for the precaution.",
+        "hintZh": "從標籤認出危害，再說明現場哪個條件令危險增加。"
       }
     }
   },
@@ -424,6 +469,56 @@
           "pages": "40–71",
           "unit": 1,
           "pdfStart": 12
+        }
+      },
+      "study": {
+        "title": "Read a scale with an offset",
+        "paragraphs": [
+          "Find the difference between two numbered marks. Count the gaps between them and divide. Ten gaps from 20 to 30 mL mean 1 mL per gap. For water in a measuring cylinder, bring your eye level with the bottom of the curved surface to avoid parallax.",
+          "Choose an instrument whose range includes the expected value and whose graduations resolve the difference you need. A beaker is useful for holding liquid. A measuring cylinder with fine graduations lets you compare small volume differences. In a diagram, label the quantity and its unit."
+        ],
+        "question": "A ruler has a damaged end. One end of a leaf lines up with 2.3 cm and the other with 8.1 cm. Find its length.",
+        "steps": [
+          "Read both ends on the same scale. The empty distance before 2.3 cm is outside the leaf.",
+          "Subtract the starting reading from the final reading. Keep the ruler’s unit."
+        ],
+        "answer": "Length = 8.1 − 2.3 = 5.8 cm.",
+        "check": "Writing 8.1 cm assumes the leaf started at the zero mark.",
+        "hintZh": "先數兩個刻度之間有幾個間隔。起點不在零，就要用終點讀數減起點讀數。",
+        "reference": {
+          "title": "Choose an instrument for the quantity",
+          "rows": [
+            [
+              "Quantity",
+              "Suitable choice",
+              "Reading to record"
+            ],
+            [
+              "Liquid volume",
+              "Graduated measuring cylinder",
+              "Bottom of water meniscus, in mL or cm³"
+            ],
+            [
+              "Mass",
+              "Electronic balance",
+              "Mass after allowing for the container, in g"
+            ],
+            [
+              "Temperature",
+              "Thermometer",
+              "Value when the reading has settled, in °C"
+            ],
+            [
+              "Time interval",
+              "Stopwatch",
+              "Elapsed time between two specified events, in s"
+            ],
+            [
+              "Length",
+              "Ruler",
+              "Difference between end and start, in mm or cm"
+            ]
+          ]
         }
       }
     }

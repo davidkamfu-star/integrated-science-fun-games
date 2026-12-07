@@ -104,6 +104,21 @@
           "unit": 11,
           "pdfStart": 2
         }
+      },
+      "study": {
+        "title": "Read an interval on a distance–time graph",
+        "paragraphs": [
+          "For a straight segment, choose two points well apart. Subtract the first distance from the second and divide by the elapsed time. The steeper the line, the greater the speed if the axes have the same scales. A horizontal segment on a distance-travelled graph represents rest.",
+          "For a whole journey, include the waiting time unless the question specifies moving time. Add all distances and divide by the full elapsed time. Taking the simple mean of two speeds works only under particular conditions, such as equal time spent at each speed."
+        ],
+        "question": "A runner covers 80 m in 20 s, waits 10 s, then covers 40 m in 10 s. Find the average speed for the entire 40 s.",
+        "steps": [
+          "Total distance = 80 + 40 = 120 m. The waiting segment contributes no extra distance.",
+          "Total elapsed time = 20 + 10 + 10 = 40 s. Use the full duration in the denominator."
+        ],
+        "answer": "Average speed = 120 ÷ 40 = 3.0 m/s for the whole journey.",
+        "check": "Dividing by 30 s gives the average while moving and answers a different question.",
+        "hintZh": "全程平均速率用總路程除以總時間。停下時路程不變，但時間仍要計算。"
       }
     }
   },
@@ -208,6 +223,21 @@
           "unit": 11,
           "pdfStart": 4
         }
+      },
+      "study": {
+        "title": "Show the size, direction and point of application",
+        "paragraphs": [
+          "A force can change speed, direction or shape. A turn at constant speed still involves a change of velocity because direction changes. The effect observed helps identify a force, but a force arrow must describe the force on a chosen object.",
+          "Use an arrow starting at the point where the force acts in the diagram. Its arrowhead shows the direction and its length represents magnitude at the given scale. Label it with the force or its agent. A spring balance reads force in newtons when used on its calibrated scale."
+        ],
+        "question": "A cart is pulled 15 N to the right by a rope. The scale is 1 cm for 5 N. Describe the force arrow to draw on the cart.",
+        "steps": [
+          "Calculate length by dividing the force by newtons per centimetre. 15 ÷ 5 = 3 cm.",
+          "Start at the rope’s attachment to the cart and place the arrowhead to the right."
+        ],
+        "answer": "Draw a 3 cm arrow pointing right at the attachment. Label it “pull of rope on cart, 15 N”.",
+        "check": "A long arrow alone gives no numerical size unless a scale or a magnitude is supplied.",
+        "hintZh": "力箭嘴要交代作用點、方向和長度；先用比例尺把 N 換成圖上的 cm。"
       }
     }
   },
@@ -307,6 +337,51 @@
           "pages": "189–198",
           "unit": 11,
           "pdfStart": 4
+        }
+      },
+      "study": {
+        "title": "Use the resultant to predict a change in motion",
+        "paragraphs": [
+          "First isolate the object named in the question. Include only forces acting on that object. Resolve horizontal and vertical forces separately. Equal upward and downward forces can cancel vertically while a horizontal resultant still changes the motion.",
+          "A non-zero resultant gives acceleration in its direction. An object already moving in the opposite direction can slow down before it reverses. Zero resultant allows constant velocity, including rest. For a free-body diagram, identify the agents producing each external force."
+        ],
+        "question": "A trolley is moving right. The pull is 4 N right and friction is 7 N left. Vertical forces balance. What happens to its speed just after this instant?",
+        "steps": [
+          "Subtract the opposing horizontal forces. The resultant is 7 − 4 = 3 N left.",
+          "Compare the resultant with the current velocity. The acceleration is leftward while the trolley is moving right."
+        ],
+        "answer": "Its speed initially decreases because the 3 N resultant acts opposite to its motion.",
+        "check": "A leftward resultant need not mean that the trolley is already travelling left.",
+        "hintZh": "先畫合力，再跟物體原來的運動方向比較，才判斷它此刻加速還是減速。",
+        "reference": {
+          "title": "Read a force diagram alongside the motion",
+          "rows": [
+            [
+              "Resultant",
+              "Motion at this instant",
+              "What happens to the speed next"
+            ],
+            [
+              "Zero",
+              "Moving right",
+              "Continues at the same speed and in the same direction while the resultant stays zero."
+            ],
+            [
+              "Right",
+              "Moving right",
+              "Speeds up."
+            ],
+            [
+              "Left",
+              "Moving right",
+              "Slows down initially."
+            ],
+            [
+              "Right",
+              "At rest",
+              "Begins moving right."
+            ]
+          ]
         }
       }
     }
@@ -411,6 +486,21 @@
           "unit": 11,
           "pdfStart": 6
         }
+      },
+      "study": {
+        "title": "Keep mass constant when the location changes",
+        "paragraphs": [
+          "Mass measures the amount of matter and is given in kilograms. Weight is the gravitational force on that mass and is given in newtons. At a particular location, weight = mass × gravitational field strength. Read g from the question because different places can have different values.",
+          "In free fall with air resistance negligible, gravity gives different masses the same acceleration at the same place. In air, shape and area can affect the motion. A comparison made in air must account for drag before drawing conclusions about gravity alone."
+        ],
+        "question": "A rock weighs 18 N at a site where g = 6 N/kg. At a second site g = 2 N/kg. What changes?",
+        "steps": [
+          "Recover the mass from the first reading. Mass = 18 ÷ 6 = 3 kg.",
+          "Carry the same mass to the second site and use its local gravitational field strength."
+        ],
+        "answer": "The mass stays 3 kg. Its weight at the second site is 3 × 2 = 6 N.",
+        "check": "Do not carry the old weight to the new location as though it were a mass.",
+        "hintZh": "更換地點時先保留以 kg 表示的質量，再用當地的 g 求以 N 表示的重量。"
       }
     }
   },
@@ -515,6 +605,21 @@
           "unit": 11,
           "pdfStart": 8
         }
+      },
+      "study": {
+        "title": "Explain the stages of a fall with air resistance",
+        "paragraphs": [
+          "As an object falls faster, air resistance usually increases. For a falling object, weight acts downward and drag acts upward. If weight is greater, the object accelerates downward. When the forces balance, it can continue falling at constant speed.",
+          "Opening a parachute increases the area presented to the air. Immediately after opening, drag can exceed weight, so the downward-moving object slows. As speed falls, drag decreases until it balances weight again at a lower speed. A force diagram represents one instant in this sequence."
+        ],
+        "question": "An object is falling downward. At one instant its weight is 600 N and drag is 850 N. Find the resultant and describe the motion immediately afterwards.",
+        "steps": [
+          "Take the difference between the opposed forces. 850 − 600 = 250 N.",
+          "The larger force is upward, so acceleration is upward. The object’s velocity at that instant is downward."
+        ],
+        "answer": "The resultant is 250 N upward. The object is still moving downward immediately afterwards, but its speed is decreasing.",
+        "check": "Balanced forces at terminal speed mean zero acceleration. They do not mean zero speed.",
+        "hintZh": "降落時人可以仍向下移動而合力向上。把速度箭嘴與合力箭嘴分開畫。"
       }
     }
   },
@@ -615,6 +720,21 @@
           "unit": 11,
           "pdfStart": 10
         }
+      },
+      "study": {
+        "title": "Test whether two arrows are an interaction pair",
+        "paragraphs": [
+          "Use a sentence with two named objects. If object A exerts a force on object B, the partner is the force of B on A. The two forces have equal magnitude, opposite direction and arise from the same interaction. They act on different objects.",
+          "Forces that balance one object belong on that object’s free-body diagram. Their partners belong on other objects. For a book on a table, its weight and the upward support force can balance on the book. The partner of the support force acts on the table."
+        ],
+        "question": "A skater pushes a wall with a 35 N horizontal force. State the partner force and explain why these two forces do not cancel on the skater.",
+        "steps": [
+          "Swap the two named objects. The partner is the force exerted by the wall on the skater.",
+          "Keep the size and reverse the direction. Identify separately which object receives each force."
+        ],
+        "answer": "The wall pushes the skater with 35 N in the opposite direction. Only this member of the pair acts on the skater.",
+        "check": "When identifying a pair, writing only “there is an equal force” leaves the recipient and direction unspecified.",
+        "hintZh": "把「甲對乙」改寫成「乙對甲」。一對作用力和反作用力分別作用於兩個物體。"
       }
     }
   },
@@ -726,6 +846,51 @@
             "Gravity curves orbital path",
             "Heat shield protects on re-entry",
             "Parachute increases drag in air"
+          ]
+        }
+      },
+      "study": {
+        "title": "Choose the force explanation for each stage of flight",
+        "paragraphs": [
+          "During powered flight, exhaust is pushed out in one direction and the rocket experiences thrust in the opposite direction. Thrust can act in space because the interaction is between the rocket and the expelled material. The rocket does not need surrounding air to push against.",
+          "In orbit, gravity continuously changes the direction of the spacecraft’s velocity. During atmospheric return, energy is transferred to the surrounding gas and the vehicle, so a heat shield protects the cabin. A parachute can increase drag once there is enough atmosphere for it to act."
+        ],
+        "question": "A pupil suggests using a parachute for braking far from any atmosphere. Explain the problem, then name a way a craft can change speed there.",
+        "steps": [
+          "Identify the interaction behind parachute drag. The canopy must push against surrounding gas.",
+          "Consider an engine. Ejecting material produces thrust even where there is essentially no atmosphere."
+        ],
+        "answer": "A parachute provides negligible drag in empty space. A correctly directed engine thrust can change the craft’s speed there.",
+        "check": "Gravity can still act where air resistance is negligible. The absence of air does not establish the absence of gravity.",
+        "hintZh": "降落傘需要空氣提供阻力，火箭則與噴出的物質互相作用。先問互動的對象是甚麼。",
+        "reference": {
+          "title": "Choose a design feature for its environment",
+          "rows": [
+            [
+              "Feature",
+              "When it is useful",
+              "Reason"
+            ],
+            [
+              "Streamlined shape",
+              "During flight through appreciable atmosphere",
+              "Reduces drag compared with a blunt body in similar conditions."
+            ],
+            [
+              "Engine thrust",
+              "During powered changes of velocity",
+              "Expelling material produces a force on the craft."
+            ],
+            [
+              "Heat shield",
+              "During atmospheric entry",
+              "Protects the cabin during intense heating."
+            ],
+            [
+              "Parachute",
+              "During descent in sufficiently dense air",
+              "Increases drag to slow descent."
+            ]
           ]
         }
       }

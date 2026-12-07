@@ -105,6 +105,21 @@
             "Generator supplies electricity"
           ]
         }
+      },
+      "study": {
+        "title": "Balance an energy account",
+        "paragraphs": [
+          "Draw a boundary around the device. Record the energy entering over a particular time, then account for the energy transferred out or stored within it. The useful transfer depends on the purpose. Thermal energy can be useful in a kettle but an unwanted output from a motor.",
+          "On a Sankey diagram the width of an arrow represents energy. The outgoing widths together match the input width when all transfers are included and storage is unchanged. If a question gives percentages, treat the whole input as 100% before assigning part to each arrow."
+        ],
+        "question": "A lamp receives 240 J. It transfers 60 J as visible light and the remaining energy to its surroundings as heat. What should the two arrow widths show?",
+        "steps": [
+          "Use conservation to find the missing amount. Thermal transfer = 240 − 60 = 180 J.",
+          "Divide each amount by the input. Light accounts for one quarter and thermal transfer for three quarters."
+        ],
+        "answer": "The light and thermal arrows should have widths in the ratio 1 : 3. Together they represent 240 J.",
+        "check": "An unwanted transfer still belongs in the energy account.",
+        "hintZh": "先當輸入能量是整條箭嘴的寬度，再按各項輸出所佔比例分配。"
       }
     }
   },
@@ -208,6 +223,46 @@
           "pages": "115–134",
           "unit": 5,
           "pdfStart": 14
+        }
+      },
+      "study": {
+        "title": "Explain why each layer slows heat loss",
+        "paragraphs": [
+          "Thermal conduction transfers energy through a material from hotter to cooler regions. In a trapped air layer, air conducts poorly. Small separate pockets of air also restrict the bulk movement that would carry energy by convection.",
+          "Radiation can cross a vacuum. A vacuum between walls greatly reduces conduction and prevents convection across the gap, but radiation can still cross. A shiny surface facing the gap can reduce transfer by radiation. A real flask also exchanges energy at the lid and neck."
+        ],
+        "question": "A diagram shows a lid, a vacuum gap and shiny surfaces in a flask. Which labelled feature best explains reduced convection across the gap?",
+        "steps": [
+          "Ask what convection requires. It involves movement of a liquid or gas.",
+          "Inspect the gap. With essentially no fluid there, a circulating current cannot form across it."
+        ],
+        "answer": "The vacuum gap prevents a convection current between the walls because there is no fluid to carry energy across the gap.",
+        "check": "Giving “shiny surface” for convection uses a feature that affects radiation.",
+        "hintZh": "說明對流時先找能流動的物質；說明輻射時才考慮表面性質。",
+        "reference": {
+          "title": "Identify the transfer in a scene",
+          "rows": [
+            [
+              "Observation",
+              "Main process described",
+              "Mechanism to name"
+            ],
+            [
+              "A metal spoon handle warms in a hot drink.",
+              "Conduction along the spoon",
+              "Energy passes through the material without bulk movement of the spoon."
+            ],
+            [
+              "Warmer water rises above a heater.",
+              "Convection",
+              "Less dense fluid rises as cooler fluid moves down."
+            ],
+            [
+              "Skin facing a warm surface receives energy across a gap.",
+              "Thermal radiation",
+              "Infrared radiation can transfer energy without a material medium."
+            ]
+          ]
         }
       }
     }
@@ -313,6 +368,21 @@
           "unit": 5,
           "pdfStart": 22
         }
+      },
+      "study": {
+        "title": "Compare sources for a particular place",
+        "paragraphs": [
+          "Renewable sources are replenished naturally on a human timescale. Output at a given time is a separate question. Sunlight may be replenished each day while a solar panel gives little output at night. Distinguish the energy resource from a way of storing energy.",
+          "For a comparison, choose the local constraint first. A windy coast and a shaded roof suit different technologies. Include one cost or consequence that follows from the choice, such as variable output or the loss of habitat when a valley is flooded for a reservoir."
+        ],
+        "question": "A centre needs lighting after sunset. Its roof receives strong sunlight during the day. Explain what else a solar-only design needs.",
+        "steps": [
+          "Relate generation to time. The panels generate during daylight, while the lights are needed later.",
+          "Identify how the energy can be transferred at a different time. Excess daytime electrical energy can charge a battery."
+        ],
+        "answer": "Use suitable storage charged during the day to supply the lights at night. Capacity must cover the lighting demand.",
+        "check": "A battery stores energy supplied from elsewhere. It is not the original renewable energy source.",
+        "hintZh": "把「何時發電」和「何時用電」寫在兩欄，找出兩者的時間差。"
       }
     }
   }

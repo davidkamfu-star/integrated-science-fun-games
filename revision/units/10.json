@@ -113,6 +113,21 @@
             "Pupil turns towards the bell"
           ]
         }
+      },
+      "study": {
+        "title": "Distinguish what changes from what detects it",
+        "paragraphs": [
+          "A stimulus is a change that a receptor can detect. Light reaches receptors in the eye, while vibrations can stimulate hearing receptors in the ear. Identify the physical change, the organ and the response separately. Naming the object that caused a change may leave the stimulus unspecified.",
+          "Sensory pathways carry information towards the central nervous system. Motor pathways carry signals towards effectors such as muscles. The response is what the effector does. This sequence helps separate noticing a starting signal from beginning to run."
+        ],
+        "question": "A runner hears the starting buzzer and pushes off the track. Identify the stimulus, receptor location and effector.",
+        "steps": [
+          "Start with the physical signal arriving at the runner. Sound vibrations stimulate receptors in the inner ear.",
+          "Follow the outgoing command. Leg muscles contract to push against the track."
+        ],
+        "answer": "Stimulus: sound from the buzzer. Receptors: in the inner ear. Effectors: the leg muscles that contract.",
+        "check": "“The buzzer” names an object. Stating sound or vibrations makes the stimulus clear.",
+        "hintZh": "把物件改寫成它產生的刺激。例如蜂鳴器發出聲音，聲音才是耳朵接收的刺激。"
       }
     }
   },
@@ -230,6 +245,61 @@
             "Brain interprets them"
           ]
         }
+      },
+      "study": {
+        "title": "Separate light entry, focusing and detection",
+        "paragraphs": [
+          "The iris controls pupil size and therefore the amount of light entering the eye. The cornea and lens refract light. To focus on a nearby object, the ciliary muscles contract, suspensory ligaments are less taut and the lens becomes thicker. The retina detects the focused light.",
+          "Trace rays to judge a sight defect. With a short-sighted eye viewing a distant object, rays come to a focus in front of the retina. A diverging spectacle lens spreads the incident rays before they enter the eye, moving the final focus back onto the retina."
+        ],
+        "question": "A pupil reads a book clearly but distant letters are blurred. A diagram shows distant rays meeting before the retina. Which lens corrects the defect and why?",
+        "steps": [
+          "Use the focal point as evidence. The rays converge too soon for a sharp image on the retina.",
+          "Identify the change needed before the rays enter the eye. They need to be spread apart slightly."
+        ],
+        "answer": "A diverging lens corrects this short-sighted eye by allowing distant rays to be brought to a focus on the retina.",
+        "check": "Changing pupil size regulates light entry. The pupil is an opening and cannot change its curvature to focus an image.",
+        "hintZh": "光線若太早會聚，要令入眼前的光線先稍為發散，再由眼睛聚焦在視網膜上。",
+        "reference": {
+          "title": "Label an eye by the job each part does",
+          "rows": [
+            [
+              "Part",
+              "Job",
+              "Clue in a diagram"
+            ],
+            [
+              "Cornea",
+              "Refracts incoming light",
+              "Transparent curved front surface"
+            ],
+            [
+              "Iris and pupil",
+              "The iris changes the size of the pupil.",
+              "Coloured ring surrounding an opening"
+            ],
+            [
+              "Lens",
+              "Changes shape to focus light at different distances",
+              "Behind the pupil"
+            ],
+            [
+              "Retina",
+              "Rods respond in dim light. Cones support colour vision and detail in bright light.",
+              "Light-sensitive layer at the back"
+            ],
+            [
+              "Blind spot",
+              "No rods or cones detect light here.",
+              "Where the optic nerve leaves the eye"
+            ],
+            [
+              "Optic nerve",
+              "Carries sensory signals to the brain",
+              "Leaves the back of the eye"
+            ]
+          ]
+        }
       }
     }
   },
@@ -339,6 +409,56 @@
             "Signals reach the brain"
           ]
         }
+      },
+      "study": {
+        "title": "Read a sound trace in two directions",
+        "paragraphs": [
+          "On a displacement–time trace, amplitude is measured vertically from the middle position to a peak. For sounds under comparable conditions, greater amplitude corresponds to a louder sound. Count complete cycles along the time axis to find frequency, the number of cycles each second.",
+          "Vibrations travel through the eardrum and the middle-ear bones towards the cochlea. Receptor cells in the inner ear convert vibration into nerve signals. Signals travel along the auditory nerve. Distinguish a part that vibrates from a pathway carrying a nerve signal."
+        ],
+        "question": "Trace P shows four complete cycles in 0.020 s. Trace Q shows two in the same time with taller peaks. Compare pitch and loudness under comparable recording conditions.",
+        "steps": [
+          "Calculate frequency. P gives 4 ÷ 0.020 = 200 Hz. Q gives 2 ÷ 0.020 = 100 Hz.",
+          "Read peak height separately. With the same vertical scale Q has the greater amplitude."
+        ],
+        "answer": "P has the higher pitch. Q corresponds to the louder sound under the stated conditions.",
+        "check": "Count full cycles from peak to peak. The distance from a peak to the next trough is only half a cycle.",
+        "hintZh": "先沿橫軸數完整振動，再沿縱軸看振幅。音調和響度要分開答。",
+        "reference": {
+          "title": "Follow sound through the ear",
+          "rows": [
+            [
+              "Part",
+              "What arrives",
+              "What happens next"
+            ],
+            [
+              "Outer ear and ear canal",
+              "Sound waves in air",
+              "Waves reach the eardrum."
+            ],
+            [
+              "Eardrum",
+              "Changing air pressure",
+              "The membrane vibrates."
+            ],
+            [
+              "Middle-ear bones",
+              "Vibration of the eardrum",
+              "The bones transmit vibration towards the inner ear."
+            ],
+            [
+              "Cochlea",
+              "Vibration in its fluid",
+              "Sensory cells produce signals."
+            ],
+            [
+              "Auditory nerve",
+              "Signals from the inner ear",
+              "Signals travel to the brain."
+            ]
+          ]
+        }
       }
     }
   },
@@ -443,6 +563,21 @@
           "unit": 10,
           "pdfStart": 18
         }
+      },
+      "study": {
+        "title": "Explain why a food can taste sweet but lose its familiar flavour",
+        "paragraphs": [
+          "Taste receptors respond to dissolved substances in the mouth. Odour molecules reaching smell receptors in the nasal cavity provide other information. While chewing, aromas can travel from the mouth towards the nasal cavity. The brain combines these signals with other information, including texture.",
+          "A comparison about flavour should control obvious clues. Equal-size samples at the same temperature reduce differences in texture or warmth. Hiding the labels removes a visual clue. Decide whether the question asks about detecting sweetness or identifying a particular fruit flavour."
+        ],
+        "question": "A pupil detects sweetness in two equally sweet fruit sweets but has difficulty identifying the fruit when the aromas are blocked. Explain the two observations.",
+        "steps": [
+          "Sweet substances can still dissolve in saliva and stimulate taste receptors.",
+          "Less aroma information reaches smell receptors, reducing the information available for identifying the fruit."
+        ],
+        "answer": "Sweetness can still be detected by taste. Distinguishing the fruit flavour also depends on smell signals reaching the brain.",
+        "check": "Losing a clue to flavour is different from losing the ability to detect sweetness.",
+        "hintZh": "先說舌頭仍能檢測哪種味道，再說少了鼻腔傳來的哪一種訊息。"
       }
     }
   },
@@ -543,6 +678,21 @@
           "unit": 10,
           "pdfStart": 18
         }
+      },
+      "study": {
+        "title": "Read a sensitivity threshold",
+        "paragraphs": [
+          "A two-point threshold is the smallest distance at which a person can reliably distinguish two nearby contacts. A smaller threshold indicates finer spatial discrimination. Regions with denser touch receptors and smaller receptive fields can distinguish points that are closer together.",
+          "Balance uses several inputs. The inner ear detects aspects of head motion and orientation, while vision and information from muscles and joints also help. If one input becomes less informative, the brain has less information with which to judge body position."
+        ],
+        "question": "At site R, contacts 4 mm apart usually feel like two points. At S, they usually feel like one until they are 12 mm apart. Interpret this comparison.",
+        "steps": [
+          "Identify the smallest spacing that gives two distinct perceptions. R has the smaller threshold in these observations.",
+          "Tie the result to a particular sense. The test compares spatial discrimination of touch at the two sites."
+        ],
+        "answer": "R can distinguish more closely spaced contacts and therefore shows finer touch discrimination in this test.",
+        "check": "The test does not measure every skin sense. It cannot rank the sites for temperature or pain sensitivity.",
+        "hintZh": "可辨認兩點的最短距離愈小，辨別細節的能力愈高。數值小的部位更敏銳。"
       }
     }
   },
@@ -647,6 +797,21 @@
           "unit": 10,
           "pdfStart": 20
         }
+      },
+      "study": {
+        "title": "Separate sensory information from the brain’s interpretation",
+        "paragraphs": [
+          "A picture can provide several cues about size, distance or motion. The brain interprets these cues using context and experience. Two lines with the same measured length can look different if their surroundings differ. Distinguish what a person reports seeing from a physical measurement.",
+          "A response-time task includes detecting the stimulus, processing information and producing a movement. Anticipation and practice can change performance. In repeated comparisons, vary the order of the conditions and keep the release signal unpredictable so practice does not favour just one condition."
+        ],
+        "question": "Every pupil catches a ruler first in silence and then with music. The second set has shorter fall distances. Does the result isolate the effect of music?",
+        "steps": [
+          "Translate distance. For the same release arrangement, a shorter fall before catching indicates a faster response.",
+          "Identify the confounding factor. Music was always paired with the second, more practised attempt."
+        ],
+        "answer": "The result could reflect music, practice or both. Have some pupils begin with music and others with silence, and compare repeated trials.",
+        "check": "A fall distance in centimetres is a measure linked to response time. It is not itself a time in seconds.",
+        "hintZh": "第二次做得較快也可能是練習效應。試把兩組學生的測試次序對調。"
       }
     }
   }

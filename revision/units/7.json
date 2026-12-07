@@ -100,6 +100,21 @@
           "unit": 7,
           "pdfStart": 2
         }
+      },
+      "study": {
+        "title": "Account for all the gases in a sample",
+        "paragraphs": [
+          "Dry air contains about 78% nitrogen and 21% oxygen by volume. The small remainder includes argon, carbon dioxide and other gases. Water vapour varies with conditions and is excluded from a dry-air percentage. Convert a percentage into a volume by multiplying the total by the fraction.",
+          "In a gas-identification question, a change that matches a characteristic test is evidence for a gas. Simply saying that a gas is clear gives little information because many gases are colourless. Distinguish the property observed from the identity inferred."
+        ],
+        "question": "A closed sample initially contains 200 cm³ of dry air. All its oxygen is removed, and volumes are compared at the same temperature and pressure. Should 42 cm³ remain?",
+        "steps": [
+          "Calculate the oxygen portion first. 0.21 × 200 = 42 cm³ of oxygen was present.",
+          "Read the word remain. Subtract the removed portion from the starting volume."
+        ],
+        "answer": "About 158 cm³ remains. Most of it is nitrogen, with smaller amounts of other gases.",
+        "check": "The remainder is not pure nitrogen. Removing oxygen leaves the other components of air together.",
+        "hintZh": "題目問「移走」還是「剩下」？先求氧氣體積，再決定是否要從總體積扣除。"
       }
     }
   },
@@ -209,6 +224,21 @@
             "A consumer eats the plant"
           ]
         }
+      },
+      "study": {
+        "title": "Use a leaf as its own comparison",
+        "paragraphs": [
+          "Photosynthesis uses light absorbed by chlorophyll to make glucose from carbon dioxide and water. Oxygen is released. Some of the glucose made can be converted to starch. An iodine result therefore gives indirect evidence about photosynthesis under the conditions of the test.",
+          "In a school diagram of a leaf partly covered by opaque paper, check that the plant was destarched beforehand. This limits the contribution from previously stored starch. Compare green regions of the same leaf so that their main planned difference is access to light."
+        ],
+        "question": "A destarched green leaf is partly covered before illumination. The exposed region turns blue-black with iodine. The covered region stays yellow-brown. What conclusion follows?",
+        "steps": [
+          "Translate each colour into a starch result. Starch was detected in the exposed region only.",
+          "Identify the factor changed. Both regions were green, while the opaque cover kept light from one region."
+        ],
+        "answer": "The result supports the conclusion that light was needed for starch to build up through photosynthesis under these conditions.",
+        "check": "Iodine indicates starch. It does not directly measure glucose production or identify oxygen.",
+        "hintZh": "先把碘液顏色翻譯成澱粉測試結果，再比較受光和被遮蓋的位置。"
       }
     }
   },
@@ -313,6 +343,21 @@
           "unit": 7,
           "pdfStart": 8
         }
+      },
+      "study": {
+        "title": "Track the materials in aerobic respiration",
+        "paragraphs": [
+          "Glucose and oxygen take part in aerobic respiration. Cells transfer energy from glucose and produce carbon dioxide and water. Respiration occurs in living plant cells as well as in animal cells. It can continue in darkness when the cell has the required reactants.",
+          "In a symbol equation, a small number within a formula tells you how many atoms of that element are in one molecule. A number before the formula counts whole molecules. Balance the equation by checking one kind of atom at a time."
+        ],
+        "question": "A pupil writes C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O. Show how to check the oxygen atoms on both sides.",
+        "steps": [
+          "On the left, count six O atoms in glucose plus 6 × 2 in the oxygen molecules.",
+          "On the right, count 6 × 2 in carbon dioxide plus 6 × 1 in water."
+        ],
+        "answer": "There are 18 oxygen atoms on each side. The atoms have been rearranged into new substances during respiration.",
+        "check": "The coefficient 6 before water counts six whole water molecules. It does not change the formula of water.",
+        "hintZh": "化學式前的數字乘整個分子；右下角的數字只屬於它前面的元素。"
       }
     }
   },
@@ -413,6 +458,21 @@
           "unit": 7,
           "pdfStart": 10
         }
+      },
+      "study": {
+        "title": "Decide what the indicator can measure",
+        "paragraphs": [
+          "Plant cells respire continuously. In light, green cells can also photosynthesise. Respiration releases carbon dioxide and photosynthesis takes it up. An indicator exposed to the surrounding gas shows the overall change that results from both processes over the observation period.",
+          "Read the supplied colour key before interpreting a tube. With hydrogencarbonate indicator, yellow corresponds to more carbon dioxide than the starting atmospheric level and purple to less. A control tube without a leaf helps check for changes unrelated to the leaf."
+        ],
+        "question": "A tube containing a green leaf stays at the starting indicator colour in dim light. The control also stays the same. Must the leaf be inactive?",
+        "steps": [
+          "Identify the measurement. The colour shows no detectable net change in carbon dioxide.",
+          "Consider opposite processes. Carbon dioxide produced by respiration could be taken up in photosynthesis at a similar rate."
+        ],
+        "answer": "Both processes may be occurring. Their effects on carbon dioxide can balance, leaving the indicator at its starting colour.",
+        "check": "A stable indicator reading cannot tell you that the rate of each process is zero.",
+        "hintZh": "指示劑顯示二氧化碳的淨變化。把呼吸釋放和光合作用吸收的方向分別畫出。"
       }
     }
   },
@@ -523,6 +583,56 @@
             "Alveolus",
             "Blood in capillary",
             "Respiring body cell"
+          ]
+        }
+      },
+      "study": {
+        "title": "Link ventilation to exchange at an alveolus",
+        "paragraphs": [
+          "During inhalation the diaphragm contracts and flattens. The rib cage moves up and out. Chest volume increases, lung pressure falls below atmospheric pressure and air moves in. During quiet exhalation these changes reverse. Ventilation refreshes the air in the lungs.",
+          "Gas exchange happens across the thin surface between each alveolus and its capillaries. Oxygen diffuses from alveolar air into arriving blood and carbon dioxide diffuses in the opposite direction. A large area and short diffusion distance help the exchange. Blood flow carries the exchanged gases away."
+        ],
+        "question": "Air is still reaching an alveolus, but its wall has thickened. Why can oxygen transfer into the blood become slower?",
+        "steps": [
+          "Locate the affected stage. Air can reach the alveolus, so the change concerns diffusion across its wall.",
+          "A thicker wall increases the distance oxygen has to travel from alveolar air to capillary blood."
+        ],
+        "answer": "Oxygen has a longer diffusion path and reaches the blood more slowly under otherwise similar conditions.",
+        "check": "The term breathing describes movement of air. Name diffusion when explaining movement across the exchange surface.",
+        "hintZh": "空氣進入肺是通氣；氧從肺泡跨過薄壁進入血液是擴散。先找題目問哪一步。",
+        "reference": {
+          "title": "Trace a breath and the blood beside it",
+          "rows": [
+            [
+              "Location",
+              "Structure to recognise",
+              "Function"
+            ],
+            [
+              "Trachea",
+              "Air passage supported by cartilage",
+              "Carries air and stays open."
+            ],
+            [
+              "Bronchi and bronchioles",
+              "Branching air passages",
+              "Distribute air through each lung."
+            ],
+            [
+              "Alveoli",
+              "Many tiny air sacs",
+              "Provide a large surface and a short path for gas diffusion."
+            ],
+            [
+              "Capillaries",
+              "Fine blood vessels next to alveoli",
+              "Bring blood for exchange and carry oxygenated blood away."
+            ],
+            [
+              "Diaphragm",
+              "Sheet of muscle below the lungs",
+              "Changes chest volume when it contracts or relaxes."
+            ]
           ]
         }
       }
@@ -642,6 +752,21 @@
             "Carbon dioxide from respiration"
           ]
         }
+      },
+      "study": {
+        "title": "Separate the carbon cycle from the heat balance",
+        "paragraphs": [
+          "Carbon changes location when plants take in carbon dioxide for photosynthesis. Carbon in plant material may reach animals in food or return to the air through respiration and decomposition. Combustion of fuels also returns carbon dioxide to the air. Trace matter through each link.",
+          "For the greenhouse effect, trace energy instead. Sunlight warms the surface. The surface emits infrared radiation. Greenhouse gases absorb and re-emit some of this radiation. Increasing their concentration changes the rate at which energy escapes to space at a given surface temperature."
+        ],
+        "question": "Two towns use the same electricity. One changes from coal-fired generation to wind generation. Which part of the carbon explanation changes directly?",
+        "steps": [
+          "Follow the fuel in the old system. Burning coal transferred carbon from a long-term store to atmospheric carbon dioxide.",
+          "Consider the operating wind turbine. It generates electricity without burning coal."
+        ],
+        "answer": "Replacing coal generation can reduce carbon dioxide released during electricity generation. This reduces an input to the atmospheric carbon store.",
+        "check": "Avoid claiming that a wind turbine directly removes the carbon dioxide already in the air.",
+        "hintZh": "碳循環追蹤碳去了哪裏，溫室效應追蹤能量去了哪裏。畫箭嘴前先選好主角。"
       }
     }
   },
@@ -746,6 +871,21 @@
           "unit": 7,
           "pdfStart": 18
         }
+      },
+      "study": {
+        "title": "Interpret an air-quality comparison",
+        "paragraphs": [
+          "A pollutant concentration measures how much of a particular substance is present in a given volume of air. An index summarises information into a scale. Hong Kong’s Air Quality Health Index describes a health-risk level. An index value and a pollutant concentration use different scales.",
+          "When two monitoring locations differ, consider traffic, distance from roads, wind and time of day. Compare the same pollutant over matched periods and repeat. A change coinciding with a traffic pattern gives a reason to investigate that source further."
+        ],
+        "question": "A roadside monitor records a higher nitrogen dioxide reading at 08:00 than a park monitor does at 14:00. Can you isolate the effect of location?",
+        "steps": [
+          "Identify the two changes. The monitors differ in location and in the time of measurement.",
+          "Compare both stations at the same times over several days and record conditions such as wind."
+        ],
+        "answer": "The original readings cannot separate a location effect from a time-of-day effect. Matched readings would make the comparison fairer.",
+        "check": "An index value of 6 does not mean a concentration of 6 grams or 6 percent.",
+        "hintZh": "比較地點時，把時間和污染物種類配對，才可減少其他因素干擾。"
       }
     }
   }

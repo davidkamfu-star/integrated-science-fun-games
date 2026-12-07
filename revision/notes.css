@@ -30,3 +30,23 @@
 .state-arrow{color:#305b66;font-size:.95em}.transfer-check{grid-column:1/-1;border-top:1px solid #c9d8ce;margin-top:.6rem;padding-top:.65rem}
 .transfer-check h4{margin:.15rem 0}.transfer-check details{margin:.45rem 0}
 @media(max-width:710px){.depth-grid{grid-template-columns:1fr}.state-map li{font-size:.92rem}.concept-route ol{display:block}.concept-route li+li{margin-top:4px}.concept-route li:not(:last-child)::after{content:' ↓'}}
+
+.note-jumps{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.note-jumps button{background:white;color:#23496d;border:1px solid #aabfcb;font:inherit;font-weight:650;border-radius:8px;padding:.5rem .8rem;cursor:pointer}
+.note-jumps button:hover,.note-jumps button:focus-visible{background:#e9f2fa}
+.study-reading,.study-worked{background:#fff;border:1px solid #cbd4dd;border-radius:15px;margin:1rem 0;padding:clamp(16px,2.8vw,28px)}
+.study-reading h2,.study-worked h2{font-size:clamp(1.3rem,2.5vw,1.65rem)}
+.revision-note [tabindex="-1"]{scroll-margin-top:6rem}
+.study-worked{border-top:4px solid #2e617c}.study-worked ol{padding-left:1.7rem;max-width:74ch}
+.study-worked li{padding-left:.3rem;margin:.65rem 0;line-height:1.6}.study-worked li::marker{font-weight:700;color:#154e6d}
+.study-worked summary{cursor:pointer;color:#214d6a}.study-worked details{margin:.55rem 0 1.2rem}
+.study-worked .original-label{font-size:.86rem;color:#546573;margin:.25rem 0}.study-question{font-weight:650}
+.study-answer{border-left:3px solid #347368;padding:.75rem 1rem;background:#eff7f3}
+.study-answer h3,.study-answer p{margin:0}.study-answer p{margin-top:.3rem}
+.study-figure{margin:16px 0 0;background:#f4f8fb;border-radius:10px;padding:14px;max-width:42rem}
+.study-figure figcaption{font-weight:700}.study-figure svg{width:100%;max-height:205px;display:block}
+.study-figure text{font:13px sans-serif;fill:#213d55}.study-line{fill:none;stroke:#285575;stroke-width:2}
+.study-figure .chamber,.study-figure .bulb{fill:white;stroke:#58778a;stroke-width:2}.study-figure .particle{fill:#326e87}
+.study-figure p{font-size:.94rem;margin:.25rem 0}.study-worked ol,.study-answer,.study-figure{break-inside:avoid}
+@media print{.note-jumps{display:none}.study-reading,.study-worked{border:0;padding:0}}
+.study-reading h3.study-reference-title{margin-top:1.25rem}

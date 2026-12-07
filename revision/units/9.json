@@ -100,6 +100,21 @@
           "unit": 9,
           "pdfStart": 2
         }
+      },
+      "study": {
+        "title": "Describe a solution using chemical evidence",
+        "paragraphs": [
+          "An acid forms an acidic solution in water. An alkali is a base that dissolves in water and forms an alkaline solution. In ordinary classroom examples at room temperature, an acidic solution has pH below 7 and an alkaline solution has pH above 7. The name of a product alone may not identify its pH.",
+          "Read a results table by starting with the observed change. Blue litmus turning red supports acidity. Litmus does not tell you which acid is present, its exact pH or its concentration. Report only the property the result supports."
+        ],
+        "question": "Two colourless samples both turn blue litmus red. A pupil concludes that they contain identical concentrations of the same acid. What can the results establish?",
+        "steps": [
+          "Translate the shared colour change. Each sample shows acidic behaviour.",
+          "Ask which information the indicator distinguishes. Litmus does not identify a substance or compare concentrations of acidic solutions."
+        ],
+        "answer": "Both solutions are acidic. More information would be needed to identify the acids or compare their concentrations.",
+        "check": "In a written identification question, colourless refers to the sample before the indicator is added.",
+        "hintZh": "試紙顏色能判斷酸鹼性，但要辨別是哪一種酸，還欠甚麼證據？"
       }
     }
   },
@@ -208,6 +223,21 @@
           "unit": 9,
           "pdfStart": 6
         }
+      },
+      "study": {
+        "title": "Read an indicator chart with its limits",
+        "paragraphs": [
+          "Universal indicator gives an approximate pH by comparing colour with the chart supplied for that indicator. A colour between two neighbouring patches supports a range. A pH meter gives a numerical reading, while litmus gives a broad acidic or alkaline classification.",
+          "On dilution with water, a simple acidic solution generally moves towards neutral from below pH 7. An alkaline solution moves towards neutral from above. Adding water changes concentration. It does not supply the opposite reagent as in acid–alkali neutralisation."
+        ],
+        "question": "A chart gives orange at pH 3 and yellow at pH 5. A sample gives an intermediate colour. Another measurement after dilution is closer to pH 6. Interpret both results.",
+        "steps": [
+          "Use the chart as supplied. The first result suggests a value between 3 and 5.",
+          "Compare with neutral pH 7 at room temperature. The diluted sample is less acidic, although pH 6 is still acidic."
+        ],
+        "answer": "The first sample is acidic. After dilution its pH moves towards 7 and it remains acidic.",
+        "check": "A colour match between patches cannot justify a value such as 4.00 to two decimal places.",
+        "hintZh": "看清楚題目所給的色標，先判斷大概範圍，再看稀釋後是否更接近 pH 7。"
       }
     }
   },
@@ -311,6 +341,46 @@
           "pages": "28–44",
           "unit": 9,
           "pdfStart": 8
+        }
+      },
+      "study": {
+        "title": "Find the reacting quantities before naming the product",
+        "paragraphs": [
+          "In neutralisation between an acid and an alkali, the products are a salt and water. The alkali supplies the metal or ammonium part of the salt name. Hydrochloric acid supplies chloride, nitric acid supplies nitrate and sulfuric acid supplies sulfate.",
+          "Reaching neutral conditions depends on the amounts that react. Equal volumes alone do not establish this. Read the concentration or endpoint evidence before deciding if an acid or alkali is left over. A temperature rise is evidence of energy transfer and cannot by itself establish pH 7."
+        ],
+        "question": "A class adds potassium hydroxide solution to nitric acid. The final mixture has pH 3 at room temperature. Name the salt and interpret the pH.",
+        "steps": [
+          "Take potassium from the alkali and nitrate from nitric acid to name the salt.",
+          "Read the final pH. A value of 3 means the mixture is still acidic."
+        ],
+        "answer": "Potassium nitrate and water form. Some acid remains in excess in the final mixture.",
+        "check": "A reaction can form salt and water before neutralisation of all the acid is complete.",
+        "hintZh": "從鹼找金屬名稱，從酸找鹽的另一部分。最後才按 pH 判斷哪種反應物過量。",
+        "reference": {
+          "title": "Build a salt name",
+          "rows": [
+            [
+              "Acid",
+              "Salt family",
+              "With sodium hydroxide"
+            ],
+            [
+              "Hydrochloric acid",
+              "Chlorides",
+              "Sodium chloride and water"
+            ],
+            [
+              "Nitric acid",
+              "Nitrates",
+              "Sodium nitrate and water"
+            ],
+            [
+              "Sulfuric acid",
+              "Sulfates",
+              "Sodium sulfate and water"
+            ]
+          ]
         }
       }
     }
@@ -416,6 +486,21 @@
           "unit": 9,
           "pdfStart": 12
         }
+      },
+      "study": {
+        "title": "Use both reactants and products as evidence",
+        "paragraphs": [
+          "An acid reacting with a suitable reactive metal can form a salt and hydrogen. With a carbonate, the products include a salt, carbon dioxide and water. Both reactions can show bubbles. Bubbling alone therefore cannot distinguish the two gases.",
+          "Use the written observations and the named material together. If a carbonate building stone slowly loses material during exposure to acid, the carbonate is reacting. Distinguish this chemical change from abrasion, where particles physically scrape the surface away."
+        ],
+        "question": "An exam gives two records. Dilute hydrochloric acid reacts with sample P, known to be magnesium, and sample Q, known to be calcium carbonate. Predict the gas in each.",
+        "steps": [
+          "Classify the reactants. Magnesium is a reactive metal, whereas calcium carbonate belongs to the carbonate group.",
+          "Match each reaction family to its gaseous product. Use the same acid name only when naming the salts."
+        ],
+        "answer": "P gives hydrogen and Q gives carbon dioxide. Both reactions produce a chloride salt.",
+        "check": "The fact that the same acid was used does not mean that the gases must be the same.",
+        "hintZh": "把「金屬」和「碳酸鹽」分開寫。兩者遇酸都可能起泡，但產生的氣體不同。"
       }
     }
   },
@@ -525,6 +610,21 @@
             "Lake pH may fall"
           ]
         }
+      },
+      "study": {
+        "title": "Connect a source, a journey and a chemical effect",
+        "paragraphs": [
+          "Sulfur dioxide and nitrogen oxides released into the air can take part in reactions that form acids. Winds can carry the gases and material derived from them away from the original source. Acid deposition can therefore affect a different district from the one where emissions occurred.",
+          "Separate ordinary rain acidity from additional acidity. Carbon dioxide naturally dissolves in rainwater, making it slightly acidic. Read the criterion supplied in the question before classifying a rain sample. For effects, connect the acidity to a specific material or organism."
+        ],
+        "question": "After winds from an industrial area, a rural site records unusually acidic rain. Give one reason this is possible and one observation that could support the explanation.",
+        "steps": [
+          "Trace the air from source to sampling site. Air pollutants can be carried downwind before deposition.",
+          "Suggest a comparison over time. Check rainfall pH on several days with winds from the industrial area and from other directions."
+        ],
+        "answer": "Transported pollutants could contribute to the acidity. A repeated association between wind direction and lower rain pH would support investigating that source.",
+        "check": "A single low pH reading cannot identify the source or distinguish all acids in the sample.",
+        "hintZh": "降雨地點可以遠離排放源。把當日風向加到解釋中，再提出可比較的觀察。"
       }
     }
   },
@@ -629,6 +729,21 @@
           "unit": 9,
           "pdfStart": 14
         }
+      },
+      "study": {
+        "title": "Match the precaution to the exposure route",
+        "paragraphs": [
+          "A hazard label describes the harm a product can cause. A corrosive label warns of serious damage on contact. Read the handling directions for the particular product. The type of container, an intact label and protection specified for the task all affect how exposure is prevented.",
+          "In a school risk question, describe the route by which a person might be exposed. A splash can reach the eyes. An unlabelled bottle can be mistaken for a different liquid. Explain how the stated precaution interrupts that route. Report an unidentified container to the teacher."
+        ],
+        "question": "A pupil sees a clear liquid in an unlabelled drinks bottle in the laboratory. Why is “it looks like water” an inadequate identification?",
+        "steps": [
+          "Colour and transparency are shared by many liquids. Appearance does not establish identity or hazards.",
+          "A drinks bottle can be mistaken for a beverage. In a school laboratory, leave the container alone and tell the teacher."
+        ],
+        "answer": "The contents cannot be identified by appearance and the bottle invites a dangerous mix-up. The teacher should handle identification and appropriate storage.",
+        "check": "Describing a substance as an acid or alkali alone does not give its concentration or its complete hazard information.",
+        "hintZh": "指出液體如何接觸到人，才能解釋個別標籤或防護措施為何有用。"
       }
     }
   }

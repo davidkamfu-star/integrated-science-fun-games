@@ -1,12 +1,14 @@
+import {studyFigure} from './study-figures.js';
+
 const escape = value => String(value).replace(/[&<>"']/g, c => ({
   '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
 })[c]);
 
-function evidenceTable([headers, ...rows]) {
+function evidenceTable([headers, ...rows], caption = 'Reference table') {
   const head = headers.map(h => '<th scope="col">'+escape(h)+'</th>').join('');
   const body = rows.map(([label,...values]) => '<tr><th scope="row">'+escape(label)+'</th>'+
     values.map(v=>'<td>'+escape(v)+'</td>').join('')+'</tr>').join('');
-  return '<div class="note-table"><table><caption>Reference table</caption><thead><tr>'+head+
+  return '<div class="note-table"><table><caption>'+escape(caption)+'</caption><thead><tr>'+head+
     '</tr></thead><tbody>'+body+'</tbody></table></div>';
 }
 
@@ -52,16 +54,31 @@ function detailsOfTopic(id, deeper) {
   return '<div class="depth-grid">'+sections+'</div>'+figure;
 }
 
+function closeReading(id, study) {
+  return '<section class="study-reading" aria-labelledby="detail-heading"><h2 id="detail-heading" tabindex="-1">'+escape(study.title)+'</h2>'+
+    study.paragraphs.map(p=>'<p>'+escape(p)+'</p>').join('')+studyFigure(id)+
+    (study.reference ? '<h3 class="study-reference-title">'+escape(study.reference.title)+'</h3>'+evidenceTable(study.reference.rows,study.reference.title) : '')+'</section>';
+}
+
+function workedAnswer(study) {
+  return '<section class="study-worked" aria-labelledby="work-heading"><h2 id="work-heading" tabindex="-1">Build an exam answer</h2>'+
+    '<p class="original-label">Original worked question</p><p class="study-question">'+escape(study.question)+'</p>'+
+    '<details><summary>Thinking hint · 繁中提示</summary><p lang="zh-HK">'+escape(study.hintZh)+'</p></details>'+
+    '<h3>Work through it</h3><ol>'+study.steps.map(step=>'<li>'+escape(step)+'</li>').join('')+'</ol>'+
+    '<div class="study-answer"><h3>Model answer</h3><p>'+escape(study.answer)+'</p></div>'+
+    '<div class="exam-tip"><b>Check your reasoning</b><p>'+escape(study.check)+'</p></div></section>';
+}
+
 export function notePage(m, lesson, terms, links) {
   const n=lesson.notes;
   const {reading,transfer}=n.deeper;
   const visual = ['2.1','11.1'].includes(m.id) ? graph(m.id,n.table) : m.id==='8.2' ? ammeter() : '';
-  return '<article class="revision-note"><div id="note-material"><section class="note-intro"><h2>Revision notes</h2>'+
-    n.explain.map(p=>'<p>'+escape(p)+'</p>').join('')+terms+'</section>'+detailsOfTopic(m.id,n.deeper)+
+  return '<article class="revision-note"><nav class="note-jumps" aria-label="In these notes"><button type="button" data-note-jump="detail-heading">Concept in detail</button><button type="button" data-note-jump="work-heading">Worked answer</button><button type="button" data-note-jump="recall-title">Test myself</button></nav><div id="note-material"><section class="note-intro"><h2>Revision notes</h2>'+
+    n.explain.map(p=>'<p>'+escape(p)+'</p>').join('')+terms+'</section>'+detailsOfTopic(m.id,n.deeper)+closeReading(m.id,n.study)+
     '<div class="note-grid"><section class="note-reference"><h3>At a glance</h3>'+visual+evidenceTable(n.table)+'</section>'+
     '<section class="note-example"><h3>Worked example</h3><p class="question">'+escape(n.example.question)+'</p><p>'+escape(n.example.answer)+'</p>'+
-    '<div class="exam-tip"><b>Exam tip</b><p>'+escape(lesson.coach)+'</p></div></section></div></div>'+
-    '<section class="note-recall" aria-labelledby="recall-title"><h3 id="recall-title">Check from memory</h3>'+
+    '<div class="exam-tip"><b>Exam tip</b><p>'+escape(lesson.coach)+'</p></div></section></div>'+workedAnswer(n.study)+'</div>'+
+    '<section class="note-recall" aria-labelledby="recall-title"><h3 id="recall-title" tabindex="-1">Check from memory</h3>'+
     '<button class="cover-notes" type="button" data-action="cover-notes" aria-controls="note-material" aria-expanded="true">Hide notes</button>'+
     '<p>'+escape(n.recall.question)+'</p><details><summary>Check my answer</summary><p>'+escape(n.recall.answer)+'</p></details>'+
     '<div class="transfer-check"><h4>Apply it to a new situation</h4><p>'+escape(transfer.question)+'</p>'+

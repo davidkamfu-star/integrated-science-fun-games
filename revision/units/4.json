@@ -109,6 +109,56 @@
             "Use fine focus"
           ]
         }
+      },
+      "study": {
+        "title": "Identify the structures you can actually see",
+        "paragraphs": [
+          "In a typical cell diagram, the membrane controls movement of substances into and out of the cell. Cytoplasm is where many reactions take place. The nucleus contains genetic material. A plant cell also has a supporting cell wall outside the membrane and often a large central vacuole.",
+          "Chloroplasts occur in photosynthetic cells. An onion bulb epidermal cell can have a cell wall yet show no chloroplasts. Use visible evidence when identifying a specimen. To find total microscope magnification, multiply the eyepiece and objective values. A larger image usually shows a smaller field of view."
+        ],
+        "question": "An eyepiece is ×10. A pupil swaps a ×4 objective for ×20 while viewing onion epidermis. Describe two changes to the view.",
+        "steps": [
+          "Calculate the totals. The first view is ×40 and the second is ×200.",
+          "The image of each cell is five times as long at the higher power. A smaller region of the specimen fits in view."
+        ],
+        "answer": "Individual cells appear larger and fewer complete cells can be seen. The cells themselves have stayed the same size.",
+        "check": "A missing chloroplast cannot rule out a plant cell. Look for the wall and identify which tissue was sampled.",
+        "hintZh": "先把目鏡和物鏡的倍數相乘，再想像同一視野內能放下多少個細胞。",
+        "reference": {
+          "title": "Label a microscope diagram by function",
+          "rows": [
+            [
+              "Part",
+              "Function",
+              "How to recognise its role"
+            ],
+            [
+              "Eyepiece and objective",
+              "Magnify the image",
+              "Their magnifications multiply."
+            ],
+            [
+              "Stage",
+              "Supports the slide",
+              "The specimen sits over the light path."
+            ],
+            [
+              "Diaphragm",
+              "Adjusts light reaching the specimen",
+              "Use it to change illumination."
+            ],
+            [
+              "Coarse focus",
+              "Moves the stage or lens a larger distance",
+              "Used for initial focusing at low power."
+            ],
+            [
+              "Fine focus",
+              "Makes smaller adjustments",
+              "Sharpens the image, especially at higher power."
+            ]
+          ]
+        }
       }
     }
   },
@@ -226,6 +276,51 @@
             "Gene on the DNA"
           ]
         }
+      },
+      "study": {
+        "title": "Build the levels of organisation",
+        "paragraphs": [
+          "A fertilised egg divides repeatedly. In ordinary body-cell division, genetic material is copied and distributed to the daughter cells. Increasing cell number helps an organism grow. Differentiation means cells develop structures suited to particular functions.",
+          "Follow scale in one direction. Similar specialised cells working together form a tissue. Several tissues form an organ, and organs cooperate in a system. In a leaf, thin surface tissue admits light while cells containing many chloroplasts absorb light for photosynthesis."
+        ],
+        "question": "A pupil calls the heart a tissue because it contains muscle cells. Use the levels of organisation to correct the answer.",
+        "steps": [
+          "Group similar muscle cells first. Together they form muscle tissue.",
+          "The heart includes other tissues too. These tissues cooperate to pump blood."
+        ],
+        "answer": "The heart is an organ made of several tissues. It works with blood vessels as part of the circulatory system.",
+        "check": "Do not move directly from one specialised cell to an organ without explaining the role of tissues.",
+        "hintZh": "由小至大排：細胞、組織、器官、系統。每升一級都要說明哪些部分一起工作。",
+        "reference": {
+          "title": "Order the structures carrying inherited information",
+          "rows": [
+            [
+              "Structure",
+              "Relationship",
+              "Exam wording"
+            ],
+            [
+              "Nucleus",
+              "Contains chromosomes in an ordinary nucleated cell",
+              "Cell division distributes copies to daughter cells."
+            ],
+            [
+              "Chromosome",
+              "Contains a long DNA molecule associated with proteins",
+              "Different genes occur along a chromosome."
+            ],
+            [
+              "DNA",
+              "Two strands form a double helix",
+              "Base sequence carries information."
+            ],
+            [
+              "Gene",
+              "A section of DNA",
+              "Many genes carry instructions for making particular proteins."
+            ]
+          ]
+        }
       }
     }
   },
@@ -330,6 +425,21 @@
           "unit": 4,
           "pdfStart": 16
         }
+      },
+      "study": {
+        "title": "Connect each sex cell to its role",
+        "paragraphs": [
+          "A sperm has a tail for movement and a nucleus carrying one set of chromosomes. An egg also carries one set and has a relatively large amount of cytoplasm. In humans, each sex cell usually contains 23 chromosomes. Fertilisation combines their genetic material.",
+          "Keep production, fertilisation and implantation separate. Ovaries produce egg cells. The oviduct is the usual site of fertilisation. The early embryo moves towards the uterus, where it can implant in the lining. Sperm are produced in the testes."
+        ],
+        "question": "A diagram labels an ovary A, an oviduct B and the uterine lining C. Trace the egg and give the usual chromosome number just after fertilisation.",
+        "steps": [
+          "Start where the egg is released. It travels from A into B, where a sperm may fertilise it.",
+          "Add the chromosome sets. An egg contributes 23 and a sperm contributes 23. Implantation occurs later at C."
+        ],
+        "answer": "A → B → C. Fertilisation in B usually produces a cell with 46 chromosomes. The early embryo can then implant in C.",
+        "check": "Calling C the usual site of fertilisation confuses the joining of sex cells with attachment of the embryo.",
+        "hintZh": "把排卵、受精、着床分別標在卵巢、輸卵管和子宮內膜的位置。"
       }
     }
   },
@@ -443,6 +553,56 @@
             "Embryo implants in uterus"
           ]
         }
+      },
+      "study": {
+        "title": "Follow the lining, egg and embryo on separate timelines",
+        "paragraphs": [
+          "Day one of a menstrual cycle is the first day of menstrual bleeding. The uterus sheds part of its lining. The lining later builds up again. Ovulation is the release of an egg from an ovary. Cycle length and the day of ovulation can vary.",
+          "After implantation, exchange at the placenta supports the developing baby. Oxygen and nutrients pass from maternal blood towards the fetal blood, while carbon dioxide passes the other way. The umbilical cord carries fetal blood between fetus and placenta. The two blood supplies normally remain separate."
+        ],
+        "question": "A diagram shows oxygen moving from maternal blood towards the fetus. Name the exchange organ and trace the final part of the route.",
+        "steps": [
+          "Locate the surface where the maternal and fetal circulations come close together. This is the placenta.",
+          "After oxygen enters fetal blood, that blood travels from the placenta to the fetus through the umbilical cord."
+        ],
+        "answer": "Oxygen crosses the placenta into fetal blood and is carried through the umbilical cord to the fetus.",
+        "check": "Drawing one continuous stream of maternal blood into the fetus misses the exchange across the placenta.",
+        "hintZh": "先認清胎盤是交換的位置，再沿臍帶追蹤胎兒的血液。",
+        "reference": {
+          "title": "Separate the changes around puberty and birth",
+          "rows": [
+            [
+              "Stage",
+              "What changes",
+              "How to recognise it"
+            ],
+            [
+              "Puberty",
+              "Hormones affect reproductive organs and secondary sexual characteristics.",
+              "Changes such as body hair or a changing voice develop over time."
+            ],
+            [
+              "Ovulation",
+              "An ovary releases an egg.",
+              "This is a single event within a cycle."
+            ],
+            [
+              "Implantation",
+              "An early embryo attaches to the uterine lining.",
+              "This follows fertilisation."
+            ],
+            [
+              "Pregnancy",
+              "The developing baby exchanges materials with the mother through the placenta.",
+              "The umbilical cord connects the fetus to the placenta."
+            ],
+            [
+              "Birth",
+              "Muscular contractions help move the baby out through the birth canal.",
+              "This is a later event than implantation."
+            ]
+          ]
+        }
       }
     }
   },
@@ -546,6 +706,21 @@
           "unit": 4,
           "pdfStart": 30
         }
+      },
+      "study": {
+        "title": "Distinguish a mechanism from a family decision",
+        "paragraphs": [
+          "To explain a contraceptive method, identify which event it aims to prevent. A condom provides a physical barrier that helps keep sperm from reaching an egg. Certain hormonal methods work mainly by preventing ovulation. The two explanations refer to different stages of reproduction.",
+          "A question about becoming parents may ask for a practical responsibility rather than a biological event. Caring for a baby takes time, supplies and reliable support. Link a specific need to a specific plan, such as arranging daily care when a parent is at work."
+        ],
+        "question": "One answer says “A condom prevents the ovaries from releasing eggs.” Identify the error and rewrite the explanation.",
+        "steps": [
+          "Name the event described in the answer. Releasing an egg is ovulation.",
+          "Identify where a barrier acts. It prevents sperm from entering the vagina when used correctly, making fertilisation less likely."
+        ],
+        "answer": "A condom acts as a barrier to sperm, reducing the chance that a sperm will reach and fertilise an egg.",
+        "check": "Preventing ovulation and reducing the chance that sex cells meet are different mechanisms.",
+        "hintZh": "先找出方法作用在哪一步：阻隔精子、抑制排卵，還是照顧嬰兒的實際安排？"
       }
     }
   },
@@ -649,6 +824,21 @@
           "unit": 4,
           "pdfStart": 34
         }
+      },
+      "study": {
+        "title": "Interpret a distribution before explaining inheritance",
+        "paragraphs": [
+          "Continuous variation includes measurements such as height. Values can lie between the recorded marks. Group them into intervals with clear boundaries. Discontinuous categories, such as ABO blood groups, are counted separately. Use a graph that keeps those categories distinct.",
+          "Genes and environment can both influence a characteristic. A resemblance between relatives is evidence worth investigating, but relatives may also share diet or surroundings. Make the conclusion as specific as the comparison permits."
+        ],
+        "question": "A class records heights in centimetres. One pupil is exactly 150 cm. The planned bars are “140–150” and “150–160”. What needs changing?",
+        "steps": [
+          "Notice that both labels include 150. A pupil could be counted twice.",
+          "Define adjacent intervals with one open end. Then place 150 in the second interval."
+        ],
+        "answer": "Use 140 ≤ height < 150 and 150 ≤ height < 160. Count the 150 cm pupil once in the second group.",
+        "check": "A graph showing many pupils of similar height does not on its own show how much of that similarity is inherited.",
+        "hintZh": "用剛好在分界線的數值測試分組，看看同一個人會否被計算兩次。"
       }
     }
   }

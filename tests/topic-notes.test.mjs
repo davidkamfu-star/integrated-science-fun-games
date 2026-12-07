@@ -34,3 +34,30 @@ test('all textbook topics open complete notes with a worked example and a separa
   }
   assert.equal(questions.size,186);
 });
+
+test('every revision page teaches a specific concept and shows an original worked answer with reasoning',async()=>{
+  const seen=new Set();
+  for(const unit of units){
+    const bank=JSON.parse(await readFile(new URL('../revision/units/'+unit.id+'.json',import.meta.url)));
+    for(const m of unit.missions){
+      const lesson=bank[m.id], s=lesson.notes.study;
+      assert.equal(s.paragraphs.length,2,m.id);
+      assert.equal(s.steps.length,2,m.id);
+      for(const text of [s.title,...s.paragraphs,s.question,...s.steps,s.answer,s.check,s.hintZh]){
+        assert.ok(text.trim(),m.id);
+      }
+      assert.match(s.hintZh,/\p{Script=Han}/u,m.id);
+      assert.ok(!seen.has(s.question),m.id);
+      seen.add(s.question);
+      assert.ok(![lesson.notes.example.question,lesson.exam.stem,lesson.retest.stem].includes(s.question),m.id);
+      const html=notePage(m,lesson,'','');
+      for(const target of ['detail-heading','work-heading','recall-title']){
+        assert.ok(html.includes('data-note-jump="'+target+'"') && html.includes('id="'+target+'"'),m.id);
+      }
+      assert.match(html,/Original worked question/);
+      assert.match(html,/Model answer/);
+      if(s.reference)assert.ok(s.reference.rows.every(row=>row.length===s.reference.rows[0].length),m.id);
+    }
+  }
+  assert.equal(seen.size,62);
+});

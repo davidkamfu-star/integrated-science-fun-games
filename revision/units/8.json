@@ -99,6 +99,21 @@
           "unit": 8,
           "pdfStart": 2
         }
+      },
+      "study": {
+        "title": "Trace a conducting path through the lamp",
+        "paragraphs": [
+          "A simple lamp has two separate contacts joined through a filament. For the lamp to light in a working cell circuit, there must be a conducting path from one cell terminal, through the filament, back to the other terminal. Both wires touching the same lamp contact will not provide that route.",
+          "In a schematic, follow drawn wires from connection to connection. Where a switch is open, the gap interrupts its branch. Where wires cross, use the diagram’s connection convention. A dot at a junction normally marks a connection."
+        ],
+        "question": "An intact lamp is in series with two switches. Switch S is closed and switch T is open. What happens if only S is opened and closed again?",
+        "steps": [
+          "Trace the single available route. It crosses both switches, so the gap at T always breaks it.",
+          "Changing S cannot complete the route while T stays open."
+        ],
+        "answer": "The lamp stays off. Both switches must be closed to provide a continuous path through the lamp.",
+        "check": "A closed switch completes only its own connection. Another gap elsewhere can still prevent current.",
+        "hintZh": "從電池一端出發，沿電線穿過燈絲，再找能否回到另一端。"
       }
     }
   },
@@ -203,6 +218,21 @@
           "unit": 8,
           "pdfStart": 6
         }
+      },
+      "study": {
+        "title": "Read current as a rate",
+        "paragraphs": [
+          "Current describes how much charge passes a point each second. One ampere means one coulomb per second. In one unbranched loop the same charge per second passes each component. A lamp transfers energy as charge passes through it.",
+          "Connect an ammeter in series in a circuit diagram so the branch current passes through it. Check whether the scale reads amperes or milliamperes. A reading of 0.040 A equals 40 mA. The zero after the decimal point changes the size of the value."
+        ],
+        "question": "A meter in a model circuit reads 0.12 A steadily for 30 s. How much charge passes the lamp?",
+        "steps": [
+          "Interpret 0.12 A as 0.12 coulomb passing each second.",
+          "Multiply the rate by the time. The calculation is 0.12 × 30."
+        ],
+        "answer": "Charge passing the lamp = 3.6 C in 30 s.",
+        "check": "Use amperes for current and coulombs for charge. They refer to different quantities.",
+        "hintZh": "A 是每秒通過的電荷量。知道時間後，用電流乘秒數求總電荷。"
       }
     }
   },
@@ -306,6 +336,21 @@
           "unit": 8,
           "pdfStart": 10
         }
+      },
+      "study": {
+        "title": "Follow energy from the cell to the components",
+        "paragraphs": [
+          "Voltage across two points measures energy transferred per unit charge between them. A 3 V supply gives 3 J per coulomb passing through the supply. A voltmeter measures a difference, so its two connections go across the two points being compared.",
+          "For cells in series, trace the direction in which each is connected. Voltages add for cells facing the same way. A cell facing the other way opposes the others. Mark the positive and negative terminals before doing arithmetic on a circuit diagram."
+        ],
+        "question": "In an ideal series battery, two 1.5 V cells face one way and a third faces the opposite way. Find the total voltage and energy supplied to 2 C.",
+        "steps": [
+          "Choose the direction of the two matching cells as positive. Total voltage = 1.5 + 1.5 − 1.5 = 1.5 V.",
+          "Use energy per coulomb. Each coulomb receives 1.5 J, so multiply by 2."
+        ],
+        "answer": "The battery supplies 3 J to 2 C of charge at a total voltage of 1.5 V.",
+        "check": "Adding the three printed ratings without checking orientation gives the wrong total.",
+        "hintZh": "順着同一方向看每枚電池的正負極，先決定加減，再計算總電壓。"
       }
     }
   },
@@ -408,6 +453,51 @@
           "pages": "127–140",
           "unit": 8,
           "pdfStart": 10
+        }
+      },
+      "study": {
+        "title": "Compare resistance using voltage and current together",
+        "paragraphs": [
+          "Resistance describes how much a component opposes current. At a given voltage, a component carrying a smaller current has a greater resistance. If the voltages differ, calculate voltage divided by current for each component before comparing them.",
+          "In a wire investigation, choose one factor at a time. Length, cross-sectional area, material and temperature can all affect resistance. A wire that warms up during repeated measurements introduces a second change, even if its length markings stay the same."
+        ],
+        "question": "Wire P carries 200 mA at 3.0 V. Wire Q carries 0.30 A at 6.0 V. Which has greater resistance at these readings?",
+        "steps": [
+          "Convert P to amperes. Its resistance is 3.0 ÷ 0.200 = 15 Ω.",
+          "For Q, divide 6.0 by 0.30 to obtain 20 Ω. Compare quantities in the same unit."
+        ],
+        "answer": "Q has greater resistance at the stated readings, 20 Ω compared with 15 Ω for P.",
+        "check": "Dividing volts by a number still in milliamperes will give the wrong numerical value in ohms.",
+        "hintZh": "比較電阻前先把 mA 化成 A，再把每組的電壓除以自己的電流。",
+        "reference": {
+          "title": "Predict how one change affects a wire",
+          "rows": [
+            [
+              "Change",
+              "Prediction",
+              "Conditions to keep fixed"
+            ],
+            [
+              "Use a longer wire.",
+              "Resistance increases.",
+              "Material, cross-sectional area and temperature"
+            ],
+            [
+              "Use a thicker wire.",
+              "Resistance decreases.",
+              "Material, length and temperature"
+            ],
+            [
+              "Use a different material.",
+              "Resistance may change.",
+              "Length, cross-sectional area and temperature"
+            ],
+            [
+              "Compare wires at different temperatures.",
+              "Temperature introduces another variable.",
+              "Compare at the same temperature to isolate a change in length."
+            ]
+          ]
         }
       }
     }
@@ -512,6 +602,21 @@
           "unit": 8,
           "pdfStart": 12
         }
+      },
+      "study": {
+        "title": "Redraw the branches between the same two junctions",
+        "paragraphs": [
+          "Components in series occupy the same path. The same current passes through both and their voltage drops add. Components in parallel share the same pair of junctions. They have the same voltage across them, and the main current splits between their branches.",
+          "A diagram may look different after wires are bent on the page. Label the junctions A and B and trace the two ends of each component. Two lamps whose ends both join A and B are in parallel, regardless of which lamp is drawn higher."
+        ],
+        "question": "Two lamps on separate branches of an ideal 6 V supply carry 0.20 A and 0.35 A. If the first branch opens, what remains at the second lamp?",
+        "steps": [
+          "The second lamp still connects to both supply terminals. Its voltage stays 6 V.",
+          "The open branch carries zero current. Assuming the second lamp is unchanged, it still carries 0.35 A."
+        ],
+        "answer": "The second lamp stays lit at 6 V. The supply current falls from 0.55 A to 0.35 A.",
+        "check": "Opening a branch differs from opening the main wire before the junction. Trace the complete route for the lamp concerned.",
+        "hintZh": "在兩個接線點寫上 A、B。若兩盞燈都獨立接在 A 和 B 之間，它們就是並聯。"
       }
     }
   },
@@ -625,6 +730,21 @@
             "Current in that path stops"
           ]
         }
+      },
+      "study": {
+        "title": "Distinguish the functions of protective features",
+        "paragraphs": [
+          "Read a household circuit as a diagram. Parallel branches allow appliances to operate independently at the supply voltage. A fuse in series opens the circuit when excessive current melts its element. A circuit breaker can also interrupt excessive current.",
+          "In an earthed metal-cased appliance, the earth connection provides a low-resistance route if a live conductor contacts the case. The resulting fault current allows appropriate protection to disconnect the supply. Insulation normally keeps live conductors separated from accessible surfaces."
+        ],
+        "question": "A printed circuit plan shows currents of 3 A, 7 A and 4 A in three parallel appliances. The shared lead is rated at 13 A. Evaluate this load.",
+        "steps": [
+          "Add the branch currents to find the current through the shared lead. The total is 14 A.",
+          "Compare the total with the rating, using the same units. The excess is 1 A."
+        ],
+        "answer": "The total load exceeds the 13 A rating, so the shared lead is overloaded even though each individual current is below 13 A.",
+        "check": "A rating applies to the part labelled. Do not compare only the largest branch with the rating of the shared lead.",
+        "hintZh": "找出哪些支路的電流會經過同一條電線，把它們相加後才跟該電線的額定值比較。"
       }
     }
   },
@@ -729,6 +849,21 @@
           "unit": 8,
           "pdfStart": 22
         }
+      },
+      "study": {
+        "title": "Keep energy, power and efficiency in separate columns",
+        "paragraphs": [
+          "Power is the rate of energy transfer. A device rated 1 kW transfers 1 kJ of energy each second at its rated operating conditions. For electricity bills, multiply power in kilowatts by time in hours to obtain kilowatt-hours. A kilowatt-hour is an energy unit.",
+          "Efficiency compares useful energy output with total energy input for the same operation. Multiply the fraction by 100 to express it as a percentage. For power readings over steady operation, useful power divided by input power gives the same fraction."
+        ],
+        "question": "A 500 W motor runs for 24 minutes. Its useful output power is 350 W. Find electrical energy used in kWh and efficiency.",
+        "steps": [
+          "Convert both units before multiplying. Input energy = 0.500 kW × (24 ÷ 60) h = 0.20 kWh.",
+          "Compare output with input power. Efficiency = 350 ÷ 500 × 100% = 70%."
+        ],
+        "answer": "The motor uses 0.20 kWh and converts 70% of its electrical input to useful output under these conditions.",
+        "check": "A shorter running time reduces energy used. It does not by itself change efficiency.",
+        "hintZh": "電費題先把 W 換成 kW、分鐘換成小時；效率則比較同一裝置的有用輸出與輸入。"
       }
     }
   }

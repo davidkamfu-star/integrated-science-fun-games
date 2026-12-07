@@ -97,6 +97,21 @@
           "unit": 6,
           "pdfStart": 2
         }
+      },
+      "study": {
+        "title": "Use particles to explain spreading",
+        "paragraphs": [
+          "In diffusion, moving particles spread from a region of higher concentration towards regions of lower concentration overall. Individual particles move in many directions. The concentration difference makes the net movement easier to see. Once evenly mixed, particles continue to move.",
+          "Brownian motion gives indirect evidence for particle movement. A visible speck can move irregularly as surrounding, much smaller particles strike it unevenly. The object observed through the microscope is the speck. The particle collisions are the explanation inferred from its motion."
+        ],
+        "question": "A drop of dye spreads in still water. Later, the colour looks uniform. What has changed and what is still happening?",
+        "steps": [
+          "Compare concentrations. Initially there is a high concentration near the drop. Later the concentrations across the beaker are similar.",
+          "Describe individual motion separately. Dye and water particles still move after the colour is uniform."
+        ],
+        "answer": "The dye particles have spread through the water. Random motion continues, with no overall concentration gradient across the beaker.",
+        "check": "Uniform colour does not mean that the particles have stopped.",
+        "hintZh": "平均分布描述整杯水的情況。再放大想一想：單一粒子是否仍然移動？"
       }
     }
   },
@@ -206,6 +221,21 @@
           "unit": 6,
           "pdfStart": 4
         }
+      },
+      "study": {
+        "title": "Draw the arrangement and movement separately",
+        "paragraphs": [
+          "To sketch the same sample in three states, use the same number and size of particles. In a solid, closely packed particles vibrate about fixed positions. In a liquid, neighbouring particles remain close but change positions. Gas particles are generally far apart and move freely between collisions.",
+          "Explain each property with the relevant part of the model. A liquid changes shape because its particles can move past each other. Its volume changes little under ordinary pressure because the particles are already close together. These two properties need different explanations."
+        ],
+        "question": "A sealed syringe contains air and another contains water, each with no other contents. Why can the air volume decrease much more under the same push?",
+        "steps": [
+          "Compare spacing before compression. Gas has much larger gaps between particles than liquid water.",
+          "Consider what changes when the plunger moves. The gas particles move closer together while retaining their size."
+        ],
+        "answer": "Air compresses more because the gaps between gas particles can shrink substantially. Liquid water has much less space available.",
+        "check": "Shrinking the circles in a particle drawing suggests the particles themselves became smaller.",
+        "hintZh": "壓縮氣體時縮小的是粒子間的空隙。畫圖前後，粒子的大小和數目保持相同。"
       }
     }
   },
@@ -311,6 +341,21 @@
           "unit": 6,
           "pdfStart": 6
         }
+      },
+      "study": {
+        "title": "Keep a mass ledger for a solution",
+        "paragraphs": [
+          "A soluble solid disperses among solvent particles. At the visible scale the solid can disappear from view, but its particles remain in the solution. In a closed system without loss, total mass stays the same. Dissolving is different from melting a pure solid by heating.",
+          "Masses add, while measured volumes need not add exactly when substances mix. Particle spacing and packing may change. When reading a balance, check whether the container has been included or tared before comparing values."
+        ],
+        "question": "An empty jar weighs 48 g. The jar plus water weighs 128 g. After a solid dissolves, the closed jar and solution weigh 140 g. Find the solid mass and solution mass.",
+        "steps": [
+          "Compare the two totals containing the same jar. The solid added is 140 − 128 = 12 g.",
+          "Remove the jar once to find the mass of the whole solution. The water alone weighed 128 − 48 = 80 g."
+        ],
+        "answer": "The solid has mass 12 g. The solution has mass 140 − 48 = 92 g, equal to 80 g of water plus 12 g of solid.",
+        "check": "Subtract the container only when the quantity asked for excludes it.",
+        "hintZh": "先標清楚磅上有沒有容器。求加入的物質時，比較兩個包含同一容器的總質量。"
       }
     }
   },
@@ -415,6 +460,21 @@
           "unit": 6,
           "pdfStart": 6
         }
+      },
+      "study": {
+        "title": "Predict the bend of a bimetallic strip",
+        "paragraphs": [
+          "When a solid is warmed, its particles vibrate more and their average separation generally increases. The particles retain their size. For a fixed mass, an increase in volume lowers density. In an expansion question, check whether the sample can move freely or is fixed to another material.",
+          "In a strip made of two bonded metals, the sides remain joined. On heating from its straight state, the side that would expand more must follow a longer curve on the outside. Sketch the outside and inside arcs before predicting which metal lies where."
+        ],
+        "question": "Metal X expands more than Y for the same temperature rise. They are bonded as a straight strip. On heating, which metal is on the inside of the bend?",
+        "steps": [
+          "Compare the lengths the metals would reach if free. X would become longer than Y.",
+          "Identify the shorter path around a bend. This is the inside arc."
+        ],
+        "answer": "Y lies on the inside and X lies on the outside. The strip bends towards Y.",
+        "check": "Both metals can expand. Being on the shorter arc does not mean that Y contracted on heating.",
+        "hintZh": "畫一個彎位，沿內外兩條弧走一次。較長的那條弧應是哪一種金屬？"
       }
     }
   },
@@ -528,6 +588,21 @@
             "Pressure rises"
           ]
         }
+      },
+      "study": {
+        "title": "Distinguish the force on one wall from pressure",
+        "paragraphs": [
+          "Gas particles rebound from a wall and exert forces on it. Pressure describes the force per unit area. In a closed container of fixed volume, heating makes the particles move faster on average. Their collisions with a wall become more frequent and have greater changes of momentum on average.",
+          "For a movable boundary, compare the pressures on its two sides. If the forces on opposite faces balance and friction is negligible, the boundary can stay still. A pressure difference acts over the face and can cause movement."
+        ],
+        "question": "Air is trapped in a syringe. A pupil slowly halves its volume and lets it return to room temperature. Why does the pressure rise?",
+        "steps": [
+          "Keep track of what was held fixed. No particles escaped and the final temperature is the same.",
+          "At the smaller volume particles travel a shorter distance between wall collisions. A given wall area receives collisions more frequently."
+        ],
+        "answer": "More frequent collisions per unit area increase the pressure of the trapped air.",
+        "check": "Explaining the final result by saying that the particles stayed hotter ignores the stated final temperature.",
+        "hintZh": "先固定粒子數和末態溫度，再比較每單位面積器壁受到碰撞的頻率。"
       }
     }
   },
@@ -633,6 +708,21 @@
           "unit": 6,
           "pdfStart": 16
         }
+      },
+      "study": {
+        "title": "Use displacement to find an irregular volume",
+        "paragraphs": [
+          "For an object that can be fully submerged without dissolving or trapping air, its volume equals the increase in water volume. Read both levels in the same cylinder. The final reading includes the water already there. One millilitre of displaced water equals one cubic centimetre.",
+          "Density compares mass with volume. A hollow vessel may have a high-density shell and a lower average density when its enclosed air is included. Use the mass and volume of the whole object when deciding whether its average density is above or below that of the liquid."
+        ],
+        "question": "A 54 g stone raises a cylinder reading from 32 mL to 52 mL. Find its density and predict its behaviour in water of density 1.0 g/cm³.",
+        "steps": [
+          "Object volume = 52 − 32 = 20 mL = 20 cm³. The cylinder’s final reading is not the object volume.",
+          "Density = mass ÷ volume = 54 ÷ 20 = 2.7 g/cm³. Compare densities using the same units."
+        ],
+        "answer": "The stone should sink because 2.7 g/cm³ is greater than 1.0 g/cm³.",
+        "check": "Heavy objects can float if their overall volume is large enough. Mass alone cannot decide.",
+        "hintZh": "物件體積是水面上升的差值。密度計算中，分母只用這個差值。"
       }
     }
   }

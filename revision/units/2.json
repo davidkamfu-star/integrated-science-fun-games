@@ -74,6 +74,11 @@
           "Less ice"
         ],
         [
+          "4",
+          "0",
+          "Last ice just melts"
+        ],
+        [
           "5",
           "8",
           "Liquid only"
@@ -108,6 +113,51 @@
           "pages": "80–91",
           "unit": 2,
           "pdfStart": 2
+        }
+      },
+      "study": {
+        "title": "Read a heating curve from left to right",
+        "paragraphs": [
+          "On a rising section, use the vertical axis to see how the temperature changes. Before melting, the particles of ice vibrate more vigorously about fixed positions as the ice warms. On the melting plateau, solid ice and liquid water coexist. Energy continues to enter and allows particles to leave the fixed arrangement.",
+          "After the last ice melts, further heating raises the temperature of the liquid. For pure water at normal atmospheric pressure, both melting and freezing can give a horizontal section at 0 °C. Use the direction of energy transfer and the states before and after to identify which change took place."
+        ],
+        "question": "A heater stays on. Pure ice first reaches 0 °C at 3 min. The last ice melts at 7 min. At 9 min the water is at 6 °C. Describe and explain the flat section.",
+        "steps": [
+          "Locate both ends on the time axis. The plateau runs from 3 to 7 min, so melting lasts 7 − 3 = 4 min.",
+          "Separate the thermometer reading from the energy transfer. The temperature is constant while the sample changes from solid to liquid."
+        ],
+        "answer": "From 3 to 7 min the temperature stays at 0 °C. The ice absorbs energy to melt as particles leave their fixed positions. Once all the ice has melted, the liquid warms.",
+        "check": "Give both times if the question asks for the interval. Give 4 min if it asks for the duration.",
+        "hintZh": "用手指沿橫線找左右兩端。時段寫「由幾分至幾分」，歷時才用兩個時間相減。",
+        "reference": {
+          "title": "Recognise water changing state",
+          "rows": [
+            [
+              "Observation",
+              "Where the change happens",
+              "Energy transfer for the water"
+            ],
+            [
+              "Wet floor dries below 100 °C",
+              "Liquid surface",
+              "Water absorbs energy during evaporation."
+            ],
+            [
+              "Bubbles of vapour form in boiling water",
+              "Throughout the liquid",
+              "Water absorbs energy during boiling."
+            ],
+            [
+              "Mist forms above a kettle",
+              "Water vapour meets cooler air",
+              "Water releases energy as it condenses to droplets."
+            ],
+            [
+              "Ice grows in a tray",
+              "At the freezing surface",
+              "Water releases energy as it freezes."
+            ]
+          ]
         }
       }
     }
@@ -226,6 +276,21 @@
             "Precipitation returns water"
           ]
         }
+      },
+      "study": {
+        "title": "Follow a drop through the cycle",
+        "paragraphs": [
+          "Evaporation takes place at the surface. Some water molecules have enough energy to escape into the air. A larger exposed surface gives more molecules an opportunity to leave at the same moment. Moving air carries water vapour away from the surface.",
+          "Rising moist air can cool. Some vapour condenses into tiny droplets, making a cloud visible. Droplets can grow and fall as rain. Rain may run downhill into streams or soak into the ground before returning to a river or sea. These are alternative routes for the same water."
+        ],
+        "question": "Two identical wet cloths start with 24 g of water each. After one hour, the spread cloth holds 8 g and the folded cloth holds 18 g. Compare evaporation.",
+        "steps": [
+          "Find the water lost by each cloth. The spread cloth loses 16 g and the folded cloth loses 6 g.",
+          "Connect the difference to exposed area, assuming the cloths experienced the same temperature and airflow."
+        ],
+        "answer": "The spread cloth lost 10 g more water in an hour. Its larger exposed wet surface allowed faster evaporation.",
+        "check": "The mass remaining and the mass evaporated answer different questions. Label each value.",
+        "hintZh": "衣物失去的水量等於原有水量減剩餘水量。比較同一段時間內的減幅。"
       }
     }
   },
@@ -328,6 +393,46 @@
           "pages": "104–115",
           "unit": 2,
           "pdfStart": 6
+        }
+      },
+      "study": {
+        "title": "Scale a solubility value to your sample",
+        "paragraphs": [
+          "A solubility of 36 g per 100 g of water at a stated temperature gives a mass ratio. For 50 g of water, only half that mass of solute can dissolve at that temperature. In a saturated solution, the liquid has dissolved as much of that solute as it can under those conditions.",
+          "If the temperature changes, use the new solubility before deciding whether crystals appear. Compare the amount already dissolved with the new maximum. Excess solute can crystallise. Stirring can speed up reaching saturation without changing that maximum at a fixed temperature."
+        ],
+        "question": "A salt dissolves up to 50 g per 100 g water when warm and 30 g when cool. A warm saturated solution contains 40 g of water. How much crystallises on cooling if no water is lost?",
+        "steps": [
+          "Scale the warm value to 40 g of water. Initially dissolved salt = 50 × 40 ÷ 100 = 20 g.",
+          "Scale the cool value the same way. The water can now hold 30 × 40 ÷ 100 = 12 g."
+        ],
+        "answer": "Mass of crystals = 20 − 12 = 8 g after the solution settles at the lower temperature.",
+        "check": "The denominator is the mass of water. Using the mass of the entire solution changes the ratio.",
+        "hintZh": "先圈出「每 100 g 水」。按實際水量換算，再比較冷卻前後能溶解的質量。",
+        "reference": {
+          "title": "Separate three quantities in a dissolving question",
+          "rows": [
+            [
+              "Term",
+              "What it tells you",
+              "Example at a fixed temperature"
+            ],
+            [
+              "Rate of dissolving",
+              "How quickly solute dissolves",
+              "The same mass of fine crystals dissolves in less time."
+            ],
+            [
+              "Solubility",
+              "Maximum mass dissolving in a specified amount of solvent",
+              "32 g of a salt per 100 g of water"
+            ],
+            [
+              "Mass of solution",
+              "Combined mass of solvent and dissolved solute",
+              "100 g water plus 32 g dissolved salt gives 132 g."
+            ]
+          ]
         }
       }
     }
@@ -442,6 +547,21 @@
             "Liquid distillate collects"
           ]
         }
+      },
+      "study": {
+        "title": "Decide which substance you need to collect",
+        "paragraphs": [
+          "Trace each material through the apparatus. A filter holds back suspended particles larger than its pores. The solid on the paper is the residue. Water and dissolved salt pass through together as the filtrate. A clear filtrate can therefore contain dissolved material.",
+          "In simple distillation, water evaporates from the heated mixture and condenses on a cooler surface. The condensed liquid collected is the distillate. Non-volatile salt stays behind. If the desired product is salt, collecting the distillate would give the wrong product."
+        ],
+        "question": "A mixture contains sand, salt and water. How could a separation diagram show sand and fresh water collected separately?",
+        "steps": [
+          "First follow the sand. It remains on filter paper while salt solution passes through.",
+          "Then follow the water. It vaporises from the filtrate, cools in the condenser and is collected as liquid."
+        ],
+        "answer": "Sand is the residue from filtration. Water is the distillate from distilling the filtrate, and the salt remains in the distillation vessel.",
+        "check": "A condenser changes vapour to liquid. It does not filter dissolved salt out of water.",
+        "hintZh": "想像自己跟着一粒沙、一粒鹽和一滴水走。哪一種留在濾紙，哪一種最後在接收器？"
       }
     }
   },
@@ -555,6 +675,21 @@
             "Treated water enters supply"
           ]
         }
+      },
+      "study": {
+        "title": "Read a water-treatment report",
+        "paragraphs": [
+          "Appearance, suspended particles and microorganisms are different measures of water quality. Settling and filtering can lower the number of visible particles. Disinfection targets microorganisms that may remain after this stage. Good results for one measure alone cannot establish the others.",
+          "In a flow chart, match each addition to its purpose. Chlorination is a disinfection step. Fluoridation adjusts fluoride concentration for dental health. A table of particle counts cannot tell you which fluoride concentration the water has."
+        ],
+        "question": "Three samples give these readings. Before filtration there are 60 suspended particles per test volume. After filtration there are 4. The microorganism measure falls only after the next stage. What does the evidence support?",
+        "steps": [
+          "Compare like readings. The particle count falls by 56 over the filtration stage.",
+          "Locate the second change. The fall in the microorganism measure occurs later, so use that observation for disinfection."
+        ],
+        "answer": "Filtration reduced suspended particles. A separate treatment stage reduced the measured microorganisms.",
+        "check": "The word clear describes appearance. It cannot establish that a water sample is safe to drink.",
+        "hintZh": "把懸浮粒子和微生物的數據分開看，各自在甚麼工序後減少？"
       }
     }
   },
@@ -659,6 +794,21 @@
           "unit": 2,
           "pdfStart": 14
         }
+      },
+      "study": {
+        "title": "Explain why a polluted stream can lose oxygen",
+        "paragraphs": [
+          "A nutrient entering water can have effects some distance from the source. Extra nutrients may stimulate algal growth. When much of that material dies, decomposers break it down and use dissolved oxygen in respiration. Fish may then have less oxygen available.",
+          "Choose a measure that fits the cause. Keeping fertiliser out of runoff limits a nutrient input. Repairing leaking pipes conserves treated water. These actions solve different problems, so refer to the observation in the question when choosing one."
+        ],
+        "question": "A stream below farmland has thick algal growth and less dissolved oxygen than the upstream stretch. Suggest a cause and a useful comparison.",
+        "steps": [
+          "Identify a plausible input. Rain can carry fertiliser from soil into the stream.",
+          "Compare nutrient concentrations upstream and downstream under similar conditions. This tests one link in the explanation."
+        ],
+        "answer": "Nutrient runoff could increase algal growth. Decomposition of dead algae uses oxygen. Higher downstream nutrient readings would support the proposed input.",
+        "check": "A difference between two sites supports investigation. On its own it cannot identify the only source of pollution.",
+        "hintZh": "由肥料寫到魚，補上中間兩步：藻類增多、分解者呼吸消耗水中氧。"
       }
     }
   }
