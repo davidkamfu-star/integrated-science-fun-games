@@ -23,7 +23,7 @@ test('A mistake shortens the next delay. Review files do not change independent 
 });
 test('Learning path from word retrieval to the independent question and retest',async()=>{
  const els={},events={};
- const el=id=>els[id]??={id,value:'',style:{},classList:{add(){},remove(){}},getBoundingClientRect:()=>({top:0}),querySelector:el,querySelectorAll:()=>[],scrollIntoView(){},isConnected:false};
+ const el=id=>els[id]??={id,value:'',style:{},setAttribute(){},classList:{add(){},remove(){}},getBoundingClientRect:()=>({top:0}),querySelector:el,querySelectorAll:()=>[],scrollIntoView(){},isConnected:false};
  globalThis.document={getElementById:el};globalThis.window={scrollTo(){},addEventListener(k,f){events[k]=f}};
  globalThis.location={hash:'#2.1'};globalThis.matchMedia=()=>({matches:true});globalThis.cancelAnimationFrame=()=>{};
  await import('../english/app.js');
@@ -35,6 +35,7 @@ test('Learning path from word retrieval to the independent question and retest',
  }
  for(const l of lessons){
   location.hash='#'+l.id+'/start';events.hashchange();
+  assert.ok(view().includes('value="'+l.id+'" selected>'),l.id);
   const words=dictionary(l).words;
   for(const w of l.key.slice(0,3))choose(words[w].meaning);
   click('step1');const cmd=l.chunks[0];choose(cmd);choose(words[cmd.toLowerCase()].meaning);choose(l.chunks[l.focus]);

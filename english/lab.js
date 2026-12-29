@@ -37,6 +37,7 @@ export function enterLab(l,pass){
      $('values').textContent=Number(a.time.toFixed(3))+' s  ·  Ice '+fmt(a.ice)+' g  ·  Water '+fmt(a.liquid)+' g';
      if(mode)drawParticles($('micro'),a,quiet);else viewer?.draw(a,running);
      $('chart').innerHTML=chart(a,readings(watts).filter((_,i)=>log[i]),false,false);
+     $('chart').querySelector?.('svg')?.setAttribute('aria-label',fmt(a.temp)+' °C after '+Number(a.time.toFixed(3))+' s at '+watts+' W.');
      if(!viewer){
        const i=Math.round(a.fraction*8);host.style.backgroundPosition=i%3*50+'% '+Math.floor(i/3)*50+'%';
      }
@@ -118,5 +119,5 @@ export function labHTML(l){
  <div class="scene"><div id="model" class="${ice?'ice':''}"></div><div id="detail" hidden><canvas id="micro" role="img"></canvas></div><span id="probe"></span><div id="zoom" hidden><button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button></div></div>
  <b id="values"></b><input id="scrub" type="range" aria-label="Timeline" min="0" max="1000" value="0">
  <div class="instruments"><button class="main" id="play">Play</button><button id="reset" aria-label="Rewind">↤</button><select id="speed" aria-label="Playback rate"><option value=".5">½×</option><option selected value="1">1×</option><option value="2">2×</option></select><button id="nextStop">${ice?'Next stop':'Last step'}</button><button class="sun" id="save">Save reading</button></div>
- <p id="signal" role="status">Drag to rotate. Tap the timeline to rewind.</p><div id="ledger"></div><button class="main" id="labnext" hidden>Check my evidence →</button><div id="chart"></div><small>${ice?'Ideal model with no heat loss. Playback at 1× shows 10 heating seconds per real second. Changing power starts a new evidence pair.':'Illustrative records. The exhibit is a simplified model. Use the readings for exact values.'}</small>`;
+ <p id="signal" role="status">Drag to rotate. Tap the timeline to rewind.</p><div id="ledger"></div><button class="main" id="labnext" hidden>Check my evidence →</button><div id="chart"></div><small>${ice?'Ideal model with no heat loss. Playback at 1× shows 10 heating seconds per real second. Changing power starts a new evidence pair.':'Illustrative records in a simplified model. Proposed explanations may be wrong. Check them against the evidence.'}</small>`;
 }

@@ -1,7 +1,7 @@
 import {vocabulary as V,commands,esc,dictionary,question,speak,mix} from './language.js';
 import {get,put,stats,wordDialog,wordCheck,schedule,today,backup,restore} from './records.js';
 import {lessons,forReview} from './lessons.js';
-import {labHTML,enterLab,isIce,evidence} from './lab.js';
+import {labHTML,enterLab,isIce,evidence} from './lab.js?v=2';
 import {units} from '../assets/fieldbook-data.js';
 const $=id=>document.getElementById(id),root=$('app');
 const steps=['Words','Decode','3D lab','Build','Write','Exam'];
@@ -18,7 +18,7 @@ function page(html){
 function frame(body,short=false){
  const r=get(l.id),ice=isIce(l);
  document.title=l.id+' · '+l.title+' | Science English';
- page(`<div class="route"><a href="#topics">‹ Science English</a><select id="jump" aria-label="Change topic">${lessons.map(x=>'<option value="'+x.id+'" '+(x===l?'selected':'')+'>'+x.id+' · '+esc(x.title)+'</option>').join('')}</select></div>
+ page(`<div class="route"><a href="#topics">‹ Science English</a><select id="jump" aria-label="Change topic">${lessons.map(x=>'<option value="'+x.id+'" '+(x.id===l.id?'selected':'')+'>'+x.id+' · '+esc(x.title)+'</option>').join('')}</select></div>
  <section class="cover"><div><small>UNIT ${l.id} &nbsp; / &nbsp; READ · INVESTIGATE · WRITE</small><h1>${esc(l.title)}</h1><div class="links">${go('../revision/#'+l.id+'/learn','Notes')}${go(ice?'../lab/melting/':'../quest/#'+l.id,'Full 3D mission')}${go('../revision/#'+l.id+'/exam','Direct exam ↗')}</div></div><div class="island" style="background-position:${((parseInt(l.id)-1)%4)*100/3}% ${Math.floor((parseInt(l.id)-1)/4)*50}%"></div></section>
  <div class="steps">${steps.map((s,i)=>act('step'+i,((r.done.includes(i)||i===5&&stats(l.id).exam===2)?'✓ ':i+1+' ')+s,i===stage?'active':'')).join('')}</div>
  <div class="work ${stage===2?'lab':''}"><section class="card focus" id="activity" tabindex="-1"><small>${short?'REVIEW':'STEP '+(stage+1)+' / 6'} &nbsp; · &nbsp; ${steps[stage].toUpperCase()}</small>${body}<div id="feedback" role="status"></div></section>
@@ -64,12 +64,13 @@ function respond(i){
    fail(quiz.category,tip+' Try again.');return
  }
  const buttons=root.querySelectorAll('.answers button');buttons.forEach((b,j)=>{b.disabled=true;if(j===i)b.classList.add('right')});
- $('feedback').innerHTML='<b>✓ '+(quiz.wrong?'Corrected':'Correct')+'</b> '+esc(quiz.reason)+'<div>'+next('accept')+'</div>';
+ $('feedback').innerHTML='<b>✓ '+(quiz.wrong?'Corrected':'Correct')+'</b> '+esc(stage===0?d.words[currentWord].zh+' · '+quiz.reason:quiz.reason)+'<div>'+next('accept')+'</div>';
 }
 function vocab(){
  if(part===deck.length){if(!reviewMode)done(0);frame('<h2>Words in context</h2>'+deck.map(w=>'<p>'+word(w)+' '+esc(d.words[w].example)+'</p>').join('')+next('step1','Decode the question →')+act('step0','Practise more words'));return}
  currentWord=deck[part];const entry=d.words[currentWord];
- const rivals=mix([...new Set([...l.key,'increase','decrease','explain','compare','remain','absorb','temperature'].filter(k=>k!==currentWord&&d.words[k]))]).slice(0,2);
+ const close=[['constant','remains constant','remain','same','fixed','equal'],['energy','thermal energy','kinetic energy'],['change of state','melting','melting point'],['compare','compared with'],['explain','give a reason'],['evidence','justify','support your answer with evidence']].find(group=>group.includes(currentWord))||[];
+ const rivals=mix([...new Set([...l.key,'increase','decrease','explain','compare','remain','absorb','temperature'].filter(k=>k!==currentWord&&!close.includes(k)&&d.words[k]))]).slice(0,2);
  choices('What does this mean?',entry.word,entry.meaning,rivals.map(k=>d.words[k].meaning),entry.example,'Vocabulary',()=>{part++;vocab()},`<div class="row">${act('hear','▶ Hear word')}${word(entry.word)}<small>${part+1} / ${deck.length}</small></div><p>${esc(entry.example)}</p>`);
 }
 function decode(){
@@ -140,6 +141,7 @@ function route(){
  window.speechSynthesis?.cancel();window.scrollTo(0,0);
  l=lessons.find(x=>x.id===id)||lessons[0];l=forReview(l,Object.keys(get(l.id).known));d=dictionary(l);
  if(id==='topics')return directory();if(id==='academy')return academy();if(id==='progress')return report();
+ if(mode==='lab'){step(2);return}if(mode==='decode'){step(1);return}if(mode==='write'){step(4);return}
  if(mode==='review'){deck=[...new Set([...stats(l.id).due,...get(l.id).saved])].filter(k=>d.words[k]);if(deck.length){stage=0;part=0;reviewMode=true;return vocab()}}
  step(mode==='exam'?5:mode==='start'?0:get(l.id).stage);
 }
