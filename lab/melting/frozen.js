@@ -215,8 +215,17 @@ function renderTask(){
 }
 function advance(s){
   game.step=s;
+  if(s===3)notice('The curve now shows the full run. Look for your two gold dots.');
+  if(s===5)notice('Compare the flat sections. The dashed lines show all three power settings.');
+  if(s===6)notice('Your ice experiment is saved. Apply the same reasoning to a new solid.');
   renderTask();save();
-  if(s!==1)focusPanel('mission');
+  if(s!==1){
+    if(!matchMedia('(max-width:900px)').matches){
+      el('mission').scrollIntoView({block:'nearest'});
+    }else if(s===2||s===3||s===5){
+      focusPanel('stage');
+    }else focusPanel('mission');
+  }
 }
 el('task').addEventListener('click',e=>{
   const key=e.target.closest('[data-answer]')?.dataset.answer;
@@ -296,6 +305,11 @@ el('overlay').onclick=()=>{game.comparison=!game.comparison;setView('graph');sav
 for(const b of document.querySelectorAll('[data-view]'))b.onclick=()=>setView(b.dataset.view);
 el('restart').onclick=()=>{
   if(!confirm('Clear this mission, its draft and its readings on this device?'))return;
+  try{
+    const key='science-melting-replay-evidence-v1';
+    const previous=JSON.parse(localStorage.getItem(key));
+    if(game.pair && JSON.stringify(previous?.evidence)===JSON.stringify(game.pair))localStorage.removeItem(key);
+  }catch{/* Storage is optional. */}
   stop();game=fresh();setView('bench');displayLog();renderTask();save();
   notice('New investigation. Make your prediction.');window.scrollTo(0,0);
 };
@@ -320,7 +334,7 @@ el('lite').onclick=()=>showIllustration(!illustrated);
 el('lite').disabled=true;
 renderTask();displayLog();
 setView(game.step===2?'particles':[3,5].includes(game.step)?'graph':'bench');
-import('./frozen-bench.js').then(async ({createBench})=>{
+import('./frozen-bench.js?v=2').then(async ({createBench})=>{
   bench=await createBench(el('scene'),fallback);
   el('lite').disabled=false;
   showIllustration(false);

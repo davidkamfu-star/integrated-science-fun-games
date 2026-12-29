@@ -83,9 +83,17 @@ export async function createBench(host,onLoss) {
   const parts=readBench(await response.arrayBuffer());
   const scene=new T.Scene();
   scene.add(...parts);
-  const renderer=new T.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'});
-  renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.8));
-  renderer.outputColorSpace=T.SRGBColorSpace;
+  let renderer;
+  const canvas3D=document.createElement('canvas');
+  const context=canvas3D.getContext('webgl2',{alpha:true,antialias:true,powerPreference:'low-power'});
+  if(context){
+    renderer=new T.WebGLRenderer({canvas:canvas3D,context,alpha:true,antialias:true});
+    renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.8));
+    renderer.outputColorSpace=T.SRGBColorSpace;
+  }else{
+    const {softwareRenderer}=await import('./software-view.js');
+    renderer=softwareRenderer(parts);
+  }
   const canvas=renderer.domElement;
   canvas.tabIndex=0;
   canvas.setAttribute('aria-label','3D beaker. Drag or use arrow keys to rotate. Use plus and minus to zoom. Press Home to reset.');
@@ -97,7 +105,7 @@ export async function createBench(host,onLoss) {
   scene.add(key,rim,new T.HemisphereLight(0xffffff,0xb0cbe9,1.93));
   let yaw=.265, pitch=.30, zoomLevel=1;
   function render(){
-    const d=9.3/zoomLevel*Math.max(1,1.06/camera.aspect);
+    const d=9.95/zoomLevel*Math.max(1,1.06/camera.aspect);
     camera.position.set(d*Math.sin(yaw)*Math.cos(pitch),1.88+d*Math.sin(pitch),d*Math.cos(yaw)*Math.cos(pitch));
     camera.lookAt(0,1.88,0);
     renderer.render(scene,camera);
