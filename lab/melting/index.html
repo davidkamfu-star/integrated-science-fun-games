@@ -1,22 +1,95 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#124b54">
-<title>The thermometer is stuck. Is it broken? · Integrated Science</title>
-<link rel="icon" href="../../assets/favicon.svg"><link rel="stylesheet" href="./lab.css"><script type="module" src="./lab.js"></script></head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eef4fc">
+<title>The Frozen Laboratory · Science Hub</title>
+<link rel="icon" href="../../assets/favicon.svg">
+<link rel="stylesheet" href="frozen.css">
+<script type="module" src="frozen.js"></script>
+</head>
 <body>
-<header class="top"><div class="top-in"><a href="../../#mission-2.1" class="back">‹ <span>Unit 2.1 · Water</span></a><span class="lab-name"><i aria-hidden="true">⚗</i> Integrated Science Lab</span></div></header>
+<header><nav>
+  <a class="brand" href="../../"><span aria-hidden="true">✳</span>Science Hub</a>
+  <a class="unit" href="../../#mission-2.1">Unit 2.1 · Water</a>
+  <a class="notes" href="../../revision/#2.1/learn">Revision notes ↗</a>
+</nav></header>
 <main>
-<div class="title-row"><div><p class="eyebrow">Phase changes / Investigation 2.1</p><h1>The thermometer is stuck.<br class="wrap"> Is it broken?</h1><p class="intro">Collect two readings while ice is melting. Use them to give your verdict.</p><a class="mobile-start" href="#mission-title">Make a prediction</a></div><div class="badge-label" id="badge-label" hidden>✓ Evidence Detective</div></div>
-<div class="layout">
-<section class="bench card" aria-label="Interactive lab bench">
-<div class="bench-heading"><h2>Lab bench</h2><span class="view-tag" id="view-tag">Loading bench</span></div>
-<div class="viewport" id="viewport"><div id="fallback" hidden></div><div class="overlay"><div class="digital"><span>Temperature</span><b id="temperature">−10.0 °C</b></div><div class="heater-led" id="heater-led"><i></i><span>Heater off</span></div></div>
-<div class="view-tools" aria-label="View controls"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="reset-view" aria-label="Reset view" title="Reset view">↺</button></div></div>
-<div class="bench-bottom"><div class="reading-strip"><div><small>Lab time</small><strong id="clock">0 s</strong></div><div><small>Ice</small><strong id="ice">50.0 g</strong></div><div><small>Water</small><strong id="liquid">0.0 g</strong></div><div><small>Sample</small><strong id="mass">50 g</strong></div></div>
-<div class="transport"><button id="heater" class="control" aria-pressed="false">Heater off</button><button id="pause" class="control">Resume clock</button><button id="record" class="primary">Take reading</button></div>
-<div class="view-note"><span id="gesture">Drag to rotate · use + / − to zoom</span><button id="mode" class="text-btn">Use 2D</button></div></div></section>
-<section class="mission card" aria-labelledby="mission-title"><div id="stage-rail" class="rail" aria-hidden="true"></div><div class="mission-top"><span class="eyebrow" id="step-count"></span><h2 id="mission-title"></h2></div><div id="task"></div><div id="message" role="status" class="message" hidden></div></section>
-<section class="graph-card card" id="graph-card"><div class="card-head"><h2>Temperature–time graph</h2><span id="graph-legend">Your readings</span></div><svg id="graph" viewBox="0 0 550 246" role="group" aria-label="Graph of sample temperature in degrees Celsius against time in seconds"></svg><div id="segment-list" class="segments"></div></section>
-<section class="log-card card"><div class="card-head"><h2>Evidence log</h2><span id="log-count">0 readings</span></div><div id="log"></div></section></div>
-<p class="notes"><a href="./replay/">Replay heating and inspect the particles</a> · <a href="../../revision/#2.1/guide">Use melting readings in a written answer</a> · <a href="../../revision/#2.1/exam">Try a new exam question</a></p>
-<details class="notes"><summary>Model, controls and textbook reference</summary><p>Pure water at normal atmospheric pressure. All heater energy goes into the sample; the model ignores heat loss to the room. Switching off holds the current state. The lab clock runs faster than real time. The 100 W heater uses the same power in both runs.</p><p>Use Tab and Enter for controls. With the 3D view focused, use the arrow keys to rotate, + or − to zoom and Home to reset the view. The 2D bench supports the complete investigation.</p><p>Unit 2.1, printed pp. 84–88 / PDF pp. 6–10. The model follows melting and early liquid warming, ending at 8 °C.</p></details>
-</main></body></html>
+  <div class="opening">
+    <div><h1>The Frozen Laboratory</h1><p>The thermometer is stuck at 0 °C. Is it broken?</p></div>
+    <div id="progress" aria-label="Investigation progress"></div>
+  </div>
+  <a href="#mission" id="shortcut">Make a prediction ↓</a>
+  <div class="layout">
+    <section class="experiment card" aria-label="Experiment">
+      <div class="tabs" role="group" aria-label="Experiment views">
+        <button data-view="bench" aria-pressed="true">Lab bench</button>
+        <button data-view="particles" aria-pressed="false">Particles</button>
+        <button data-view="graph" aria-pressed="false">Graph</button>
+      </div>
+      <div class="stage" id="stage">
+        <div id="bench">
+          <div id="shadow"></div><div id="poster" role="img" aria-label="Beaker with ice on a hot plate"></div>
+          <div id="scene"></div>
+          <div class="orbit" hidden>
+            <button id="plus" aria-label="Zoom in">+</button>
+            <button id="minus" aria-label="Zoom out">−</button>
+            <button id="recenter" aria-label="Reset view">↺</button>
+          </div>
+          <span class="viewhelp" id="viewhelp">Blender model</span>
+        </div>
+        <div id="particles" hidden>
+          <canvas id="dots" role="img" aria-label="Particle model"></canvas>
+          <div id="microtext"></div>
+        </div>
+        <div id="graph" hidden><div id="plot"></div><p id="curve-label"></p></div>
+        <div class="monitor"><small>Probe</small><b id="temp">−10.0 °C</b></div>
+        <div class="status" id="indicator">Heater off</div>
+      </div>
+      <div class="controlbox">
+        <div class="mass-head"><span class="solid"><i></i>Ice <b id="ice">50.0 g</b></span><span class="wet"><i></i>Water <b id="water">0.0 g</b></span></div>
+        <div class="mass-track"><div id="icebar"></div></div>
+        <div class="scrub">
+          <button id="rewind" title="Rewind to the start" aria-label="Rewind to the start">↤</button>
+          <label for="time" class="sr">Heating time in seconds</label><input id="time" type="range" min="0" max="194.22" value="0" step="any">
+          <output for="time" id="seconds">0.0 s</output>
+        </div>
+        <div class="transport">
+          <button id="play" class="primary">▶ Start heating</button>
+          <button id="record">＋ Record reading</button>
+        </div>
+        <div class="settings">
+          <label>Heater <select id="watts"><option value="50">50 W</option><option value="100" selected>100 W</option><option value="200">200 W</option></select></label>
+          <label>Speed <select id="speed"><option value="0.5">0.5×</option><option value="1">1×</option><option value="8">8×</option><option value="16" selected>16×</option><option value="32">32×</option></select></label>
+          <label><input type="checkbox" checked id="auto"> Auto-pause</label>
+        </div>
+        <div id="notice" role="status">Drag the timeline to inspect any moment. Changing power starts a new run.</div>
+      </div>
+    </section>
+    <aside>
+      <section class="card mission" id="mission"><div id="task"></div><div id="feedback" role="status" hidden></div></section>
+      <section class="card chart" id="chart">
+        <div class="section-head"><h2>Heating curve</h2><button class="link" id="expand">Enlarge ↗</button></div>
+        <div id="mini"></div>
+        <button id="overlay" aria-pressed="false">Compare power settings</button>
+      </section>
+      <section class="card evidence">
+        <div class="section-head"><h2>Evidence log</h2><span id="count">0 readings</span></div>
+        <div id="log"></div>
+      </section>
+    </aside>
+  </div>
+  <section class="card under" aria-label="More about this activity">
+    <details><summary>How the model works · 繁中提示</summary>
+      <p>We start with 50 g of pure ice at −10 °C at normal atmospheric pressure. All heater energy goes into the sample. The model ignores heat exchange with the room. Switching off pauses heating time. The slider replays a calculated experiment up to 8 °C. Changing speed only changes playback.</p>
+      <p>Energy supplied = power × heating time. The model uses 2.1 J/(g·°C) for ice, 334 J/g for melting and 4.18 J/(g·°C) for liquid water. The ice cubes, water level and particles illustrate the change. The numbers come from the energy calculation. The illustrated view uses nine snapshots.</p>
+      <p lang="zh-HK">先預測，再按 Start heating。每次自動暫停時，按 Record reading 記錄讀數。留意溫度不變時，冰的質量有甚麼變化。時間軸只計加熱時間。調整播放速度不會改變加熱功率。</p>
+      <p>Use the arrow keys on the 3D view to rotate, + or − to zoom, and Home to reset. Use the time slider with the arrow keys to review the experiment. Work is saved in this browser when storage is available.</p>
+      <button id="lite">Use illustrated view</button>
+    </details>
+    <div class="extras"><a href="./classic.html">Double the mass challenge</a><a href="./replay/">Reading challenge</a><a href="./Frozen-Laboratory.blend" download>Blender source ↓</a><button class="link" id="restart">Restart mission</button></div>
+  </section>
+</main>
+<noscript>Enable JavaScript to run the lab.</noscript>
+</body></html>
