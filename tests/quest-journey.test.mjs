@@ -1,3 +1,4 @@
+import {calculation} from '../quest/investigation.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -22,9 +23,9 @@ test('Play both conditions, rewind, record, explain, and reach exam links for ea
     click('play');click('play');click('end');click('save');click('back');click('trial1');click('end');click('save');
     assert.equal(state().step,2,id);
     const a=c.trials[id.split('.').reduce((a,b)=>a+Number(b),0)%2];
-    if(typeof a[0]==='number'){element('reading').value='';click('read');assert.equal(state().step,2);element('reading').value=String(a.at(-1));click('read')}
+    if(typeof a[0]==='number'){element('reading').value='';click('read');assert.equal(state().step,2);element('reading').value=String(calculation(id,c).answer);click('read')}
     else click('choice'+(a.length-1));
-    click('trap');assert.equal(state().step,3);click('idea');click('model');
+    click('conclude'+(1-c.right));assert.ok(!state().conclusion);click('conclude'+c.right);assert.ok(state().conclusion);click('trap');assert.equal(state().step,3);click('idea');click('model');
     assert.equal(state().shown,undefined);
     element('writing').oninput({target:{value:'I observed '+a.at(-1)+'. '+c.why}});
     click('model');click('finish');assert.equal(state().step,5);

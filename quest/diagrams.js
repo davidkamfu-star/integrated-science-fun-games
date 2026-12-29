@@ -37,6 +37,35 @@ export function diagram(c,s,id){
       body+='<circle cx="'+x+'" cy="'+(151-(151-y)*cap)+'" r="'+(gas?3.8:5.2)+'" fill="'+(solute?'#ae4e06':'#1560ce')+'"/>';
     }
     label=gas?'Gas particles · Watch the gaps and wall impacts.':id==='6.4'||id==='6.2'?'Liquid particles · Compare spacing and particle size.':'Gold = solute · Blue = water';
+  }else if(id==='8.1'||id==='8.5'||id==='8.6'){
+    const two=id==='8.5',parallel=two&&!b,open=two?index>0:id==='8.1'?!!b:b&&index===2;
+    const lamp=(x,y,on)=>'<circle cx="'+x+'" cy="'+y+'" r="14" fill="'+(on?'#ffd04e':'#dfe8f1')+'"/><path d="M'+(x-10)+' '+(y-10)+'l20 20m0 -20l-20 20"/>';
+    body='<g fill="none" stroke="#12356c" stroke-width="3"><path d="M150 25H49V147H126M177 25H300V147H182M150 6V44M177 14V36"/>'+
+    '<path d="M126 147L182 '+(open?'119':'147')+'"/><circle cx="182" cy="147" r="3"/>'+
+    (parallel?'<path d="M49 74H300"/>'+lamp(192,74,true):'')+
+    lamp(237,147,!open)+(two&&!parallel?lamp(84,147,!open):'')+'</g>'+
+    '<g font-size="13" fill="#12356c"><text x="201" y="19">Cell</text><text x="130" y="170">'+(id==='8.6'&&b?'Fuse':'Link')+'</text>'+
+    (two?'<text x="224" y="123">L1</text><text x="'+(parallel?181:75)+'" y="'+(parallel?55:123)+'">L2</text>':'')+'</g>';
+    label=id==='8.5'?(parallel?'Parallel branches':'Series loop'):open?'Broken path':'Complete path';
+  }else if(id==='4.3'||id==='4.4'){
+    const fusion=id==='4.3',joined=fusion&&!b&&index===2;
+    const cell=(x,y,r,txt)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#90ebd8" stroke="#085aa5" stroke-width="3"/><circle cx="'+x+'" cy="'+y+'" r="'+r*.47+'" fill="#534eb4"/><text text-anchor="middle" x="'+x+'" y="'+(y+5)+'" fill="white" font-size="16">'+txt+'</text>';
+    body=fusion?(joined?cell(175,86,63,'46'):cell(145,86,56,'23')+(!b&&index===1?cell(235,86,30,'23'):'')):
+       '<path d="M82 65Q94 13 173 52Q249 12 270 65M111 50Q112 109 175 152Q238 109 239 50" fill="none" stroke="#e78690" stroke-linecap="round" stroke-width="15"/>'+
+       cell(b?177+index*20:80+index*19,b?70+index*9:64-index*12,11,'')+
+       '<text x="12" y="24">Oviduct</text><text x="245" y="129">Uterus</text>';
+    label=(fusion?'Chromosome count · ':'Simplified pathway · ')+value;
+  }else if(id==='7.2'){
+    const tested=index===2;
+    body='<ellipse cx="175" cy="84" rx="89" ry="63" fill="'+(tested?(b?'#db9d32':'#19235a'):'#38b882')+'"/><path d="M54 147L238 51" stroke="#0d645c" stroke-width="5"/>'+
+      (index===0&&b?'<rect x="98" y="16" width="154" height="135" rx="11" fill="#123051"/>':'')+
+      (index===1?'<path d="M175 20q28 45 0 45q-28 0 0-45" fill="#d68716"/>':'');
+    label='Test area · '+value;
+  }else if(id==='10.2'){
+    body='<circle cx="182" cy="90" r="74" stroke="#3073af" stroke-width="4" fill="white"/><ellipse cx="131" cy="90" rx="12" ry="42" fill="#72ccf6"/><path d="M236 40Q277 90 236 140" stroke="#9b4783" fill="none" stroke-width="8"/><path d="M20 51H131L255 90L131 129H20" fill="none" stroke="#e78109" stroke-width="3"/>'+
+      (index===2?'<path d="M258 90L271 78L283 105L297 75L310 90H338" stroke="'+(b?'#e78109':'#164dd8')+'" fill="none" stroke-width="4"/>':'')+
+      '<text x="58" y="41">Lens</text><text x="243" y="30">Retina</text>';
+    label='Proposed path · '+value;
   }else if(id==='10.3'){
     const wave=Array.from({length:241},(_,i)=>[22+i*1.27,88-48*Math.sin(i/240*8*Math.PI*(b?2:1)-8*Math.PI*t*(b?2:1))]);
     body='<path d="M20 88h310" stroke="#21446d"/><polyline fill="none" stroke="#164bd5" stroke-width="4" points="'+wave.join(' ')+'"/>';label='Four milliseconds · Equal amplitude';

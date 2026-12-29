@@ -1,3 +1,4 @@
+import {gestures} from './investigation.js';
 import * as T from '../lab/melting/three-runtime.js';
 import {readBench} from '../lab/melting/frozen-bench.js';
 let model;
@@ -30,17 +31,25 @@ export function animate(parts,id,{t,index,trial,value}){
       if(part==='Diaphragm')m.position.y-=.22*dy;
     }
     if(k==='car'){
-      const run=id==='11.1'?value/8:id==='11.3'?(b?8*t:8*t+16*t*t)/24:t;
+      const run=id==='11.1'?(b?Math.min(4*t,2)+3*Math.max(0,4*t-2):3*Math.min(4*t,2)+Math.max(0,4*t-2))/8:id==='11.3'?(b?8*t:8*t+16*t*t)/24:t;
       m.position.x+=1.6*(run-.5);
     }
-    if(k==='drop'){m.position.y+=.85-value/7;if(part==='Canopy'&&b){m.scale.x*=1.22;m.scale.z*=1.22}}
-    if(id==='11.6')m.position.y+=.7*t*t;
+    if(k==='drop'){
+      m.position.y+=.55-value/10;
+      if(b&&part==='Canopy'){m.scale.x*=1.15;m.scale.z*=1.15}
+    }
+    if(id==='11.6')m.position.y+=.34*t*t-.28;
     if(k==='plant'&&['Stem','Leaf'].includes(part)){
       const scale=id==='3.1'&&!b?.5+value/38:1;
       m.position.y=.88+(m.position.y-.88)*scale;m.scale.y*=scale;
     }
     if(k==='meter'){
-      if(part==='Stone'){m.visible=id==='1.4';m.position.y-=1.35*t}
+      if(part==='Stone'){
+        m.visible=id==='1.4';
+        const factor=(b?1.26:1);
+        m.scale.multiplyScalar(factor);
+        m.position.y=[2.37,b?1.517:1.646,1.05][index]??1.05;
+      }
       if(part==='Water'){
         m.visible=id!=='10.6';
         const level=id==='1.4'?value/50:id==='6.4'?value/25:1;
@@ -85,12 +94,12 @@ export function animate(parts,id,{t,index,trial,value}){
     }
   }
 }
-export async function mount(host,kind,island,id,report,quiet){
+export async function mount(host,kind,island,id,report,quiet,move){
   model??=fetch(new URL('./exhibits.glb',import.meta.url)).then(r=>r.arrayBuffer()).then(readBench).catch(e=>{model=null;throw e});
   const parts=group(await model,kind,island);
   if(!parts.length||!host.isConnected)return;
   const scene=new T.Scene();scene.add(...parts);
-  const initial=island?.44:.24, target=island?.82:1.62;
+  const initial=island?.44:kind==='circuit'?.66:.24, target=island?.82:kind==='circuit'?1:1.62;
   const camera=new T.PerspectiveCamera(32,1,.1,80);
   const sun=new T.DirectionalLight(0xfff5e2,2);sun.position.set(-3,6,4);
   const rim=new T.DirectionalLight(0xbfeaff,2);rim.position.set(2,5,-4);
@@ -117,19 +126,32 @@ export async function mount(host,kind,island,id,report,quiet){
     yaw=home?.32:yaw+x;pitch=home?initial:T.MathUtils.clamp(pitch+y,-.25,1.38);
     zoom=home?1:T.MathUtils.clamp(zoom+z,.68,2);draw();
   }
-  canvas.onpointerdown=e=>{if(e.isPrimary){canvas.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,0]}};
-  canvas.onpointermove=e=>{
-    if(!drag||!e.isPrimary)return;
-    const x=drag[0]-e.clientX,y=e.clientY-drag[1];drag=[e.clientX,e.clientY,drag[2]+Math.abs(x)+Math.abs(y)];
-    control(x*.01,y*.007);
-  };
-  canvas.onpointerup=e=>{
-    if(!drag||!e.isPrimary||drag[2]>9)return;
+  const gesture=gestures[id];
+  function pick(e){
     const r=canvas.getBoundingClientRect(),ray=new T.Raycaster();
     ray.setFromCamera(new T.Vector2(2*(e.clientX-r.left)/r.width-1,1-2*(e.clientY-r.top)/r.height),camera);
     const hits=ray.intersectObjects(parts.filter(p=>p.visible));
-    const hit=hits.find(x=>!x.object.material.transparent)||hits[0];
-    report(hit?hit.object.userData.part:'Tap a part to inspect');
+    return (hits.find(x=>!x.object.material.transparent)||hits[0])?.object.userData.part;
+  }
+  canvas.onpointerdown=e=>{
+    if(!e.isPrimary)return;
+    const part=pick(e);
+    canvas.setPointerCapture(e.pointerId);
+    drag={x:e.clientX,y:e.clientY,travel:0,part,active:gesture?.[0].split(' ').includes(part)};
+  };
+  canvas.onpointermove=e=>{
+    if(!drag||!e.isPrimary)return;
+    const dx=e.clientX-drag.x,dy=e.clientY-drag.y;
+    drag.x=e.clientX;drag.y=e.clientY;drag.travel+=Math.abs(dx)+Math.abs(dy);
+    if(drag.active&&id!=='8.1'){
+      move((dx*gesture[2]+dy*gesture[3])/(canvas.clientHeight*.32),drag.part);
+      report(drag.part+' · '+(gesture[2]?'drag left or right':'drag up or down'));
+    }else control(-dx*.01,dy*.007);
+  };
+  canvas.onpointerup=e=>{
+    if(!drag||!e.isPrimary||drag.travel>9)return;
+    if(drag.active&&id==='8.1')move(0,drag.part);
+    report(drag.part||'Tap a part to inspect');
   };
   canvas.onlostpointercapture=()=>drag=null;
   canvas.onkeydown=e=>{

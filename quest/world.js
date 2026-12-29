@@ -1,7 +1,8 @@
+import {calculation,gestures,parts} from './investigation.js';
 import {units} from '../assets/fieldbook-data.js';
 import {read,save} from '../revision/records.js';
 import {names,heroes,stages,progress,sample} from './state.js';
-import {plot,diagram} from './diagrams.js';
+import {plot,diagram} from './diagrams.js?v=2';
 const $=id=>document.getElementById(id),app=$('app');
 const topics=units.flatMap(u=>u.missions);
 const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -25,18 +26,26 @@ function map(){
     '<a class="isle" href="#unit-'+u.id+'">'+sprite(u.id)+'<span class="pin">'+u.id+'</span><span class="plate"><b>'+names[u.id-1]+'</b><small>'+esc(u.title)+'</small><strong>'+progressOf(u)+' / '+u.missions.length+' mastered &nbsp; →</strong></span></a>').join('')+'</section>';
 }
 function scene(n){
-  return '<div class="scene"><div id="stage" class="stage">'+sprite(n)+'</div><div class="tools" hidden><button aria-label="Zoom in" data-do="plus">+</button><button aria-label="Zoom out" data-do="minus">−</button><button aria-label="Reset view" data-do="center">↺</button></div><span class="label" id="label">Island illustration</span><div id="inside" hidden></div></div>';
+  return '<div class="scene"><div id="stage" class="stage">'+sprite(n)+'</div><div class="tools" hidden><button aria-label="Zoom in" data-do="plus">+</button><button aria-label="Zoom out" data-do="minus">−</button><button aria-label="Reset view" data-do="center">↺</button></div><span class="label" id="label">Island illustration</span><div id="inside" hidden></div></div><div id="fact" role="status" class="muted"></div>';
 }
 async function load(kind,id,token){
   if($('lite').checked)return;
   const host=$('stage');
   try{
-    const {mount}=await import('./exhibit.js');
+    const {mount}=await import('./exhibit.js?v=2');
     if(token!==version)return;
-    const v=await mount(host,kind,!id,id,name=>$('label').textContent=name,$('quiet').checked);
+    const v=await mount(host,kind,!id,id,name=>{
+      $('label').textContent=name;
+      const fact=parts[name];
+      $('fact').textContent=fact&&(name!=='Canopy'||kind==='drop')?name+' · '+fact:'';
+    },$('quiet').checked,(delta,part)=>{
+      if(id==='8.1'){action('trial'+(1-quest.g.trial));action('end');return}
+      pause();quest.g.pos=Math.min(quest.s.max,Math.max(0,quest.g.pos+delta*quest.s.max));refresh();persist();
+    });
     if(token!==version){v?.dispose();return}
     viewer=v;host.querySelector('.sprite').hidden=true;
     $('label').textContent='Drag to rotate · Tap a part';
+    if(gestures[id])$('fact').textContent=gestures[id][1];
     document.querySelector('.tools').hidden=!!quest?.inside;
     if(quest)refresh();
     else if(!$('quiet').checked){
@@ -113,10 +122,12 @@ function hint(l){
   return '<details><summary>Vocabulary · 繁中提示</summary><p>'+esc(l.terms)+'</p><p lang="zh-HK">'+esc(l.notes.study.hintZh)+'</p></details>';
 }
 function proof(c){
-  return 'A ('+c.options[0]+') → '+c.trials[0].at(-1)+' · B ('+c.options[1]+') → '+c.trials[1].at(-1)+' ['+c.label+']';
+  const desc=c.label+' · '+c.trials.map((arr,i)=>'AB'[i]+' ('+c.options[i]+') '+arr.join(' → ')).join(' · ');
+  const calc=quest.calc;
+  return desc+(calc?' · '+calc.ask+' '+calc.answer+' '+calc.unit:'');
 }
 function task(){
-  const {m,g,c,l,id,s}=quest,step=g.step;
+  const {m,g,c,l,id,s,calc}=quest,step=g.step;
   const p=progress(id);
   const phase=step===5&&p.exam?6:step;
   const bits=stages.map((n,i)=>'<span class="'+(i<phase||i===6&&p.retest?'done':i===phase?'now':'')+'">'+(i+1)+' '+n+'</span>').join('');
@@ -125,13 +136,17 @@ function task(){
   if(step===1)body+='<p>Play or drag to the last checkpoint in both trials. Save each final result.</p><div class="evidence">'+g.logs.map((a,i)=>'AB'[i]+' '+(a.includes(s.max)?'✓ saved':'○ needed')).join(' &nbsp; · &nbsp; ')+'</div><p lang="zh-HK">選 A 和 B，分別記錄最後一格。</p>';
   if(step===2){
     const j=quest.target;
-    body+='<p class="evidence">'+esc(proof(c))+'</p><p>Check the last result for trial '+('AB'[j])+'.</p>';
-    if(s.numeric)body+='<label for="reading">'+c.label+'</label><input id="reading" type="text" inputmode="decimal" placeholder="Number only" autocomplete="off">'+btn('read','Check reading','primary');
-    else body+='<p>Which entry was recorded last?</p>'+[...new Set(c.trials[j])].sort().map(v=>btn('choice'+c.trials[j].lastIndexOf(v),v)).join('');
+    if(calc){
+      const rows=c.trials[0].map((v,i)=>'<tr><th>'+sample(c,0,i).x+'</th><td>'+v+'</td><td>'+c.trials[1][i]+'</td></tr>').join('');
+      body+='<table><caption>'+esc(c.label)+'</caption><thead><tr><th>'+esc(c.axis)+'</th><th>A</th><th>B</th></tr></thead><tbody>'+rows+'</tbody></table>'+
+      '<label for="reading"><b>'+esc(calc.ask)+'</b> ('+esc(calc.unit)+')</label><input id="reading" type="text" inputmode="decimal" placeholder="Number only" autocomplete="off">'+btn('read','Check reading','primary')+'<details><summary>One hint</summary><p>'+esc(calc.help)+'</p></details>';
+    }else body+='<p class="evidence">'+esc(c.options[j])+' · '+esc(c.trials[j].join(' → '))+'</p><p>Which entry was recorded last for trial '+('AB'[j])+'?</p>'+[...new Set(c.trials[j])].sort().map(v=>btn('choice'+c.trials[j].lastIndexOf(v),v)).join('');
     body+=hint(l);
   }
   if(step===3){
-    body+='<p class="evidence">'+esc(proof(c))+'</p><p>Which idea best explains the evidence?</p>'+[c.term,c.trap].sort().map(term=>btn(term===c.term?'idea':'trap',term)).join('')+hint(l);
+    body+='<p class="evidence">'+esc(proof(c))+'</p>';
+    if(!g.conclusion)body+='<p>Look again. Which answer is supported?</p>'+c.options.map((a,i)=>btn('conclude'+i,'AB'[i]+' · '+a)).join('');
+    else body+='<p>Which idea best explains the evidence?</p>'+[c.term,c.trap].sort().map(term=>btn(term===c.term?'idea':'trap',term)).join('')+hint(l);
   }
   if(step===4){
     body+='<p class="evidence">Your prediction · '+esc(c.options[g.prediction])+'<br>Supported answer · '+esc(c.options[c.right])+'</p><p>'+esc(proof(c))+'</p><p><b>'+esc(c.term)+'</b> · '+esc(c.why)+'</p><details><summary>Sentence starter · 答題提示</summary><p>I chose … because the records show … . This happens because …</p><p lang="zh-HK">先指出條件和證據，再用科學原理解釋。數值要附單位。</p></details><label for="writing"><b>Explain</b> your choice in two sentences.</label><textarea id="writing" maxlength="1400"></textarea>';
@@ -152,7 +167,7 @@ function task(){
 function mission(m,c,l){
   const id=m.id,n=Number(id.split('.')[0]);
   const g=read(id,'quest')||{step:0,trial:0,pos:0,logs:[[],[]],marks:[false,false],draft:''};
-  quest={m,c,g,l,id,inside:g.step===3,target:(n+Number(id.split('.')[1]))%2};
+  quest={m,c,g,l,id,calc:calculation(id,c),inside:g.step===3,target:(n+Number(id.split('.')[1]))%2};
   const max=c.trials[0].length-1;
   app.innerHTML='<div class="route"><a href="#unit-'+n+'">← '+names[n-1]+'</a>'+rev(id,'learn','Notes')+rev(id,'guide','Guided practice')+rev(id,'exam','Direct exam')+rev(id,'retest','Retest')+'</div><div class="card" style="margin-bottom:14px"><div class="tag">Mission '+id+' · '+esc(m.section)+'</div><h2>'+esc(l.goal)+'</h2><small>Original practice · Simplified model · '+(['6.3','10.2','11.7','1.1'].includes(id)?'Compare proposed explanations. Some are deliberately incorrect.':'Illustrative records. The exhibit shows the topic. Read exact results at each checkpoint.')+'</small></div>'+
     '<div id="grid" class="grid mission"><div class="stack experiment"><section class="card"><div class="row"><b>Explore the exhibit</b><button id="view" data-do="view">Diagram</button></div><div class="choices">'+c.options.map((a,i)=>'<button id="trial'+i+'" data-do="trial'+i+'">'+'AB'[i]+' · '+esc(a)+'</button>').join('')+'</div>'+scene(n)+'<div class="readout" id="readout"></div><input aria-label="Replay checkpoints" type="range" id="time" step="0.01" value="0" min="0" max="'+max+'"><div class="row">'+btn('back','↤ Start')+'<button data-do="play" id="play" class="primary">▶ Play</button><select id="speed" aria-label="Playback speed"><option value=".5">½×</option><option selected value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select>'+btn('end','End ↦')+'</div><div class="tabs">'+btn('save','＋ Save evidence','gold')+'</div><div id="notice" role="status"></div></section><section class="card log"><h2>Evidence notebook</h2><div id="plot"></div><details><summary>Readings table</summary><div id="table"></div></details><div id="notebook"></div></section></div><section class="card" id="task"></section></div>';
@@ -168,7 +183,7 @@ function action(key){
   const feedback=t=>$('feedback').textContent=t;
   if(key.startsWith('predict')){g.prediction=+key.at(-1);next(g.logs.every(a=>a.includes(s.max))?2:1);return}
   if(key==='play'){live();return}
-  if(key==='view'){quest.inside=!quest.inside;refresh();return}
+  if(key==='view'){$('fact').textContent='';quest.inside=!quest.inside;refresh();return}
   if(key.startsWith('trial')||key.startsWith('replay')||key==='back'||key==='end'){
     pause();
     if(key.startsWith('trial'))g.trial=+key.at(-1);
@@ -187,9 +202,13 @@ function action(key){
     return;
   }
   if(key==='read'||key.startsWith('choice')){
-    const expected=c.trials[quest.target].at(-1),v=$('reading')?.value.trim();
+    const expected=quest.calc?.answer??c.trials[quest.target].at(-1),v=$('reading')?.value.trim();
     if(s.numeric?v!==''&&Number(v)===expected:c.trials[quest.target][+key.at(-1)]===expected){g.reading=true;quest.inside=true;next(3)}
-    else feedback('Find the last entry in column '+('AB'[quest.target])+'. '+(s.numeric?'Enter the number in the unit shown.':'Follow the order of the clues.'));
+    else if(quest.calc)feedback(quest.calc.help+' Enter the number in '+quest.calc.unit+'.');
+    else feedback('Follow the order of the clues. Find the last entry for '+('AB'[quest.target])+'.');
+  }
+  if(key.startsWith('conclude')){
+    if(+key.at(-1)===c.right){g.conclusion=true;task()}else feedback('Check the comparison again. '+c.why);
   }
   if(key==='trap'){feedback('Look again at what changes. '+c.why);g.help=true;persist()}
   if(key==='idea'){g.term=true;next(4)}
@@ -199,7 +218,7 @@ function action(key){
   }
   if(key==='edit')next(4);
   if(key==='new'){
-    pause();g.trial=0;g.pos=0;quest.inside=false;g.shown=false;g.draft='';g.marks=[false,false];
+    pause();g.trial=0;g.pos=0;quest.inside=false;g.shown=false;g.conclusion=false;g.draft='';g.marks=[false,false];
     g.pastLogs=g.logs;g.logs=[[],[]];notebook();next(0);
   }
 }
