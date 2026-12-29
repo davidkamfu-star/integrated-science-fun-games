@@ -1,4 +1,6 @@
 import {notePage} from './notes.js?v=study2';
+import {assist} from '../english/records.js';
+import {lessons,enrich} from '../english/lessons.js';
 import {unitIcon} from '../assets/unit-icons.js';
 import {units} from '../assets/fieldbook-data.js';
 import {graph} from './figures.js';
@@ -33,7 +35,7 @@ function heading(m,mode){
   return '<a class="back" href="#topics">‹ All revision topics</a><section class="hero"><p class="kicker">Unit '+m.id.split('.')[0]+' · Section '+m.id+'</p><h1>'+esc(m.section)+'</h1><p class="lead">'+esc(active.lesson.goal)+'</p></section><div class="steps" aria-label="Section activities">'+modes.map(key=>'<a href="'+url(m.id,key)+'" '+(key===mode?'aria-current="page"':'')+'>'+names[key]+'</a>').join('')+'</div>';
 }
 function directory(){
-  const blocks=units.map(u=>'<details class="unit directory-unit tone-'+((u.id-1)%4)+'"><summary>'+unitIcon(u.id)+'<span><small>Unit '+u.id+' · '+u.missions.length+' topics</small><strong>'+esc(u.title)+'</strong></span><b class="disclose" aria-hidden="true">+</b></summary>'+u.missions.map(m=>'<div class="topic" data-name="'+esc((m.id+' '+m.section+' '+m.title+' '+m.prompt+' '+u.title).toLowerCase())+'"><b>'+m.id+' · '+esc(m.section)+'</b><div class="row">'+button(url(m.id),'Read notes',true)+button(url(m.id,'exam'),'Exam question')+'</div></div>').join('')+'</details>').join('');
+  const blocks=units.map(u=>'<details class="unit directory-unit tone-'+((u.id-1)%4)+'"><summary>'+unitIcon(u.id)+'<span><small>Unit '+u.id+' · '+u.missions.length+' topics</small><strong>'+esc(u.title)+'</strong></span><b class="disclose" aria-hidden="true">+</b></summary>'+u.missions.map(m=>'<div class="topic" data-name="'+esc((m.id+' '+m.section+' '+m.title+' '+m.prompt+' '+u.title).toLowerCase())+'"><b>'+m.id+' · '+esc(m.section)+'</b><div class="row">'+button(url(m.id),'Read notes',true)+button('../english/#'+m.id,'Science English')+button(url(m.id,'exam'),'Exam question')+'</div></div>').join('')+'</details>').join('');
   place('<section class="directory-intro"><div><p class="overline">Integrated Science</p><h1>Revision notes</h1><p>Choose a topic to learn the ideas, study a worked example and check what you can recall.</p></div><a class="sample-link" href="'+url('2.1','learn')+'"><img src="../assets/melting-studio.webp" width="96" height="76" alt=""><span><small>Sample notes · 2.1</small><b>The melting plateau →</b></span></a></section><div class="search-strip"><label for="search">Find a topic</label><input id="search" type="search" placeholder="Search by name or section number"><span>'+units.length+' units · '+topics.size+' topics</span></div><p id="empty" hidden>No matching topic.</p><div class="directory-grid">'+blocks+'</div>','Revision notes');
   document.querySelector('#search').oninput=e=>{
     const term=e.target.value.toLowerCase().trim();let total=0;
@@ -114,7 +116,7 @@ function sectionTask(m,l,mode,rec){
   if(reviewing)out+='<p class="meta">Self-mark each part. Equivalent wording that gives the same science earns the point.</p><button class="primary" data-action="finish">Save self-marked result</button>';
   else if(completed){
     const verdict=score(rec)+' / '+rec.indices.length+' self-marked';
-    out+='<div class="feedback"><strong>'+verdict+'</strong>'+(score(rec)<rec.indices.length?'<p>'+esc(l.coach)+'</p>':'')+'</div><div class="actions">'+(mode==='exam'?'<button class="primary" data-action="new-retest">'+(score(rec)<rec.indices.length?'Retest the missed points':'Try the transfer retest')+'</button>':button('#progress','View my revision',true))+button('../quest/#'+m.id,'Return to Science Quest')+button('../quest/#progress','Quest progress')+button(url(m.id,'learn'),'Review concept')+'<button data-action="repeat">Practise this question again</button></div>';
+    out+='<div class="feedback"><strong>'+verdict+'</strong>'+(score(rec)<rec.indices.length?'<p>'+esc(l.coach)+'</p>':'')+'</div><div class="actions">'+(mode==='exam'?'<button class="primary" data-action="new-retest">'+(score(rec)<rec.indices.length?'Retest the missed points':'Try the transfer retest')+'</button>':button('#progress','View my revision',true))+button('../quest/#'+m.id,'Return to Science Quest')+button('../quest/#progress','Quest progress')+button('../english/#'+m.id+'/exam','English lesson')+button('../english/#progress','English review')+button(url(m.id,'learn'),'Review concept')+'<button data-action="repeat">Practise this question again</button></div>';
   }else out+='<button class="primary" data-action="submit">Submit and see marking points</button>';
   return out+'<p class="alert" role="status"></p></div></section>';
 }
@@ -124,9 +126,23 @@ function drawActivity(focus){
   if(mode==='learn')content=learn(m,l);
   else if(mode==='guide')content=guidance(m,l,rec);
   else content=sectionTask(m,l,mode,rec);
-  place(heading(m,mode)+content,m.section+' · '+names[mode]);
+  const supported=mode==='learn'||mode==='guide';
+  const support=supported?'<div class="actions">'+button('../english/#'+m.id,'Read · Lab · Write')+'<button id="tapWords" aria-pressed="false">Turn on word help · 詞義</button></div>':'';
+  place(heading(m,mode)+support+content,m.section+' · '+names[mode]);
+  root.onclick=null;
+  if(supported){
+    const toggle=root.querySelector('#tapWords');
+    const apply=()=>{
+      const lesson=lessons.find(x=>x.id===m.id);
+      if(!lesson)return;
+      toggle.textContent='Hide word help';toggle.setAttribute('aria-pressed','true');
+      assist(root,enrich(lesson,[l.concept,...l.notes.study.paragraphs,l.guide.stem,...l.guide.parts.flat(),...l.notes.explain].join(' ')));
+    };
+    if(active.showWords)apply();
+    toggle.onclick=()=>{active.showWords=!active.showWords;if(active.showWords)apply();else drawActivity()};
+  }
   if(m.id==='1.4'&&mode!=='learn')bindSketch(rec,()=>save(m.id,mode,rec));
-  if(focus){const el=root.querySelector(focus);if(el){if(!el.matches('textarea,input,button,a'))el.tabIndex=-1;el.focus();}}
+  if(focus){const el=root.querySelector(focus);if(el){if(!el.matches('textarea,input,button,a'))el.tabIndex=-1;el.focus({preventScroll:true});}}
 }
 function report(){
   const rows=[],follow=[];

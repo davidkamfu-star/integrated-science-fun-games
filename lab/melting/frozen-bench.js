@@ -150,7 +150,7 @@ export async function createBench(host,onLoss) {
   host.append(canvas);
   observer.observe(host);
   let last='';
-  return {reset,zoom,draw(state,heating){
+  return {reset,zoom,dispose(){observer.disconnect();canvas.remove();parts.forEach(p=>{p.geometry.dispose();p.material.dispose()});renderer.dispose?.();},draw(state,heating){
     const id=[state.fraction.toFixed(4),heating,state.watts].join('/');
     if(id===last)return;
     last=id;

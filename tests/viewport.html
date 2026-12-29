@@ -2,7 +2,7 @@
 <style>body{font:15px system-ui;background:#eef3fb}section{display:flex;gap:12px}iframe{border:1px solid #ccd;border-radius:12px;height:812px;background:white}article{display:grid;gap:6px}</style></head>
 <body><h1>Science Quest · Phone layout checks</h1><p>CSS viewport widths. Check the real phone separately.</p><section></section>
 <script>
-for(const [width,url] of [[320,'../quest/'],[375,'../lab/melting/'],[390,'../quest/#2.3']]){
+for(const [width,url] of (location.hash==='#english'?[[320,'../english/#2.1/start'],[375,'../english/#2.1'],[390,'../english/#11.7/start']]:[[320,'../quest/'],[375,'../lab/melting/'],[390,'../quest/#2.3']])){
  const frame=document.createElement('iframe'),box=document.createElement('article'),out=document.createElement('output');
  frame.title=url;frame.width=width;frame.src=url;box.append(out,frame);document.querySelector('section').append(box);
  frame.onload=()=>{

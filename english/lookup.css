@@ -1,0 +1,8 @@
+button.engWord{display:inline;margin:0;padding:0;min-height:0;min-width:0;width:auto;background:none;border:0;border-bottom:1px dashed #1579b9;border-radius:0;box-shadow:none;line-height:inherit;font:inherit;text-align:inherit;color:#094ca3;cursor:help;white-space:normal}
+button.engWord:hover,button.engWord:focus{background:#fff0ad;color:#11204d}
+#engDialog{border:none;border-radius:24px;box-shadow:0 14px 64px #03153950;padding:25px;color:#162d51;width:min(92%,425px);margin:auto;font:17px/1.55 system-ui;background:white;max-height:85dvh}
+#engDialog::backdrop{background:#08194183}
+#engDialog h2{font-size:28px;margin:7px 0;color:#0a42b7}
+#engDialog button{font:700 15px system-ui;padding:11px 14px;border-radius:12px;background:#e8f1ff;border:1px solid #bacff9;color:#1048aa;cursor:pointer;min-height:42px}
+#engDialog form{float:right}#engDialog blockquote{border-left:4px solid #f8b820;padding:8px 12px;margin:15px 0;background:#fff7d8}
+#engDialog [data-save]{margin-top:12px;background:#144acb;color:white;width:100%}
