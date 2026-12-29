@@ -1,0 +1,30 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+test('Frozen Lab • from prediction to ice explanation, independent writing and targeted retest',async()=>{
+  const els={}, store={};
+  const node=id=>els[id]??={id,style:{},classList:{toggle(){}},addEventListener(k,f){this[k]=f},scrollIntoView(){},focus(){},setAttribute(){},hasAttribute(){return false}};
+  globalThis.matchMedia=()=>({matches:false});
+  globalThis.window={addEventListener(){}};
+  globalThis.document={getElementById:node,querySelector:node,querySelectorAll:()=>[],addEventListener(){}};
+  globalThis.localStorage={setItem(k,v){store[k]=v},getItem:k=>store[k]};
+  globalThis.requestAnimationFrame=()=>1;
+  globalThis.cancelAnimationFrame=()=>{};
+  await import('../lab/melting/frozen.js');
+  const press=answer=>node('task').click({target:{closest:()=>({dataset:{answer}})}});
+  const write=(id,value)=>node('task').input({target:{...node(id),value}});
+  const state=()=>JSON.parse(store['science-frozen-lab-v1']);
+  press('rise');
+  for(let i=0;i<2;i++){press('locate');node('record').onclick()}
+  assert.equal(state().step,2);
+  press('slide');press('flat');press('broken');assert.equal(state().step,4);
+  press('melts');assert.match(node('task').innerHTML,/ice-water mixture remains constant/);
+  press('icecheck');assert.equal(state().iceCheck,false);
+  write('iceDraft','Energy goes into melting. Average kinetic energy stays the same.');
+  press('icecheck');press('compare');press('half');
+  write('draft','The temperature stays at 36 °C from 2 to 6 min.');
+  press('mark');
+  node('task').input({target:{hasAttribute:()=>true,dataset:{mark:'0'},checked:true}});
+  press('score');assert.deepEqual(state().questions,[1]);
+  press('retry1');if(state().step===7)press('retry2');
+  assert.equal(state().step,8);
+});

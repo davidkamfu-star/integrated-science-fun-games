@@ -62,6 +62,7 @@ function learn(m,l){
   const links=[button(url(m.id,'guide'),'Try guided practice',true),button(url(m.id,'exam'),'Try an exam question')];
   if(m.id==='2.1')links.push(button('../lab/melting/replay/','Play the melting time challenge'),button('../lab/melting/','Run the full lab'));
   if(m.id==='11.1')links.push(button('../lab/motion/','Play the trolley time challenge'));
+  links.push(button('../quest/#'+m.id,'Play Science Quest'));
   links.push(button('../#mission-'+m.id,'Try the topic mission'));
   return notePage(m,l,terms(l),links.join(''));
 }
@@ -113,7 +114,7 @@ function sectionTask(m,l,mode,rec){
   if(reviewing)out+='<p class="meta">Self-mark each part. Equivalent wording that gives the same science earns the point.</p><button class="primary" data-action="finish">Save self-marked result</button>';
   else if(completed){
     const verdict=score(rec)+' / '+rec.indices.length+' self-marked';
-    out+='<div class="feedback"><strong>'+verdict+'</strong>'+(score(rec)<rec.indices.length?'<p>'+esc(l.coach)+'</p>':'')+'</div><div class="actions">'+(mode==='exam'?'<button class="primary" data-action="new-retest">'+(score(rec)<rec.indices.length?'Retest the missed points':'Try the transfer retest')+'</button>':button('#progress','View my revision',true))+button(url(m.id,'learn'),'Review concept')+'<button data-action="repeat">Practise this question again</button></div>';
+    out+='<div class="feedback"><strong>'+verdict+'</strong>'+(score(rec)<rec.indices.length?'<p>'+esc(l.coach)+'</p>':'')+'</div><div class="actions">'+(mode==='exam'?'<button class="primary" data-action="new-retest">'+(score(rec)<rec.indices.length?'Retest the missed points':'Try the transfer retest')+'</button>':button('#progress','View my revision',true))+button('../quest/#'+m.id,'Return to Science Quest')+button('../quest/#progress','Quest progress')+button(url(m.id,'learn'),'Review concept')+'<button data-action="repeat">Practise this question again</button></div>';
   }else out+='<button class="primary" data-action="submit">Submit and see marking points</button>';
   return out+'<p class="alert" role="status"></p></div></section>';
 }

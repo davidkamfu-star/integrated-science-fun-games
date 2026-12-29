@@ -5,7 +5,7 @@ const el=id=>document.getElementById(id);
 const storageKey='science-frozen-lab-v1';
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const steps=['Make a prediction','Collect evidence','Inspect the particles','Read the graph','Give your verdict','Compare heaters','Exam challenge','Retest'];
-const fresh=()=>({step:0,watts:100,energy:0,log:[],pair:null,prediction:'',draft:'',marked:false,marks:[false,false],retry:[],questions:[],guided:[],solved:[],comparison:false});
+const fresh=()=>({step:0,watts:100,energy:0,log:[],pair:null,prediction:'',draft:'',iceDraft:'',iceCheck:false,verdict:false,marked:false,marks:[false,false],retry:[],questions:[],guided:[],solved:[],comparison:false});
 let game=fresh(), running=false, view='bench', bench=null, lastTime=0;
 let illustrated=false, lastState='', frame=0;
 try{
@@ -176,7 +176,7 @@ function examPanel(){
 }
 function renderTask(){
   const s=game.step;
-  const title=steps[s]||'Case solved';
+  let title=steps[s]||'Case solved';
   el('shortcut').textContent=title+' ↓';
   el('progress').innerHTML=steps.map((_,i)=>'<span class="'+(i<s?'done':i===s?'current':'')+'"></span>').join('')+
       '<b>'+(s===8?'Complete':(s+1)+' / 8')+'</b>';
@@ -195,7 +195,14 @@ function renderTask(){
   }else if(s===3){
     body='<p>Which part of the heating curve shows melting?</p>'+pairText()+quiz(3);
   }else if(s===4){
-    body='<p>You predicted the temperature would '+({rise:'rise',same:'stay at 0 °C',fall:'fall'})[game.prediction]+'. What does your evidence show?</p>'+pairText()+quiz(4);
+    if(game.verdict){
+      title='Explain the plateau';
+      body=pairText()+'<label for="iceDraft"><b>Explain</b> why the temperature of the ice-water mixture remains constant even though the heater continues to supply energy. (2 marks)</label>'+
+        '<textarea id="iceDraft" maxlength="1600" placeholder="Use your readings to explain what changes."></textarea>'+
+        '<details><summary>Sentence starter</summary>The temperature stays at … while the mass of ice … . The supplied energy is used to …</details>'+
+        hint('用兩個讀數指出冰量和溫度的變化。粒子離開原來的固定位置時，吸收了能量。平均動能有沒有增加？')+
+        (game.iceCheck?'<div class="model"><b>Compare your answer</b><p>① The ice absorbs energy to melt. Particles overcome some attractions and leave their fixed positions. (1)</p><p>② Their average kinetic energy does not increase, so the mixture stays at 0 °C until all the ice has melted. (1)</p></div><p>Common mistake — “No energy enters.” Your falling ice mass shows a change even at constant temperature.</p>'+option('compare','Compare heaters →',true):option('icecheck','Show marking points',true));
+    }else body='<p>You predicted the temperature would '+({rise:'rise',same:'stay at 0 °C',fall:'fall'})[game.prediction]+'. What does your evidence show?</p>'+pairText()+quiz(4);
   }else if(s===5){
     body='<p>Compare the predicted curves for 100 W and 200 W. What changes when the power doubles for the same 50 g sample?</p>'+powerTable()+quiz(5);
   }else if(s===6){
@@ -210,6 +217,7 @@ function renderTask(){
       '<a class="primary action" href="../../revision/#2.1/guide">Write with my readings →</a><a class="action" href="../../revision/#2.1/exam">Try an independent question →</a>'+option('again','Try the written challenge again');
   }
   el('task').innerHTML='<div class="eyebrow">'+(s===8?'Evidence detective':'Mission '+(s+1)+' of 8')+'</div><h2 tabindex="-1">'+title+'</h2>'+body;
+  if(el('iceDraft'))el('iceDraft').value=game.iceDraft;
   if(el('draft'))el('draft').value=game.draft;
   feedback('');
 }
@@ -244,6 +252,11 @@ el('task').addEventListener('click',e=>{
     seek(!r||r.fraction>.5?milestones[0]:milestones[1]);
     notice('Paused at an observation point. Press Record reading.');
     focusPanel('stage');
+  }else if(s===4 && game.verdict){
+    if(key==='icecheck'){
+      if(!game.iceDraft.trim()){feedback('Try writing one sentence first.',true);return;}
+      game.iceCheck=true;renderTask();save();
+    }else if(key==='compare'&&game.iceCheck){seek(heat.end,100);game.comparison=true;setView('graph');advance(5);}
   }else if(quizzes[s]){
     if(key!==quizzes[s].right){
       if(!game.guided.includes(s))game.guided.push(s);
@@ -255,7 +268,7 @@ el('task').addEventListener('click',e=>{
       game.comparison=false;
       setView('graph');
     }
-    if(s===4){seek(heat.end,100);game.comparison=true;setView('graph');}
+    if(s===4){game.verdict=true;renderTask();save();return;}
     advance(s+1);
     if(s===2)feedback('The same water particles remain. Use the graph to find the interval when they change arrangement.');
     if(s===5)feedback('At 200 W, melting takes 83.5 s instead of 167 s. Now apply the idea to another substance.');
@@ -282,6 +295,7 @@ el('task').addEventListener('click',e=>{
   }
 });
 el('task').addEventListener('input',e=>{
+  if(e.target.id==='iceDraft')game.iceDraft=e.target.value;
   if(e.target.id==='draft')game.draft=e.target.value;
   if(e.target.hasAttribute('data-mark'))game.marks[Number(e.target.dataset.mark)]=e.target.checked;
   save();

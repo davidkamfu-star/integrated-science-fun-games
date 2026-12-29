@@ -37,18 +37,21 @@ function home() {
   return `<section class="front">
     <div class="intro"><p class="overline">Junior secondary · Integrated Science</p>
       <h1>Science<br><em>revision.</em></h1><p class="intro-text">Read the notes, try a worked example, then check what you can answer on your own.</p>
-      <div class="front-links"><a class="cta" href="./revision/">Find revision notes <span aria-hidden="true">→</span></a><a href="./arcade/">Play a chapter game</a></div>
+      <div class="front-links"><a class="cta" href="./revision/">Find revision notes <span aria-hidden="true">→</span></a><a href="./quest/">Explore the 4D world</a><a href="./arcade/">Chapter games</a></div>
     </div>
-    <a class="feature" href="./revision/#2.1/learn"><img src="./assets/melting-studio.webp" alt="Ice melting in a beaker with a thermometer" width="1150" height="767">
-      <div class="feature-caption"><div><small>Featured notes · Water 2.1</small><strong>Why does melting ice stay at 0 °C?</strong></div><span aria-hidden="true">→</span></div>
+    <a class="feature" href="./quest/" style="background:linear-gradient(#7edaff,#e4faff 54%,#6ad8ea 55%,#419beb)">
+      <div aria-hidden="true" style="position:absolute;inset:0 0 23%;display:flex;align-items:center;justify-content:center">
+        ${[0,6,10].map((i,j)=>'<span style="display:block;flex:none;width:'+(j===1?'47%':'33%')+';aspect-ratio:520/476;background:url(./quest/regions.webp) '+i%4*100/3+'% '+Math.floor(i/4)*50+'%/400% 300%;margin:0 -3%;z-index:'+(j===1?2:1)+'"></span>').join('')}
+      </div>
+      <div class="feature-caption"><div><small>11 islands · 62 missions</small><strong>Play Science Quest</strong></div><span aria-hidden="true">→</span></div>
     </a>
   </section>`+
     '<section class="atlas"><div class="section-heading"><h2>Revision notes by unit</h2><span>'+units.length+' units · '+missions.length+' topics</span></div><div class="atlas-grid">'+cards+'</div></section>'+
-    examPicker()+'<footer class="hub-footer">'+link('./revision/#progress','My revision')+link('water.html','Water games')+link('#teacher','Textbook mission map')+'</footer>';
+    examPicker()+'<footer class="hub-footer">'+link('./quest/','Science Quest')+link('./revision/#progress','My revision')+link('water.html','Water games')+link('#teacher','Textbook mission map')+'</footer>';
 }
 function unitView(u) {
   const next=u.missions.find(m=>!saved[m.id]) || u.missions[0];
-  const rows=u.missions.map(m=>'<article class="unit-topic"><div><small>Section '+m.id+'</small><h2>'+esc(m.section)+'</h2><p>'+esc(m.title)+' · '+kindNames[m.kind]+(saved[m.id]?' · Mission completed':'')+'</p></div><div class="unit-actions">'+link('./revision/#'+m.id+'/learn','Read notes','btn')+link('./revision/#'+m.id+'/exam','Exam question','quiet')+missionLink(m,'Play mission','quiet')+'</div></article>').join('');
+  const rows=u.missions.map(m=>'<article class="unit-topic"><div><small>Section '+m.id+'</small><h2>'+esc(m.section)+'</h2><p>'+esc(m.title)+' · '+kindNames[m.kind]+(saved[m.id]?' · Mission completed':'')+'</p></div><div class="unit-actions">'+link('./revision/#'+m.id+'/learn','Read notes','btn')+link('./revision/#'+m.id+'/exam','Exam question','quiet')+link('./quest/#'+m.id,'4D quest','quiet')+missionLink(m,'Play mission','quiet')+'</div></article>').join('');
   return '<div class="course">'+link('#home','← All units','back')+'<section class="unit-cover tone-'+((u.id-1)%4)+'">'+unitIcon(u.id)+'<div><small>Unit '+u.id+'</small><h1>'+esc(u.title)+'</h1><p>'+u.missions.length+' topics · Revision notes and practice</p></div></section><div class="actions">'+link('./revision/#'+u.missions[0].id+'/learn','Read the first topic','btn')+link('./arcade/?unit='+u.id,'Play chapter game','quiet')+missionLink(next,'Open next mission','quiet')+(u.id===2?link('water.html','Water games','quiet'):'')+'</div><div class="unit-rows">'+rows+'</div></div>';
 }
 function teacherMap() {
